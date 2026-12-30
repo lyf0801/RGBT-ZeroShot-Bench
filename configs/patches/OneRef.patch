@@ -1,0 +1,18 @@
+diff --git a/models/OneRef_model.py b/models/OneRef_model.py
+index 6bbe08d..a62636a 100644
+--- a/models/OneRef_model.py
++++ b/models/OneRef_model.py
+@@ -38,7 +38,12 @@ SUBJECTS = ["subj", "xsubj", "npsubj", "nsubj", "nsubjpass", "csubj", "csubjpass
+ # OBJECTS = ["dobj", "dative", "attr", "oprd"]
+ OBJECTS = ["dobj", "pobj", "dative", "oprd"]
+ # nlp = spacy.load("en_core_web_sm")  # small, 12MB
+-nlp = spacy.load("en_core_web_md")  # middle, 42MB
++try:
++    nlp = spacy.load("en_core_web_md")  # middle, 42MB
++except OSError:
++    # Inference never enables the optional dependency-aware MLM branch.  Keep
++    # the official model import usable when the spaCy medium model is absent.
++    nlp = spacy.blank("en")
+ 
+ 
+ def get_subject_phrase(doc):

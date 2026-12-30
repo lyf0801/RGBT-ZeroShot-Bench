@@ -1,0 +1,53 @@
+{
+  "rgb": {
+    "model": "zai-org/cogagent-chat-hf",
+    "preprocessing": "original RGB -> official build_conversation_input_ids; low224/cross1120 bicubic and CLIP normalization",
+    "prompt": "official caption2box template: Can you point out {original expression} in the image and provide the bounding boxes of their location?",
+    "decoding": {
+      "dtype": "bfloat16",
+      "quantization": null,
+      "do_sample": false,
+      "temperature": 0.9,
+      "max_length": 2048
+    },
+    "seed": 2026
+  },
+  "t": {
+    "model": "zai-org/cogagent-chat-hf",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "preprocessing": "original thermal repeated3 -> official build_conversation_input_ids; low224/cross1120 bicubic and CLIP normalization",
+    "prompt": "official caption2box template: Can you point out {original expression} in the image and provide the bounding boxes of their location?",
+    "decoding": {
+      "dtype": "bfloat16",
+      "quantization": null,
+      "do_sample": false,
+      "temperature": 0.9,
+      "max_length": 2048
+    },
+    "seed": 2026
+  },
+  "rgbt": {
+    "method": "CogAgent-chat-18B RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen native encode_images low224 and encode_cross_images1120 outputs separately raw RGB+T summed before one language prefill",
+    "revision": "26eec27a44348fbe0c9fad89348cf6a505f5a5ae",
+    "precision": "official BF16; no quantization or precision conversion beyond native loader",
+    "preprocessing": "original paired geometry; official build_conversation_input_ids independently creates224 low and1120 cross bicubic CLIP-normalized tensors",
+    "generation": {
+      "do_sample": false,
+      "temperature": 0.9,
+      "max_length": 2048
+    },
+    "seed": 2026,
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.36.2",
+      "sentencepiece": "0.2.1"
+    }
+  },
+  "efficiency": {
+    "method": "CogAgent-chat-18B",
+    "batch_size": 1
+  }
+}

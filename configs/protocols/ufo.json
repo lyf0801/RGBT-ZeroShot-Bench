@@ -1,0 +1,92 @@
+{
+  "rgb": {
+    "model": "kanashi6/UFO",
+    "preprocessing": "official REC-ft test pipeline: original file -> BGR loader -> bicubic Pillow 896x896 -> BGR-to-RGB -> four 448 tiles -> ImageNet normalization; no external resize",
+    "prompt": "official UFOInternVLGroundHead inference template and CleanCaption; Where can we locate {class_name} in the image?",
+    "decoding": {
+      "backend": "official UFO MMDetection",
+      "parameters": "FP32",
+      "autocast": "BF16 on supported CUDA GPUs, else FP32 (author code)",
+      "attention": "eager custom bidirectional visual mask; memory-efficient SDP",
+      "greedy": true,
+      "max_new_tokens": 30,
+      "use_cache": true
+    },
+    "versions": {
+      "torch": "2.1.2+cu121",
+      "torchvision": "0.16.2+cu121",
+      "transformers": "4.37.2",
+      "peft": "0.4.0",
+      "mmcv": "2.1.0",
+      "mmengine": "0.10.7",
+      "accelerate": "0.27.2",
+      "safetensors": "0.7.0",
+      "Pillow": "11.3.0"
+    },
+    "seed": 2026
+  },
+  "t": {
+    "model": "kanashi6/UFO",
+    "preprocessing": "official REC-ft test pipeline: original-size lossless thermal repeat3 PNG -> BGR loader -> bicubic Pillow 896x896 -> BGR-to-RGB -> four 448 tiles -> ImageNet normalization; no external resize",
+    "prompt": "official UFOInternVLGroundHead inference template and CleanCaption; Where can we locate {class_name} in the image?",
+    "decoding": {
+      "backend": "official UFO MMDetection",
+      "parameters": "FP32",
+      "autocast": "BF16 on supported CUDA GPUs, else FP32 (author code)",
+      "attention": "eager custom bidirectional visual mask; memory-efficient SDP",
+      "greedy": true,
+      "max_new_tokens": 30,
+      "use_cache": true
+    },
+    "versions": {
+      "torch": "2.1.2+cu121",
+      "torchvision": "0.16.2+cu121",
+      "transformers": "4.37.2",
+      "peft": "0.4.0",
+      "mmcv": "2.1.0",
+      "mmengine": "0.10.7",
+      "accelerate": "0.27.2",
+      "safetensors": "0.7.0",
+      "Pillow": "11.3.0"
+    },
+    "seed": 2026
+  },
+  "rgbt": {
+    "model": "kanashi6/UFO",
+    "fusion": {
+      "method": "frozen raw elementwise sum; no scaling or added layer",
+      "location": "separate official InternVL backbone.extract_feature calls after official split_image; before UFO pre_transformer and text-conditioned grounding transformer",
+      "branches": "same frozen base and official REC-ft delta; RGB feature + thermal feature; original native language/grounding path called once",
+      "verification": "runtime asserts exact sum reaches pre_transformer and forward_transformer"
+    },
+    "preprocessing": "for both branches use official REC-ft test pipeline: original image -> official BGR loader -> bicubic Pillow resize 896x896 -> CleanCaption/PackInputs; official detector split_image creates paired 448 tiles; no additional resize",
+    "prompt": "official UFOInternVLGroundHead inference template and CleanCaption; Where can we locate {class_name} in the image?",
+    "decoding": {
+      "backend": "official UFO MMDetection",
+      "parameters": "FP32",
+      "autocast": "BF16 on supported CUDA GPUs, else FP32 (author code)",
+      "attention": "eager custom bidirectional visual mask; memory-efficient SDP",
+      "greedy": true,
+      "max_new_tokens": 30,
+      "use_cache": true
+    },
+    "versions": {
+      "torch": "2.1.2+cu121",
+      "torchvision": "0.16.2+cu121",
+      "transformers": "4.37.2",
+      "peft": "0.4.0",
+      "mmcv": "2.1.0",
+      "mmengine": "0.10.7",
+      "accelerate": "0.27.2",
+      "safetensors": "0.7.0",
+      "Pillow": "11.3.0"
+    },
+    "seed": 2026
+  },
+  "efficiency": {
+    "method": "UFO-InternVL2.5-8B-REC official RGB efficiency",
+    "prompt": "official UFOInternVLGroundHead template: Where can we locate {class_name} in the image?",
+    "preprocessing": "official UFO REC-ft MMDetection test pipeline; native 896/448 tiles and ImageNet normalization",
+    "decoding": "official native single REC box; FP32 head with author BF16 autocast where supported; greedy max_new_tokens=30"
+  }
+}

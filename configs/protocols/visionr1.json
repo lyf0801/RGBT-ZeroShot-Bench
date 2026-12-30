@@ -1,0 +1,84 @@
+{
+  "rgb": {
+    "model": "JefferyZhan/Qwen2.5-VL-7B-Instruct-Vision-R1",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "accelerate": "1.11.0"
+    },
+    "preprocessing": "official Vision-R1 inference.py: process_vision_info and AutoProcessor(use_fast=True,min_pixels=28*28,max_pixels=12800*28*28); original RGB dynamic aspect ratio",
+    "precision": "official Transformers BF16; flash attention unavailable here, default SDPA; no quantization",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+    "generation": {
+      "max_new_tokens": 1024,
+      "other_parameters": "checkpoint generation_config unchanged",
+      "seed": 20
+    },
+    "parsing": "official JSON/fallback bbox parser; inference.py pixel coordinates mapped using actual image_grid_thw times patch_size to original width/height; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "t": {
+    "model": "JefferyZhan/Qwen2.5-VL-7B-Instruct-Vision-R1",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "accelerate": "1.11.0"
+    },
+    "preprocessing": "official Vision-R1 inference.py: process_vision_info and AutoProcessor(use_fast=True,min_pixels=28*28,max_pixels=12800*28*28); original-size thermal repeat3 dynamic aspect ratio",
+    "precision": "official Transformers BF16; flash attention unavailable here, default SDPA; no quantization",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+    "generation": {
+      "max_new_tokens": 1024,
+      "other_parameters": "checkpoint generation_config unchanged",
+      "seed": 20
+    },
+    "parsing": "official JSON/fallback bbox parser; inference.py pixel coordinates mapped using actual image_grid_thw times patch_size to original width/height; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "rgbt": {
+    "model": "JefferyZhan/Qwen2.5-VL-7B-Instruct-Vision-R1",
+    "input_modality": "RGB+T",
+    "fusion": "frozen native Qwen2.5-VL vision tower+merger outputs; elementwise RGB+T sum before language image-token scatter",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+    "prompt_source": "Vision-R1 official inference protocol; scripts/visionr1_protocol.py",
+    "preprocessing": "official Vision-R1 AutoProcessor(use_fast=True,min_pixels=28*28,max_pixels=12800*28*28); RGB original size; uint8 thermal channel 0 repeated to RGB; dynamic processor runs independently per modality",
+    "generation": {
+      "use_cache": true,
+      "max_new_tokens": 1024,
+      "checkpoint_defaults": "unchanged"
+    },
+    "decoding": "official Vision-R1 parser and per-modality image_grid_thw*patch_size coordinate mapping; single prediction box; no GT selection",
+    "precision": "checkpoint torch_dtype=auto; frozen; no quantization",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6"
+    }
+  },
+  "efficiency": {
+    "method": "Vision-R1-7B official RGB efficiency",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+    "preprocessing": "official AutoProcessor use_fast=True min_pixels=28^2 max_pixels=12800*28^2 + process_vision_info",
+    "generation": {
+      "max_new_tokens": 1024,
+      "seed": 20
+    },
+    "parsing": "official pixel output mapped by actual image_grid_thw*patch_size"
+  }
+}

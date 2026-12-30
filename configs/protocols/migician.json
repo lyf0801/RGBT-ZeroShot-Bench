@@ -1,0 +1,90 @@
+{
+  "rgb": {
+    "model": "Michael4933/Migician",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.45.2",
+      "qwen-vl-utils": "0.0.8",
+      "flash-attn": "2.8.3.post2"
+    },
+    "preprocessing": "official MIG-Bench qwen2_process/qwen2_respond: original RGB -> process_vision_info -> checkpoint AutoProcessor defaults; dynamic aspect ratio, no custom pixel budget",
+    "precision": "official BF16 + flash_attention_2; no quantization",
+    "prompt": "Give the bounding box of the region this sentence refers to: <|object_ref_start|>{expression}<|object_ref_end|>.Format:<|box_start|>(x1,y1),(x2,y2)<|box_start|>. Don't generate addtional words.",
+    "generation": {
+      "max_new_tokens": 128,
+      "other_parameters": "checkpoint generation_config unchanged",
+      "seed": 1234
+    },
+    "parsing": "official completion-only decode; utils.extract_bbox fallbacks; official migician_eval y scaling (y1*1.05,y2*1.10 capped .999, rounded .001); first box as official calculate_iou for multi-box outputs; original image coordinate recovery; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.45.2",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "t": {
+    "model": "Michael4933/Migician",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.45.2",
+      "qwen-vl-utils": "0.0.8",
+      "flash-attn": "2.8.3.post2"
+    },
+    "input_modality": "T only; uint8 first channel repeated3",
+    "preprocessing": "official MIG-Bench qwen2_process/qwen2_respond: original-size thermal repeat3 -> process_vision_info -> checkpoint AutoProcessor defaults; dynamic aspect ratio, no custom pixel budget",
+    "precision": "official BF16 + flash_attention_2; no quantization",
+    "prompt": "Give the bounding box of the region this sentence refers to: <|object_ref_start|>{expression}<|object_ref_end|>.Format:<|box_start|>(x1,y1),(x2,y2)<|box_start|>. Don't generate addtional words.",
+    "generation": {
+      "max_new_tokens": 128,
+      "other_parameters": "checkpoint generation_config unchanged",
+      "seed": 1234
+    },
+    "parsing": "official completion-only decode; utils.extract_bbox fallbacks; official migician_eval y scaling (y1*1.05,y2*1.10 capped .999, rounded .001); first box as official calculate_iou for multi-box outputs; original image coordinate recovery; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.45.2",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "rgbt": {
+    "model": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "input_modality": "RGB+T",
+    "fusion": "complete native Qwen2VL visual+merger rawA+B before first language scatter; native full multimodal language decode thereafter",
+    "input_policy": "original RGB / stored uint8 T firstchannel repeat3; native process_vision_info and checkpoint dynamic processor defaults",
+    "expression_policy": "original verbatim, author README objectref question plus MIG-Bench qwen2_process format",
+    "prompt": "Give the bounding box of the region this sentence refers to: <|object_ref_start|>{expression}<|object_ref_end|>.Format:<|box_start|>(x1,y1),(x2,y2)<|box_start|>. Don't generate addtional words.",
+    "generation": {
+      "max_new_tokens": 128,
+      "other_parameters": "unchanged checkpoint do_sampleTrue topk1 temperature.01 topp.001 cacheTrue",
+      "seed": 1234
+    },
+    "precision": "native BF16 and FlashAttention2 vision/language, no quantization",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.45.2",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6",
+      "qwen-vl-utils": "0.0.8",
+      "flash-attn": "2.8.3.post2"
+    }
+  },
+  "efficiency": {
+    "method": "Migician-7B (official MIG-Bench RGB pipeline)",
+    "prompt": "Give the bounding box of the region this sentence refers to: <|object_ref_start|>{expression}<|object_ref_end|>.Format:<|box_start|>(x1,y1),(x2,y2)<|box_start|>. Don't generate addtional words.",
+    "generation": {
+      "max_new_tokens": 128,
+      "other_parameters": "checkpoint generation_config unchanged",
+      "seed": 1234
+    },
+    "precision": "official BF16 + flash_attention_2; no quantization",
+    "preprocessing": "official MIG-Bench qwen2_process/qwen2_respond: original RGB -> process_vision_info -> checkpoint AutoProcessor defaults; dynamic aspect ratio, no custom pixel budget",
+    "parsing": "official completion-only decode; utils.extract_bbox fallbacks; official migician_eval y scaling (y1*1.05,y2*1.10 capped .999, rounded .001); first box as official calculate_iou for multi-box outputs; original image coordinate recovery; no GT selection",
+    "seed": 1234,
+    "batch_size": 1
+  }
+}

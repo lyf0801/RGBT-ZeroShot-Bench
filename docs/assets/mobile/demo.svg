@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 100" width="220" height="100">
+<title>Explore predictions</title>
+<rect x="3.5" y="1" width="213" height="98" rx="15" stroke="#314152" fill="#62f5cf"/>
+<g transform="translate(89.6 12) scale(1.7)" fill="none" stroke="#0b151b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M9 3H3v6M15 3h6v6M3 15v6h6M21 15v6h-6M8 8h8v8H8Z"/></g>
+<text x="50%" y="82" text-anchor="middle" textLength="203" lengthAdjust="spacingAndGlyphs" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="bold" fill="#0b151b">Explore predictions</text>
+</svg>

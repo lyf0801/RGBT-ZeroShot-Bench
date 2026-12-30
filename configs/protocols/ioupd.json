@@ -1,0 +1,67 @@
+{
+  "rgb": {
+    "model": "xyzzzh/IoU-PD",
+    "preprocessing": "original RGB -> checkpoint AutoProcessor unchanged; no external resize/padding",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}.",
+    "decoding": {
+      "dtype": "auto (checkpoint BF16)",
+      "do_sample": false,
+      "max_new_tokens": 128,
+      "use_cache": true
+    },
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0"
+    },
+    "seed": 2026
+  },
+  "t": {
+    "model": "xyzzzh/IoU-PD",
+    "preprocessing": "original thermal repeated3 -> checkpoint AutoProcessor unchanged; no external resize/padding",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}.",
+    "decoding": {
+      "dtype": "auto (checkpoint BF16)",
+      "do_sample": false,
+      "max_new_tokens": 128,
+      "use_cache": true
+    },
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0"
+    },
+    "seed": 2026
+  },
+  "rgbt": {
+    "model": "xyzzzh/IoU-PD",
+    "revision": "ef4c846cb5b8caea60dedbd7da7f4a8b2d42653e",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen Qwen3VL visual encoder: final merged visual tokens AND all three DeepStack tensors raw A+B, one native language prefill",
+    "input_policy": "original RGB; stored uint8 T first channel repeated3; native AutoProcessor separately, no external resize; identical grids and chats required",
+    "task": "Please provide the bounding box coordinate of the region this sentence describes: {expression}.",
+    "precision": "native torch_dtype=auto (BF16)",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "decoding": "current first explicit quad; canonicalize endpoints/clip1000 then scale original dimensions; full fallback parser unpublished, project adapter unchanged",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0"
+    }
+  },
+  "efficiency": {
+    "method": "IoU-PD-4B",
+    "batch_size": 1
+  }
+}

@@ -1,0 +1,60 @@
+--- a/mmdet/datasets/transforms/text_transformers.py
++++ b/mmdet/datasets/transforms/text_transformers.py
+@@ -199,7 +199,7 @@
+ 
+             for i in np.random.choice(
+                     valid_negative_indexes, size=num_negatives, replace=False):
+-                if i not in positive_label_list:
++                if int(i) not in positive_label_list:
+                     negative_label_list.add(i)
+ 
+         random.shuffle(positive_label_list)
+--- a/mmdet/models/detectors/grounding_dino.py
++++ b/mmdet/models/detectors/grounding_dino.py
+@@ -6,6 +6,7 @@
+ 
+ import torch
+ import torch.nn as nn
++from mmengine.runner.amp import autocast
+ from torch import Tensor
+ 
+ from mmdet.registry import MODELS
+@@ -51,10 +52,15 @@
+     <https://github.com/IDEA-Research/GroundingDINO>`_.
+     """
+ 
+-    def __init__(self, language_model, *args, **kwargs) -> None:
++    def __init__(self,
++                 language_model,
++                 *args,
++                 use_autocast=False,
++                 **kwargs) -> None:
+ 
+         self.language_model_cfg = language_model
+         self._special_tokens = '. '
++        self.use_autocast = use_autocast
+         super().__init__(*args, **kwargs)
+ 
+     def _init_layers(self) -> None:
+@@ -483,8 +489,11 @@
+             data_samples.gt_instances.text_token_mask = \
+                 text_token_mask.unsqueeze(0).repeat(
+                     len(positive_map), 1)
+-
+-        visual_features = self.extract_feat(batch_inputs)
++        if self.use_autocast:
++            with autocast(enabled=True):
++                visual_features = self.extract_feat(batch_inputs)
++        else:
++            visual_features = self.extract_feat(batch_inputs)
+         head_inputs_dict = self.forward_transformer(visual_features, text_dict,
+                                                     batch_data_samples)
+ 
+--- a/mmdet/models/layers/ema.py
++++ b/mmdet/models/layers/ema.py
+@@ -63,4 +63,4 @@
+         """
+         momentum = (1 - self.momentum) * math.exp(
+             -float(1 + steps) / self.gamma) + self.momentum
+-        averaged_param.mul_(1 - momentum).add_(source_param, alpha=momentum)
++        averaged_param.lerp_(source_param, momentum)

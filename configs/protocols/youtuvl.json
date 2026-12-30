@@ -1,0 +1,102 @@
+{
+  "rgb": {
+    "model": "tencent/Youtu-VL-4B-Instruct",
+    "preprocessing": "original RGB -> checkpoint AutoProcessor unchanged; no external resize/padding",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}",
+    "decoding": {
+      "dtype": "bfloat16",
+      "attention": "flash_attention_2",
+      "do_sample": false,
+      "max_new_tokens": 4096,
+      "temperature": 0.1,
+      "top_p": 0.001,
+      "repetition_penalty": 1.05,
+      "img_input": "original image path",
+      "use_crf": true
+    },
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0"
+    },
+    "seed": 2026
+  },
+  "t": {
+    "model": "tencent/Youtu-VL-4B-Instruct",
+    "preprocessing": "original-size thermal repeat3 PNG -> checkpoint AutoProcessor unchanged; no external resize/padding",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}",
+    "decoding": {
+      "dtype": "bfloat16",
+      "attention": "flash_attention_2",
+      "do_sample": false,
+      "max_new_tokens": 4096,
+      "temperature": 0.1,
+      "top_p": 0.001,
+      "repetition_penalty": 1.05,
+      "img_input": "lossless replicated thermal PNG path at original dimensions",
+      "use_crf": true
+    },
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0"
+    },
+    "seed": 2026
+  },
+  "rgbt": {
+    "model": "tencent/Youtu-VL-4B-Instruct",
+    "fusion": "same frozen SigLIP2 vision tower and native VLPatchMerger independently encode both images; elementwise RGB+T merged visual tokens before the original language image-token scatter; no added parameters",
+    "preprocessing": "official checkpoint AutoProcessor independently applied to RGB and repeated-three-channel T; no external resize/padding; processor token IDs and spatial_shapes must match",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}",
+    "decoding": {
+      "dtype": "bfloat16",
+      "attention": "flash_attention_2",
+      "do_sample": false,
+      "max_new_tokens": 4096,
+      "temperature": 0.1,
+      "top_p": 0.001,
+      "repetition_penalty": 1.05,
+      "img_input": "original RGB path for native source-size coordinate recovery",
+      "use_crf": true
+    },
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0"
+    },
+    "seed": 2026
+  },
+  "efficiency": {
+    "method": "Youtu-VL-4B-Instruct accepted RGB efficiency",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}",
+    "preprocessing": "original RGB -> checkpoint AutoProcessor unchanged; no external resize/padding",
+    "decoding": {
+      "dtype": "bfloat16",
+      "attention": "flash_attention_2",
+      "do_sample": false,
+      "max_new_tokens": 4096,
+      "temperature": 0.1,
+      "top_p": 0.001,
+      "repetition_penalty": 1.05,
+      "img_input": "original image path",
+      "use_crf": true
+    },
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0"
+    }
+  }
+}

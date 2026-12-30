@@ -1,0 +1,88 @@
+{
+  "rgb": {
+    "expression_policy": "verbatim",
+    "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+    "model_key": "keye15",
+    "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+    "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+    "spec": {
+      "coordinates": "Official Keye1.5 technical report2509.01563v3 section3.1.3/Table1: integer xyxy normalized [0,1000), mapped using original image width/height; author REC task not published",
+      "generation": {
+        "checkpoint_sampling": true,
+        "max_new_tokens": 1024,
+        "mode_token": "/no_think"
+      },
+      "repo": "Kwai-Keye/Keye-VL-1_5-8B",
+      "revision": "b4d413e4f42a3999af1f5ba0e281c7d51d6b93de"
+    },
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "versions": {
+      "Pillow": "12.3.0",
+      "torch": "2.8.0",
+      "transformers": "4.56.2"
+    }
+  },
+  "t": {
+    "expression_policy": "verbatim",
+    "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+    "model_key": "keye15",
+    "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+    "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+    "spec": {
+      "coordinates": "Official Keye1.5 technical report2509.01563v3 section3.1.3/Table1: integer xyxy normalized [0,1000), mapped using original image width/height; author REC task not published",
+      "generation": {
+        "checkpoint_sampling": true,
+        "max_new_tokens": 1024,
+        "mode_token": "/no_think"
+      },
+      "repo": "Kwai-Keye/Keye-VL-1_5-8B",
+      "revision": "b4d413e4f42a3999af1f5ba0e281c7d51d6b93de"
+    },
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "versions": {
+      "Pillow": "12.3.0",
+      "torch": "2.8.0",
+      "transformers": "4.56.2"
+    }
+  },
+  "rgbt": {
+    "model": "Kwai-Keye/Keye-VL-1_5-8B",
+    "revision": "b4d413e4f42a3999af1f5ba0e281c7d51d6b93de",
+    "input_modality": "RGB+T",
+    "fusion": "complete same frozen native Keye visual tower and mlp_AR twice raw A+B before masked_scatter, original text decoder once",
+    "input_policy": "original RGB and uint8 T first channel repeat3; unchanged keye_vl_utils and processor; no extra resize; identical grids/token/positions required",
+    "task": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "expression_policy": "verbatim current project unified task because no published author REC task; official /no_think suffix",
+    "precision": "native torch_dtype=auto BF16",
+    "generation": {
+      "max_new_tokens": 1024,
+      "other_parameters": "unchanged checkpoint generation_config",
+      "do_sample": true,
+      "temperature": 0.6,
+      "top_k": 20,
+      "top_p": 0.95
+    },
+    "decoding": "unchanged keye_boxes final region: xyxy integer[0,1000); exactly one valid final box else miss, no GT choice/union",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.56.2",
+      "Pillow": "12.3.0",
+      "flash-attn": "2.8.3.post2",
+      "keye-vl-utils": "1.5.2"
+    }
+  },
+  "efficiency": {
+    "method": "Keye-VL-1.5-8B",
+    "prompt": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "expression_policy": "verbatim",
+    "generation": {
+      "checkpoint_sampling": true,
+      "max_new_tokens": 1024,
+      "mode_token": "/no_think"
+    },
+    "coordinate_policy": "Official Keye1.5 technical report2509.01563v3 section3.1.3/Table1: integer xyxy normalized [0,1000), mapped using original image width/height; author REC task not published",
+    "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+    "batch_size": 1
+  }
+}

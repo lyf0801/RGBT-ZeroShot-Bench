@@ -1,0 +1,110 @@
+{
+  "rgb": {
+    "expression_policy": "verbatim",
+    "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+    "model_key": "groundinggpt",
+    "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+    "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+    "spec": {
+      "coordinates": "native postprocess_output: normalized square xyxy -> round pixels -> remove integer padding -> normalized 3 decimals/clip -> original pixels",
+      "generation": {
+        "do_sample": true,
+        "max_new_tokens": 512,
+        "temperature": 0.2,
+        "use_cache": true
+      },
+      "repo": "zwli/GroundingGPT",
+      "revision": "810b9290775b7fb84165efd88f681393c7a9596b"
+    },
+    "task_template": "Output the coordinate of {ref_sentence}",
+    "versions": {
+      "Pillow": "12.0.0",
+      "torch": "2.3.1+cu121",
+      "transformers": "4.34.0"
+    }
+  },
+  "t": {
+    "expression_policy": "verbatim",
+    "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+    "model_key": "groundinggpt",
+    "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+    "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+    "spec": {
+      "coordinates": "native postprocess_output: normalized square xyxy -> round pixels -> remove integer padding -> normalized 3 decimals/clip -> original pixels",
+      "generation": {
+        "do_sample": true,
+        "max_new_tokens": 512,
+        "temperature": 0.2,
+        "use_cache": true
+      },
+      "repo": "zwli/GroundingGPT",
+      "revision": "810b9290775b7fb84165efd88f681393c7a9596b"
+    },
+    "task_template": "Output the coordinate of {ref_sentence}",
+    "versions": {
+      "Pillow": "12.0.0",
+      "torch": "2.3.1+cu121",
+      "transformers": "4.34.0"
+    }
+  },
+  "rgbt": {
+    "model": "zwli/GroundingGPT",
+    "revision": "810b9290775b7fb84165efd88f681393c7a9596b",
+    "input_modality": "RGB+T",
+    "fusion": "raw complete native CLIP336(-2 patch)+mm_vision_projector RGB+T before native Llama image slots",
+    "prompt": "Output the coordinate of {ref_sentence}",
+    "expression_policy": "verbatim",
+    "precision": "native BF16 model+CLIP; author FP16 input, no new cast",
+    "generation": {
+      "do_sample": true,
+      "temperature": 0.2,
+      "max_new_tokens": 512,
+      "use_cache": true
+    },
+    "preprocessing": "native load_image_square mean-colour integer padding + CLIP336 for each original-size input; T uint8 first channel repeated3",
+    "decoding": "author postprocess_output integer-square rounding -> undo integer padding -> round3 normalized/clip -> original pixels; exactly one valid final box",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.34.0",
+      "torchvision": "0.18.1",
+      "Pillow": "12.0.0"
+    }
+  },
+  "efficiency": {
+    "method": "GroundingGPT-7B",
+    "accepted_inference_protocol": {
+      "checkpoint_integrity_note": "Pinned existing integrity manifest; this evaluator checks presence, not a fresh weight checksum scan",
+      "datasets": [
+        "rgbtvg_flir",
+        "rgbtvg_m3fd",
+        "rgbtvg_mfad"
+      ],
+      "expression_policy": "verbatim",
+      "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+      "limit": null,
+      "modality": "RGB",
+      "model_key": "groundinggpt",
+      "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+      "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+      "spec": {
+        "coordinates": "native postprocess_output: normalized square xyxy -> round pixels -> remove integer padding -> normalized 3 decimals/clip -> original pixels",
+        "generation": {
+          "do_sample": true,
+          "max_new_tokens": 512,
+          "temperature": 0.2,
+          "use_cache": true
+        },
+        "repo": "zwli/GroundingGPT",
+        "revision": "810b9290775b7fb84165efd88f681393c7a9596b"
+      },
+      "task_template": "Output the coordinate of {ref_sentence}",
+      "version": "single-image-rec-v1",
+      "versions": {
+        "Pillow": "12.0.0",
+        "torch": "2.3.1+cu121",
+        "transformers": "4.34.0"
+      }
+    },
+    "batch_size": 1
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "rgb": {
+    "model": "nvidia/LocateAnything-3B",
+    "revision": "c32291ca5e996f5a7a485845b4f57a233936bba0",
+    "prompt": "Locate a single instance that matches the following description: {expression}.",
+    "expression_normalization": "none; preserve original case and whitespace",
+    "generation": {
+      "generation_mode": "hybrid",
+      "max_new_tokens": 2048,
+      "temperature": 0.7,
+      "do_sample": true,
+      "top_p": 0.9,
+      "repetition_penalty": 1.1,
+      "use_cache": true
+    },
+    "seed": 2026,
+    "precision": "BF16 CUDA / FP32 CPU; author worker default",
+    "preprocessing": "original-size PIL RGB -> unchanged official processor; no external resize/padding"
+  },
+  "t": {
+    "model": "nvidia/LocateAnything-3B",
+    "revision": "c32291ca5e996f5a7a485845b4f57a233936bba0",
+    "prompt": "Locate a single instance that matches the following description: {expression}.",
+    "expression_normalization": "none; preserve original case and whitespace",
+    "generation": {
+      "generation_mode": "hybrid",
+      "max_new_tokens": 2048,
+      "temperature": 0.7,
+      "do_sample": true,
+      "top_p": 0.9,
+      "repetition_penalty": 1.1,
+      "use_cache": true
+    },
+    "seed": 2026,
+    "precision": "BF16 CUDA / FP32 CPU; author worker default",
+    "preprocessing": "original-size PIL RGB -> unchanged official processor; no external resize/padding"
+  },
+  "rgbt": {
+    "model": "nvidia/LocateAnything-3B",
+    "revision": "c32291ca5e996f5a7a485845b4f57a233936bba0",
+    "input_modality": "RGB+T",
+    "fusion": "complete native MoonViT and nonlinear mlp1 encode each modality separately; raw projected token A+B before native language image_processing; text/geometric quantities once",
+    "input_policy": "original RGB / stored uint8 T first channel repeat3; original dynamic native processor, no external resize/pad",
+    "task": "Locate a single instance that matches the following description: {expression}.",
+    "expression_policy": "current verbatim expression; no lower/strip/whitespace rewrite",
+    "precision": "native BF16 CUDA; no added autocast",
+    "generation": {
+      "generation_mode": "hybrid",
+      "max_new_tokens": 2048,
+      "temperature": 0.7,
+      "do_sample": true,
+      "top_p": 0.9,
+      "repetition_penalty": 1.1,
+      "use_cache": true
+    },
+    "seed": 2026,
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.57.1",
+      "Pillow": "12.0.0",
+      "numpy": "1.26.4"
+    }
+  },
+  "efficiency": {
+    "method": "LocateAnything-3B (pinned author ground_single; first-box benchmark adaptation)",
+    "prompt": "Locate a single instance that matches the following description: {expression}.",
+    "generation": {
+      "generation_mode": "hybrid",
+      "max_new_tokens": 2048,
+      "temperature": 0.7,
+      "do_sample": true,
+      "top_p": 0.9,
+      "repetition_penalty": 1.1,
+      "use_cache": true
+    },
+    "seed": 2026,
+    "precision": "BF16 CUDA / FP32 CPU; author worker default",
+    "preprocessing": "original-size PIL RGB -> unchanged official processor; no external resize/padding",
+    "batch_size": 1
+  }
+}

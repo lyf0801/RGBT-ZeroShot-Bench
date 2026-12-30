@@ -1,0 +1,43 @@
+{
+  "rgb": {
+    "model": "OpenGVLab/VisionLLMv2",
+    "precision": "official BF16, no quantization",
+    "preprocessing": "official anyres dynamic_preprocess(image_size=336,max_num=4) + CLIPImageProcessor; detection mmcv imrescale((1333,800)), ImageNet normalize, divisor=1; model pads to32",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.34.0",
+      "mmcv": "1.7.2",
+      "timm": "0.9.10",
+      "peft": "0.6.2"
+    }
+  },
+  "t": {
+    "model": "OpenGVLab/VisionLLMv2",
+    "input_modality": "thermal",
+    "precision": "official BF16, no quantization",
+    "preprocessing": "official anyres dynamic_preprocess(image_size=336,max_num=4) + CLIPImageProcessor; detection mmcv imrescale((1333,800)), ImageNet normalize, divisor=1; model pads to32",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.34.0",
+      "mmcv": "1.7.2",
+      "timm": "0.9.10",
+      "peft": "0.6.2"
+    }
+  },
+  "rgbt": {
+    "model": "OpenGVLab/VisionLLMv2",
+    "input_modality": "RGB+T",
+    "precision": "official BF16, no quantization",
+    "preprocessing": "RGB and uint8 thermal first channel repeated to three channels separately use official 336 dynamic anyres CLIP preprocessing; separate official MMCV Resize keep_ratio 1333x800 + ImageNet normalization for GroundingDINO",
+    "task": "official RefCocoLlavaDataset REC question, fixed Yes,it is [GRD][EMB] answer template; forward only, no GT or autoregressive generation",
+    "fusion": "frozen raw elementwise A+B at both native visual branches: CLIP hidden states before vl_bridge; GroundingDINO multi-scale conv-backbone maps before input projections; preserve one copy of position embeddings and original text-conditioned decoders"
+  },
+  "efficiency": {
+    "method": "VisionLLMv2 official RGB efficiency",
+    "revision": "d8f7d65a38b6ba68d0317b6bfdd54ef210a70650",
+    "preprocessing": "official dynamic_preprocess 336 max_num4 + CLIP processor; detection imrescale 1333/800",
+    "precision": "BF16 no quantization"
+  }
+}

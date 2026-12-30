@@ -1,0 +1,36 @@
+{
+  "rgb": {
+    "method": "OneRef-L (official REC mixup UNC+G)",
+    "model": "checkpoints/oneref/rec_mixup_grounding_pretraining_large_unc_plus_g.pth"
+  },
+  "t": {
+    "method": "OneRef-L (official REC mixup UNC+G)",
+    "model": "checkpoints/oneref/rec_mixup_grounding_pretraining_large_unc_plus_g.pth"
+  },
+  "rgbt": {
+    "model": "OneRef-L official REC mixup UNC+G",
+    "input_modality": "RGB+T",
+    "fusion": "independent complete image-only Conv2d patch projection raw A+B BEFORE CLS prepend, one native positional embedding and original first joint BEiT3 attention; original24 joint layers and REC head",
+    "input_policy": "original RGB / stored uint8 T firstchannel repeat3; original longedge384 BILINEAR centerpad ImageNet with original rounding",
+    "expression_policy": "preserve current native newline-to-space strip lower, XLMRoberta SPM text77; direct expression without chat task",
+    "prompt": null,
+    "generation": null,
+    "precision": "unchanged current singlemodal FP32, no autocast/quantization",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.34.0",
+      "Pillow": "12.0.0",
+      "numpy": "2.2.6",
+      "torchscale": "0.3.0",
+      "timm": "0.6.13",
+      "sentencepiece": "0.2.2"
+    }
+  },
+  "efficiency": {
+    "method": "OneRef-L official REC mixup UNC+G",
+    "input_size": "long side 384, center padded to 384x384",
+    "prompt_policy": "str(expression).replace(newline, space).strip().lower(); original RGB evaluator behavior",
+    "batch_size": 1
+  }
+}

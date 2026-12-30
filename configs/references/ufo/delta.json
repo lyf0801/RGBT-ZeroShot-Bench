@@ -1,0 +1,491 @@
+{
+  "id": "kanashi6/UFO",
+  "sha": "3e870af6e62e39e1ccfb3385ee91b83f8213074d",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "87828eac5aaeb0682171dfb45b747e7ee36fb3e5",
+      "size": 3399
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "ccb6c50bd8184c3a32100395017c9c576ea1213e",
+      "size": 876
+    },
+    {
+      "rfilename": "bert_embed.pt",
+      "blobId": "3bfa57e1abe008d0e598d2a72496d8518dd15f4c",
+      "size": 95358365,
+      "lfs": {
+        "sha256": "85d4e2ff5cb1415893c516c338a64b70e5b931c448306c41bebced78ce2f7b08",
+        "size": 95358365,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "bert_embed_huge.pt",
+      "blobId": "547e3e1f5b26fa0b0097ae70e9a7b7d45d6157ce",
+      "size": 158926282,
+      "lfs": {
+        "sha256": "531b8be13596d394b9ff18f6a5d1fb35cf7e4e3b64071645d0c22c12a7cdea72",
+        "size": 158926282,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "bert_embed_large.pt",
+      "blobId": "886eaf0064c885b7a718dfe5319915256b86270a",
+      "size": 127142419,
+      "lfs": {
+        "sha256": "0b88693088540651e856ece2a24b39d2c2e65443c69c167ece61e4d8a1541b0a",
+        "size": 127142419,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "bert_embed_womask.pt",
+      "blobId": "2036c7bc21313cfdf91d5fe3e30ff6854dc3d6d8",
+      "size": 95354459,
+      "lfs": {
+        "sha256": "5f4cc4151e181058e6e048baab06a99719e1324b195c3aca9976ea30cead2003",
+        "size": 95354459,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "detect_1120.log",
+      "blobId": "584d937d7292b8b3e21fe50507605e39eef39069",
+      "size": 728608
+    },
+    {
+      "rfilename": "detect_672.log",
+      "blobId": "6213e976fe98e4e8a84fc5e7cb22ad8a9415f8d6",
+      "size": 650721
+    },
+    {
+      "rfilename": "instance_1120.log",
+      "blobId": "613fbc6ab7c8733a52aef33ba528df71a00e0e35",
+      "size": 796050
+    },
+    {
+      "rfilename": "semseg.log",
+      "blobId": "56198b0129d1dc2c8f8db0c22f0b64538c112b78",
+      "size": 1132931
+    },
+    {
+      "rfilename": "single_caption.log",
+      "blobId": "ca167dc0593061a4d606cd1093911e9a4d064eb7",
+      "size": 741633
+    },
+    {
+      "rfilename": "single_ground.log",
+      "blobId": "d2eaa7e1d6d89eea98ef990651b6caa24ab74fcb",
+      "size": 753385
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-instruction.pth",
+      "blobId": "b475a3a0a835402379652cfaca9a4306c4a297bf",
+      "size": 3249552189,
+      "lfs": {
+        "sha256": "ac8ac3749af1d6adcf5dffe6fdc4e4da18a2024bf70da82a71ca32f0d8e17347",
+        "size": 3249552189,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-1344/merge.sh",
+      "blobId": "f5ce69f85cf43e4a4f92afefb3f2febf4661aa4c",
+      "size": 68
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-1344/ufo-internvl2-8b-multi-1344aa",
+      "blobId": "e1c3e00acc085910437be651095832760f857369",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "6bcf0508b1395bc204cb46d57a4ca046ca08fc082f9b640b07a5a6efc446405b",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-1344/ufo-internvl2-8b-multi-1344ab",
+      "blobId": "15447249d63c113c07f4b125ec5ffdbe12bfb706",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "3253aef79fc52e329f8252606a17bf50f2e65e681928f9612803f2f5fa58e90d",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-1344/ufo-internvl2-8b-multi-1344ac",
+      "blobId": "04fca8325f6312e055a65a1bf4d7bbe7032861c0",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "d207bf673bd13a2a006dcef64da10fbaafb687f05c7cf14247a7b6f23407f655",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-1344/ufo-internvl2-8b-multi-1344ad",
+      "blobId": "2deb595c81a594dc61304190ca7c8cda97d5a055",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "20f0410afb0c8465608d6b5baf505c18979b5f0ce3c82cf1dea24b2a240f4b91",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-1344/ufo-internvl2-8b-multi-1344ae",
+      "blobId": "7003585c79ca9ef25c468c7f4dcbb1365f7129d9",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "da4ebe9474c015ddc39b13ed36ecef0c1672d0857a3d5efb14c397e2d30d019c",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-1344/ufo-internvl2-8b-multi-1344af",
+      "blobId": "13eb1f5fc8e6fb6fcc61976ddefc731f52692ada",
+      "size": 89436626,
+      "lfs": {
+        "sha256": "50c4fddd90849d98ba42f828c1c8cbdb4c605ff3e095123ccf5f5395639d584e",
+        "size": 89436626,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-448/merge.sh",
+      "blobId": "58f4a698270b23e5cdba439d11d3561153f3faaf",
+      "size": 66
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-448/ufo-internvl2-8b-multi-448.pthaa",
+      "blobId": "95092e91251f672962f4b420a3d1e0e371ca92a1",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "cb5041bc2a7ae16d6b70eb2de6e10ff60035b4551f694d376f35907f9951709a",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-448/ufo-internvl2-8b-multi-448.pthab",
+      "blobId": "d6f18242d410ade1cedd9de91353a98578d985ad",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "058cdf0d042afcf79bf607ef795e1fb8ae4d9e9169e9c67a505a792761a8a5f9",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-448/ufo-internvl2-8b-multi-448.pthac",
+      "blobId": "b71131f8b382b1e33122130af5002259667e6e43",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "9e1b742cd009bb2155de32c3d4353f24e720896fd9303957010201ef9b666c68",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-448/ufo-internvl2-8b-multi-448.pthad",
+      "blobId": "f7527c87ae84d7133b0381ed8b51d97b75d6709b",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "08ccaa98a26291cff4314cba3104005ee0f3cf1aad9bcb5f1bddd040d11b31b5",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-448/ufo-internvl2-8b-multi-448.pthae",
+      "blobId": "158e4da42efa4ce40e066c059dc30fd303c4e0e4",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "7754a1984d2df0141ecd0c53a1e4f6a18fd02a14b4ad13cdeb30911a6e38bcae",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-448/ufo-internvl2-8b-multi-448.pthaf",
+      "blobId": "2a31419500421318fca344baecbbe35d48cb1c23",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "58e52200c5be737fc464c0f60c957c825cfc97a3651ef8be32b581d23073ab1a",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-448/ufo-internvl2-8b-multi-448.pthag",
+      "blobId": "e3ffd73db9c818480c249742cea58195f22fd4d9",
+      "size": 89436626,
+      "lfs": {
+        "sha256": "a48bc0e714926bed44248fd321c2d1bd2ec8943b8d1deb266ec076b174623fff",
+        "size": 89436626,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-896/merge.sh",
+      "blobId": "1449535c0b116af4da9492b766ba730d4c5a73de",
+      "size": 66
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-896/ufo-internvl2-8b-multi-896aa",
+      "blobId": "d2d6dafd44ba13317e860485347f0afda6d6e502",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "1e84e04f491faa924fed3efce30e3be12e163a1b3e3463a3457e978b36ba4c82",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-896/ufo-internvl2-8b-multi-896ab",
+      "blobId": "eec524d7b9d91ed2243020c7e1f01e86b6ae5146",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "c7fecabc99652085d53ba4c9b4f7a6b74eba5c382bf7c72a9b7b1957f25aebfa",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-896/ufo-internvl2-8b-multi-896ac",
+      "blobId": "9c2dcde48bf8c915e82d403d5a88781303734cf4",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "37e08d77c5940282a65396b9b61e901b15e538e812c350d401fc2c2bcd47f916",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-896/ufo-internvl2-8b-multi-896ad",
+      "blobId": "519b4a7930171bb2f384c0f1e9fa6171a0dc7e92",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "387b5bd291e040ba2fcb7c2495fd4c4f4e160e84160207b1305a9e241383256a",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-896/ufo-internvl2-8b-multi-896ae",
+      "blobId": "12dfc12ace72dcb83f15a35a17b36a659d015965",
+      "size": 6442450944,
+      "lfs": {
+        "sha256": "e22f21e0174a878f3e362c25fa9934fe86e87e1720ac082dd84959310b033251",
+        "size": 6442450944,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-multi-896/ufo-internvl2-8b-multi-896af",
+      "blobId": "6b35430d7370d3ab342401c2d5012d66a9c5cb14",
+      "size": 89436626,
+      "lfs": {
+        "sha256": "e4b822cbbc874c5924796fa47bf081d1239c3cb92fe148e48b7d784876a4f2d8",
+        "size": 89436626,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-reasonseg.pth",
+      "blobId": "0f9c241ab9d2567e78634acde42f882f543cbb5f",
+      "size": 3249551515,
+      "lfs": {
+        "sha256": "1901800de31593d74c6b5ac009fee9437bd121bd52e7b2e52f6074967c234a8b",
+        "size": 3249551515,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-rec.pth",
+      "blobId": "a53223f7671d4747865a1c3e594e42d48c92859c",
+      "size": 3249549429,
+      "lfs": {
+        "sha256": "bcd64ba0a30c5b72c714391b41b963848feb6a7d7c0c4cb45c0245fdf397b80e",
+        "size": 3249549429,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2-8b-res.pth",
+      "blobId": "72181e8bb2344ba738c3a975c913bcaab8d0e566",
+      "size": 3249549429,
+      "lfs": {
+        "sha256": "90f400772664d1b8b34ae4dcc02bb74bc2e749fc5bb6f49d5092c4b6bcc57c4b",
+        "size": 3249549429,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2_5-8b-instruction-896.pth",
+      "blobId": "8d35b5d27357792f4a5932862ba4801c15cecc2f",
+      "size": 3108380282,
+      "lfs": {
+        "sha256": "7608fe3c63fe090d24ccd7c953796db483411494285215d6434a226d5e7f40bb",
+        "size": 3108380282,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2_5-8b-reasonseg.pth",
+      "blobId": "e356c12e4500169779881a85cb43051e891232c8",
+      "size": 3108380282,
+      "lfs": {
+        "sha256": "c5d2b50950e0cb0b8681fb703b4f5323db27ed24b2400aa0f4695aa1b7a054d2",
+        "size": 3108380282,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2_5-8b-rec.pth",
+      "blobId": "8fdbad03a55cc62c8b4a0e4a3a6d956097835cac",
+      "size": 3108648533,
+      "lfs": {
+        "sha256": "670832a3e67fac873209bf91b9daf172d2bbca4981aeba63651f58b009cb4a1d",
+        "size": 3108648533,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-internvl2_5-8b-res.pth",
+      "blobId": "1b236a186fe3ec4e6dacf0e92f35971f8dc796d9",
+      "size": 3108380282,
+      "lfs": {
+        "sha256": "d779c03f847bf2e681182a9d353ae4af64bcd3921ffa1209d3f293690d65eacc",
+        "size": 3108380282,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-llava-1.5-7b-instruction.pth",
+      "blobId": "dd5b5bca77504829b0a1b91abad62d673d9368f3",
+      "size": 1217932304,
+      "lfs": {
+        "sha256": "a7cb9bd3c350e8b88c44b8210792d8dac9e8ede09692010ebf037faf678dc73e",
+        "size": 1217932304,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-llava-1.5-7b-reasonseg.pth",
+      "blobId": "aa4ffbe3dbb2bc80abff41899db790a49e3552d4",
+      "size": 1217931372,
+      "lfs": {
+        "sha256": "995ddf64d59e374923137f7bd656b436784e56d8e191578cb7a3c91f36384432",
+        "size": 1217931372,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-llava-1.5-7b-rec.pth",
+      "blobId": "024522d599561f1201b720f14e95e533a642abf0",
+      "size": 1217928512,
+      "lfs": {
+        "sha256": "ca4c94af7682f5885003762705b378a434b08bc47a64a55f0b61260227faa405",
+        "size": 1217928512,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-llava-1.5-7b-res.pth",
+      "blobId": "9d87527f866afdf967e3a9211b51db4c20831feb",
+      "size": 1217928512,
+      "lfs": {
+        "sha256": "0c242c56f5c1448f07f51cb95e4553825237dee1ba69054b6afeceb85182890d",
+        "size": 1217928512,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-vit-b-multi.pth",
+      "blobId": "971e3b16c31fd82412d96177224e14dcee6a1420",
+      "size": 623675626,
+      "lfs": {
+        "sha256": "052362dfa6bcc87556791994825bcd01a7e1860a4d3bb370282e24d5fb8fcd8b",
+        "size": 623675626,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "ufo-vit-b-single-caption.pth",
+      "blobId": "d7c64c5628f54a16a895f0a40877ab5787ea59bf",
+      "size": 623677106,
+      "lfs": {
+        "sha256": "e65df9c52e2e6b654e52bd50f3131e9189e2777323b4ddd99b992711340d788b",
+        "size": 623677106,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "ufo-vit-b-single-det.pth",
+      "blobId": "9b09f4c1f5681685a48e2d99eb58bc497203aa59",
+      "size": 623675986,
+      "lfs": {
+        "sha256": "9460c26ead097a29636ba20e5fe943471c602ebc940f0a0a3be4203bb74d1a7c",
+        "size": 623675986,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "ufo-vit-b-single-ground.pth",
+      "blobId": "37ef4ecd22239413d7e2a538e613409afd61408e",
+      "size": 623676842,
+      "lfs": {
+        "sha256": "e47d26f8fd14f848f6a8adb20417bf93d6c7e4a3623555cf5ae4e8bb3211c6b0",
+        "size": 623676842,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "ufo-vit-b-single-insseg.pth",
+      "blobId": "a04a0efdddf09202e2dbd1f65f180859a133d773",
+      "size": 623679914,
+      "lfs": {
+        "sha256": "604f62a237772f09f6981b243ee0667890f861ff0ef384133bcc9e3245889c36",
+        "size": 623679914,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "ufo-vit-b-single-semseg.pth",
+      "blobId": "eef752bf9452b1eb174873cb8a004b3a3b488f3e",
+      "size": 613931434,
+      "lfs": {
+        "sha256": "eae1d14f00aa8bb10316564ff12d939fc6b65068ac4afd5d49cabbdfc78360f7",
+        "size": 613931434,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "ufo-vit-h-multi.pth",
+      "blobId": "120e915b6715bfe49c55c0ecb92612c3fbb62076",
+      "size": 3180072442,
+      "lfs": {
+        "sha256": "1f54c615676422d3a43dd75c4bb698db3ed6314aa92d53006bfe4284762244ed",
+        "size": 3180072442,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ufo-vit-l-multi.pth",
+      "blobId": "02f46dba9a6686bc6cbb7efbcb7c805fee7b3df5",
+      "size": 1662718426,
+      "lfs": {
+        "sha256": "7727653b7fd5f1256465e1ca1e42c9412bbe4cf79a1a020af03c46013b04145e",
+        "size": 1662718426,
+        "pointerSize": 135
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "ovis25",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.12",
+  "python_patch": "3.12.15",
+  "requirements": "configs/environments/requirements/dc536550c90f.txt",
+  "extensions": {},
+  "source_builds": {},
+  "additional_packages": [],
+  "rgb_imports": {
+    "torch": {
+      "version": "2.8.0+cu128",
+      "module": ".venvs/griffong/runtime/torch/__init__.py",
+      "distribution_version": "2.8.0"
+    },
+    "torchvision": {
+      "version": "0.23.0+cu128",
+      "module": ".venvs/griffong/runtime/torchvision/__init__.py",
+      "distribution_version": "0.23.0"
+    },
+    "transformers": {
+      "version": "4.51.3",
+      "module": ".venvs/ovis25/lib/python3.12/site-packages/transformers/__init__.py",
+      "distribution_version": "4.51.3"
+    },
+    "tokenizers": {
+      "version": "0.21.4",
+      "module": ".venvs/ovis25/lib/python3.12/site-packages/tokenizers/__init__.py",
+      "distribution_version": "0.21.4"
+    },
+    "huggingface-hub": {
+      "version": "0.36.2",
+      "module": ".venvs/griffong/runtime/huggingface_hub/__init__.py",
+      "distribution_version": "0.36.2"
+    },
+    "numpy": {
+      "version": "2.2.6",
+      "module": ".venvs/griffong/runtime/numpy/__init__.py",
+      "distribution_version": "2.2.6"
+    },
+    "pillow": {
+      "version": "12.3.0",
+      "module": ".venvs/griffong/runtime/PIL/__init__.py",
+      "distribution_version": "12.3.0"
+    },
+    "accelerate": {
+      "version": "1.11.0",
+      "module": ".venvs/karl/lib/python3.12/site-packages/accelerate/__init__.py",
+      "distribution_version": "1.11.0"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": [
+        "griffong",
+        "karl",
+        "ovis25"
+      ]
+    },
+    "t": {
+      "package_views": [
+        "karl",
+        "ovis25",
+        "ovis25_t_zenith"
+      ]
+    },
+    "rgbt": {
+      "package_views": []
+    },
+    "efficiency": {
+      "package_views": [
+        "karl",
+        "ovis25",
+        "ovis25_t_zenith"
+      ]
+    }
+  }
+}

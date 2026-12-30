@@ -1,0 +1,106 @@
+{
+  "id": "microsoft/kosmos-2-patch14-224",
+  "sha": "e91cfbcb4ce051b6a55bfb5f96165a3bbf5eb82c",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "1c0c7e1c453fd60e7b1fd0b11f862dfd055db247",
+      "size": 1567
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "5086309d8355b9781574eb8dcabc8f66016f3e5f",
+      "size": 15773
+    },
+    {
+      "rfilename": "added_tokens.json",
+      "blobId": "277cf9f3dcaa89d61935ad74be9cc1733db41199",
+      "size": 32001
+    },
+    {
+      "rfilename": "annotated_snowman.jpg",
+      "blobId": "2c2e31bb35c9d994a63700d690174022d29ce17a",
+      "size": 123955
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "add00fce3e386fa0294f2a73d447e8aa11e26184",
+      "size": 4452
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "87b23d327391234799a03dad5ab88faffaf9a8da",
+      "size": 137
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "c236f5aef5e40b7402913a5e3b009f7e2cbabef0",
+      "size": 6658052808,
+      "lfs": {
+        "sha256": "051bf4b62a25429f4d542d11ec0c07a4ac1aac91003d3bf301133c6913008cbf",
+        "size": 6658052808,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "1384102025a8eca8951125c49e92fa049ff35da5",
+      "size": 534
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "551f047f8e17624d56a382ce3e500bd4be89bb11",
+      "size": 6658242717,
+      "lfs": {
+        "sha256": "47e771fe58dd4de2d814655e67ec034b3637b09114869415f071486c4a1c2ec0",
+        "size": 6658242717,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "sentencepiece.bpe.model",
+      "blobId": "e65ae496ce3e43dd75e534fdc9da1e91a2ff44df",
+      "size": 1363614,
+      "lfs": {
+        "sha256": "3a60b4d1d1d8f70c8b2569c94540d4d9b7c694fd32e7a428ad0dcffaafaa3beb",
+        "size": 1363614,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "snowman.jpg",
+      "blobId": "f6aac13d005187fe2066342535ee9b23c19ea509",
+      "size": 103645
+    },
+    {
+      "rfilename": "snowman.png",
+      "blobId": "ca0b4ad5c2a05bbeb4c6aee3ee4dbbd96fcfc606",
+      "size": 1357598,
+      "lfs": {
+        "sha256": "b97825997df04bd823207fd145331ffc3c3b62ec4e3a3adaac83c93debe87bdf",
+        "size": 1357598,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "4e682704687adf86cd992830e4dfd2a741eaee9b",
+      "size": 1064
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "0cc79f6fdeabad20cff94f8e2d69895849189e8a",
+      "size": 4698210
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "2476b2f9830be3dd535bba7872fbfa908359afe8",
+      "size": 190658
+    },
+    {
+      "rfilename": "two_dogs.jpg",
+      "blobId": "a9421c79105deacce3b88230f15c062ea0e2ec96",
+      "size": 80024
+    }
+  ]
+}

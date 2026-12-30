@@ -1,0 +1,94 @@
+{
+  "rgb": {
+    "model": "Kangheng/PR1-Qwen2-VL-2B-Grounding",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "vllm": "0.10.2"
+    },
+    "preprocessing": "official AutoProcessor + process_vision_info; native dynamic image size; no size override",
+    "precision": "official vLLM dtype=auto; no quantization",
+    "prompt": "Output the bounding box of the {expression} in the image.",
+    "generation": {
+      "temperature": 0,
+      "repetition_penalty": 1.05,
+      "max_tokens": 512,
+      "skip_special_tokens": false
+    },
+    "parsing": "official extract_bbox_answer: regex precedence, box_start selects normalized1000 coordinates; otherwise float coordinates, int(x*1000) then scale back to pixels; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "t": {
+    "model": "Kangheng/PR1-Qwen2-VL-2B-Grounding",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "vllm": "0.10.2"
+    },
+    "input_modality": "T",
+    "preprocessing": "thermal uint8 first channel repeat3 lossless original-size PNG; official AutoProcessor + process_vision_info; native dynamic image size; no size override",
+    "precision": "official vLLM dtype=auto; no quantization",
+    "prompt": "Output the bounding box of the {expression} in the image.",
+    "generation": {
+      "temperature": 0,
+      "repetition_penalty": 1.05,
+      "max_tokens": 512,
+      "skip_special_tokens": false
+    },
+    "parsing": "official extract_bbox_answer: regex precedence, box_start selects normalized1000 coordinates; otherwise float coordinates, int(x*1000) then scale back to pixels; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "rgbt": {
+    "model": "Kangheng/PR1-Qwen2-VL-2B-Grounding",
+    "revision": "5188f825279a9c11a212678f35baf12631b55070",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen original vLLM32block Qwen2-VL vision+merger raw A+B, public native precomputed image embeddings + original single image grid before language",
+    "input_policy": "original RGB / stored uint8 T channel0 repeat3; original AutoProcessor/process_vision_info dynamic native resolution no overrides",
+    "expression_policy": "verbatim expression",
+    "prompt": "Output the bounding box of the {expression} in the image.",
+    "generation": {
+      "temperature": 0,
+      "repetition_penalty": 1.05,
+      "max_tokens": 512,
+      "skip_special_tokens": false
+    },
+    "precision": "original vLLM0.10.2 auto/unquantized BF16",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6",
+      "vllm": "0.10.2",
+      "qwen-vl-utils": "0.0.14"
+    }
+  },
+  "efficiency": {
+    "method": "PR1-Grounding-2B original RGB REC",
+    "preprocessing": "official AutoProcessor + process_vision_info; native dynamic image size; no size override",
+    "precision": "official vLLM dtype=auto; no quantization",
+    "prompt": "Output the bounding box of the {expression} in the image.",
+    "generation": {
+      "temperature": 0,
+      "repetition_penalty": 1.05,
+      "max_tokens": 512,
+      "skip_special_tokens": false
+    },
+    "parsing": "official extract_bbox_answer: regex precedence, box_start selects normalized1000 coordinates; otherwise float coordinates, int(x*1000) then scale back to pixels; no GT selection",
+    "batch_size": 1
+  }
+}

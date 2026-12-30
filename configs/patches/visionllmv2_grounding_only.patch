@@ -1,0 +1,108 @@
+diff --git a/VisionLLMv2/visionllmv2/model/configuration_visionllmv2.py b/VisionLLMv2/visionllmv2/model/configuration_visionllmv2.py
+index cf3665b..14dcdb9 100644
+--- a/VisionLLMv2/visionllmv2/model/configuration_visionllmv2.py
++++ b/VisionLLMv2/visionllmv2/model/configuration_visionllmv2.py
+@@ -16,8 +16,6 @@ from .internlm2.configuration_internlm2 import InternLM2Config
+ # atom tools
+ from .grounding_dino.configuration_grounding_dino import GroundingDinoConfig
+ from .unipose.configuration_unipose import UniPoseConfig
+-from .stable_diffusion.modeling_sd import StableDiffusionWithLLMEmbConfig
+-from .instruct_pix2pix.modeling_instruct_pix2pix import InstructPix2PixWithLLMEmbConfig
+ 
+ logger = logging.get_logger(__name__)
+ 
+@@ -98,6 +96,7 @@ class VisionLLMv2Config(PretrainedConfig):
+ 
+         self.use_sd = use_sd
+         if self.use_sd:
++            from .stable_diffusion.modeling_sd import StableDiffusionWithLLMEmbConfig
+             if sd_config is None:
+                 sd_config = {}
+                 logger.info("sd_config is None. Initializing the StableDiffusionWithLLMEmbConfig with default values.")
+@@ -105,6 +104,7 @@ class VisionLLMv2Config(PretrainedConfig):
+ 
+         self.use_ip2p = use_ip2p
+         if self.use_ip2p:
++            from .instruct_pix2pix.modeling_instruct_pix2pix import InstructPix2PixWithLLMEmbConfig
+             if ip2p_config is None:
+                 ip2p_config = {}
+                 logger.info("ip2p_config is None. Initializing the InstructPix2PixWithLLMEmbConfig with default values.")
+diff --git a/VisionLLMv2/visionllmv2/model/grounding_dino/modeling_ov_grounding_dino_mask_dn.py b/VisionLLMv2/visionllmv2/model/grounding_dino/modeling_ov_grounding_dino_mask_dn.py
+index 43feb59..4fd1f02 100644
+--- a/VisionLLMv2/visionllmv2/model/grounding_dino/modeling_ov_grounding_dino_mask_dn.py
++++ b/VisionLLMv2/visionllmv2/model/grounding_dino/modeling_ov_grounding_dino_mask_dn.py
+@@ -59,8 +59,16 @@ import torch.utils.checkpoint as checkpoint
+ from timm.models.layers import trunc_normal_, DropPath
+ from mmcv.runner import _load_checkpoint
+ from mmcv.cnn import constant_init, trunc_normal_init
+-from mmdet.utils import get_root_logger
+-from mmdet.models.builder import BACKBONES
++if os.environ.get('VISIONLLMV2_GROUNDING_ONLY') == '1':
++    # The released 7B REC checkpoint uses Transformers Swin, not InternImage.
++    # Avoid importing all of mmdet's unrelated CUDA operators for this branch.
++    from mmcv.utils import Registry
++    BACKBONES = Registry('unused_internimage_backbones')
++    def get_root_logger():
++        return logging.get_logger(__name__)
++else:
++    from mmdet.utils import get_root_logger
++    from mmdet.models.builder import BACKBONES
+ try:
+     from ..ops_dcnv3 import modules as opsm
+ except:
+@@ -5206,4 +5214,4 @@ class GroundingDinoInternImageBackbone(nn.Module):
+             # downsample pixel_mask to match shape of corresponding feature_map
+             mask = nn.functional.interpolate(pixel_mask[None].float(), size=feature_map.shape[-2:]).to(torch.bool)[0]
+             out.append((feature_map, mask))
+-        return out
+\ No newline at end of file
++        return out
+diff --git a/VisionLLMv2/visionllmv2/model/modeling_visionllmv2.py b/VisionLLMv2/visionllmv2/model/modeling_visionllmv2.py
+index 924d65d..0c1b093 100644
+--- a/VisionLLMv2/visionllmv2/model/modeling_visionllmv2.py
++++ b/VisionLLMv2/visionllmv2/model/modeling_visionllmv2.py
+@@ -1,6 +1,7 @@
+ """
+ VisionLLMv2 model
+ """
++from __future__ import annotations
+ 
+ from dataclasses import dataclass
+ import json
+@@ -30,12 +31,8 @@ from .grounding_dino.modeling_ov_grounding_dino_mask_dn import GroundingDinoObje
+ from .grounding_dino.modeling_ov_grounding_dino_mask_dn import OVGroundingDinoForObjectDetection
+ 
+ # pose
+-from .unipose.modeling_unipose import UniPose
+-from .unipose.modeling_unipose import UniPoseOutput
+ 
+ # gen/edit
+-from .stable_diffusion.modeling_sd import StableDiffusionWithLLMEmb, StableDiffusionWithLLMEmbOutput
+-from .instruct_pix2pix.modeling_instruct_pix2pix import InstructPix2PixWithLLMEmb, InstructPix2PixWithLLMEmbOutput
+ 
+ from ..constant import IGNORE_INDEX, DEFAULT_TOKENS
+ from ..util.box_ops import box_cxcywh_to_xyxy
+@@ -199,6 +196,7 @@ class VisionLLMv2Model(VisionLLMv2PreTrainedModel):
+ 
+         self.use_unipose = config.use_unipose
+         if self.use_unipose:
++            from .unipose.modeling_unipose import UniPose
+             if unipose is not None:
+                 self.unipose = unipose
+             else:
+@@ -206,6 +204,7 @@ class VisionLLMv2Model(VisionLLMv2PreTrainedModel):
+ 
+         self.use_sd = config.use_sd
+         if self.use_sd:
++            from .stable_diffusion.modeling_sd import StableDiffusionWithLLMEmb
+             if sd is not None:
+                 self.sd = sd
+             else:
+@@ -213,6 +212,7 @@ class VisionLLMv2Model(VisionLLMv2PreTrainedModel):
+ 
+         self.use_ip2p = config.use_ip2p
+         if self.use_ip2p:
++            from .instruct_pix2pix.modeling_instruct_pix2pix import InstructPix2PixWithLLMEmb
+             if ip2p is not None:
+                 self.ip2p = ip2p
+             else:

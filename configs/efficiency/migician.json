@@ -1,0 +1,94 @@
+{
+  "model": "Michael4933/Migician",
+  "checkpoint_integrity": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": {
+      "model-00001-of-00004.safetensors": "66c7e394d26ea09942e4947537bf603e5eb09725a987a3c97e16d90ca83a11bc",
+      "model-00002-of-00004.safetensors": "3e4e2c900b09255bf8a84d76382cda16a06a062afd28274355afe94d9592cbf7",
+      "model-00003-of-00004.safetensors": "e411b12cc03047b7e32c6180dd6669030d3c87580c1ccc928724abadd6b54b26",
+      "model-00004-of-00004.safetensors": "4a4238a5c8741815692bc47e8c509479a7bfc1ecc480e8f8d81d9e94e7d5c349",
+      "tokenizer.json": "091aa7594dc2fcfbfa06b9e3c22a5f0562ac14f30375c13af7309407a0e67b8a"
+    },
+    "selected_files": null
+  },
+  "official_model_card_revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+  "official_code_revision": "7b868a20f762a97f4d1f28d1d4b3b28675b2490d",
+  "official_eval_sha256": "7d262ae359ece9f45cdc714c2ab17a974050e37eba05338325014d0f6dcd8be4",
+  "official_utils_sha256": "ad6b80acc762c6208eb1cb0fa3705f525ea921ffae85a256c506bd82cc24de0c",
+  "evaluator_sha256": "67ccff77013aff0a8ce58dc80d27ca8359a466976b99b7ca697bf25e576ab516",
+  "runtime_versions": {
+    "torch": "2.8.0",
+    "transformers": "4.45.2",
+    "qwen-vl-utils": "0.0.8",
+    "flash-attn": "2.8.3.post2"
+  },
+  "parser_sha256": "d9e5f8b05735595c4e99adb4e79c11774b75572bb196c9bf3e026c69d73f155a",
+  "processor_configuration_sha256": {
+    "config.json": "7c835165f08e8b4e3da08340a65279cb3d95f1f7b87abead48259d84324f7c3f",
+    "preprocessor_config.json": "8885ee26f126992101959631b5bc8cd2767da5cdae05a89f2989426e5dab0069",
+    "tokenizer_config.json": "1c2d11c02a8e44c762fbd1745b08148b60445e7a2de5ab6aa0814e223dc5b364",
+    "added_tokens.json": "7fa54985b58718a8fdb4f4d97484c4bd908db114847675e4bf3afe3e1d5d7bd4",
+    "generation_config.json": "2f8fa12f569c384fb1907845882cb9fa382fdadcb25a92751ff6b220f764dadf",
+    "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+  },
+  "rgb_only": true,
+  "target_dataset_training": false,
+  "record_limit": null,
+  "preprocessing": "official MIG-Bench qwen2_process/qwen2_respond: original RGB -> process_vision_info -> checkpoint AutoProcessor defaults; dynamic aspect ratio, no custom pixel budget",
+  "precision": "official BF16 + flash_attention_2; no quantization",
+  "prompt": "Give the bounding box of the region this sentence refers to: <|object_ref_start|>{expression}<|object_ref_end|>.Format:<|box_start|>(x1,y1),(x2,y2)<|box_start|>. Don't generate addtional words.",
+  "generation": {
+    "max_new_tokens": 128,
+    "other_parameters": "checkpoint generation_config unchanged",
+    "seed": 1234
+  },
+  "parsing": "official completion-only decode; utils.extract_bbox fallbacks; official migician_eval y scaling (y1*1.05,y2*1.10 capped .999, rounded .001); first box as official calculate_iou for multi-box outputs; original image coordinate recovery; no GT selection",
+  "metric": "float32 IoU >= 0.5/0.7; invalid/degenerate boxes are misses; inference errors abort",
+  "datasets": [
+    "rgbtvg_flir",
+    "rgbtvg_m3fd",
+    "rgbtvg_mfad"
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test",
+    "testA",
+    "testB",
+    "testC"
+  ],
+  "annotations": {
+    "rgbtvg_flir": {
+      "train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+      "val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+      "test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+      "testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+      "testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+      "testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e"
+    },
+    "rgbtvg_m3fd": {
+      "train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+      "val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+      "test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+      "testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+      "testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+      "testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19"
+    },
+    "rgbtvg_mfad": {
+      "train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+      "val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+      "test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+      "testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+      "testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+      "testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+    }
+  },
+  "versions": {
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "transformers": "4.45.2",
+    "Pillow": "12.3.0",
+    "huggingface-hub": "0.36.2"
+  }
+}

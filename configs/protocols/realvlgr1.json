@@ -1,0 +1,77 @@
+{
+  "rgb": {
+    "model": "cslinfeili/RealVLG-R1_GSPO_Bbox_3B",
+    "revision": "b1a3bf631285d3bf5bdaef90d8de07f1bb2bacc0",
+    "input_modality": "RGB",
+    "preprocessing": "official AutoProcessor default image processor; original RGB via qwen_vl_utils.process_vision_info; dynamic resolution",
+    "prompt": "Predict the bounding box of the referred object in the image based on the instruction: \"{expression}\". First output the thinking process in <think></think> tags and then output the final answer in <answer></answer> tags. Follow the format: <think>thinking</think>\n<answer>(x_min,y_min),(x_max,y_max)</answer>",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 512
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.0",
+      "qwen-vl-utils": "0.0.14",
+      "accelerate": "1.11.0"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "cslinfeili/RealVLG-R1_GSPO_Bbox_3B",
+    "revision": "b1a3bf631285d3bf5bdaef90d8de07f1bb2bacc0",
+    "input_modality": "T first stored uint8 channel repeated3",
+    "preprocessing": "official AutoProcessor default image processor; original-size repeated thermal channels via qwen_vl_utils.process_vision_info; dynamic resolution",
+    "prompt": "Predict the bounding box of the referred object in the image based on the instruction: \"{expression}\". First output the thinking process in <think></think> tags and then output the final answer in <answer></answer> tags. Follow the format: <think>thinking</think>\n<answer>(x_min,y_min),(x_max,y_max)</answer>",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 512
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.0",
+      "qwen-vl-utils": "0.0.14",
+      "accelerate": "1.11.0"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "cslinfeili/RealVLG-R1_GSPO_Bbox_3B",
+    "revision": "b1a3bf631285d3bf5bdaef90d8de07f1bb2bacc0",
+    "official_prompt": "Predict the bounding box of the referred object in the image based on the instruction: \"{expression}\". First output the thinking process in <think></think> tags and then output the final answer in <answer></answer> tags. Follow the format: <think>thinking</think>\n<answer>(x_min,y_min),(x_max,y_max)</answer>",
+    "preprocessing": "official Qwen2.5-VL AutoProcessor and qwen_vl_utils dynamic-resolution still-image path; each original-size RGB and repeated-channel thermal image is encoded independently",
+    "input_modality": "RGB+T",
+    "fusion": "frozen native Qwen2.5-VL visual+merger output RGB + T before original language image-token scatter",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 512
+    },
+    "precision": "BF16; official FlashAttention2; one frozen model replica per GPU",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.0",
+      "qwen-vl-utils": "0.0.14",
+      "accelerate": "1.11.0",
+      "flash-attn": "2.8.3.post2",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6"
+    }
+  },
+  "efficiency": {
+    "method": "RealVLG-R1-GSPO-Bbox-3B original RGB REC",
+    "prompt": "Predict the bounding box of the referred object in the image based on the instruction: \"{expression}\". First output the thinking process in <think></think> tags and then output the final answer in <answer></answer> tags. Follow the format: <think>thinking</think>\n<answer>(x_min,y_min),(x_max,y_max)</answer>",
+    "preprocessing": "official AutoProcessor default image processor; original RGB via qwen_vl_utils.process_vision_info; dynamic resolution",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 512
+    },
+    "parsing": "official answer-tag tuple parser (full-text fallback); original-image pixel xyxy, as in official eval_bbox.py; no scaling or clipping"
+  }
+}

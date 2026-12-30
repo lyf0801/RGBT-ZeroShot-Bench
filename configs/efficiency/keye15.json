@@ -1,0 +1,70 @@
+{
+  "annotations_sha256": {
+    "rgbtvg_flir/test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+    "rgbtvg_flir/testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+    "rgbtvg_flir/testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+    "rgbtvg_flir/testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e",
+    "rgbtvg_flir/train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+    "rgbtvg_flir/val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+    "rgbtvg_m3fd/test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+    "rgbtvg_m3fd/testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+    "rgbtvg_m3fd/testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+    "rgbtvg_m3fd/testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19",
+    "rgbtvg_m3fd/train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+    "rgbtvg_m3fd/val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+    "rgbtvg_mfad/test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+    "rgbtvg_mfad/testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+    "rgbtvg_mfad/testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+    "rgbtvg_mfad/testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd",
+    "rgbtvg_mfad/train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+    "rgbtvg_mfad/val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db"
+  },
+  "checkpoint_integrity_note": "Pinned existing integrity manifest; this evaluator checks presence, not a fresh weight checksum scan",
+  "checkpoint_manifest_sha256": "62e9ce68d31d9d06b715c39c7065927fda00197d84626862d20e9259b772e588",
+  "datasets": [
+    "rgbtvg_flir",
+    "rgbtvg_m3fd",
+    "rgbtvg_mfad"
+  ],
+  "expression_policy": "verbatim",
+  "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+  "limit": null,
+  "modality": "RGB",
+  "model_key": "keye15",
+  "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+  "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+  "source_sha256": {
+    "evaluate_keye15.py": "480f7bb47fc0ada69ae3b3c03291344d34d4a8c4538f39902876c9282ab66b03",
+    "keye15_runtime.py": "2079602a2c529bb7d5f3e991ebe2a31a60bbb52410ca9359514d9db40b5f4224",
+    "rec_prompts_and_boxes.py": "be3845a2d4e43be36b0a0853d76156c7c74cf9871f9ae0c35f671ef88eae3b6c",
+    "rec_evaluation.py": "0abfc6234ef9db0d78bf6fc73fb50d577fdb9e1ff45cdffc5d0c0e84d01daf50",
+    "rec_bootstrap.py": "92bfc4c6ba909dd7410f9e73554cf97acfcf5d013189685a57357e1a64498c68",
+    "rec_paths.py": "df34094cd653365d643422c41675fe51e6c7c1243bb406cedf5fb71aae75dbbf"
+  },
+  "spec": {
+    "coordinates": "Official Keye1.5 technical report2509.01563v3 section3.1.3/Table1: integer xyxy normalized [0,1000), mapped using original image width/height; author REC task not published",
+    "directory": "keye-vl-1_5-8b",
+    "generation": {
+      "checkpoint_sampling": true,
+      "max_new_tokens": 1024,
+      "mode_token": "/no_think"
+    },
+    "repo": "Kwai-Keye/Keye-VL-1_5-8B",
+    "revision": "b4d413e4f42a3999af1f5ba0e281c7d51d6b93de"
+  },
+  "splits": [
+    "train",
+    "val",
+    "test",
+    "testA",
+    "testB",
+    "testC"
+  ],
+  "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+  "version": "single-image-rec-v1",
+  "versions": {
+    "Pillow": "12.3.0",
+    "torch": "2.8.0",
+    "transformers": "4.56.2"
+  }
+}

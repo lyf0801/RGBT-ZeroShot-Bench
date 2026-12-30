@@ -1,0 +1,100 @@
+{
+  "rgb": {
+    "model": "SY-Xuan/Pink_RefCOCO",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.38.2",
+      "accelerate": "0.27.2",
+      "sentencepiece": "0.2.0"
+    },
+    "preprocessing": "official BaseDataset._construct_transforms: square224 BICUBIC; CLIP normalization; no padding",
+    "precision": "official REC: FP16 LLM/lm_head; CLIP/projector/adapters retain official load dtype; no quantization",
+    "prompt": "official random.choice(VisualGrounding) and llamav2; seeded per split; unused grounding-caption random draw retained",
+    "seed": 0,
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": 0.7,
+      "max_new_tokens": 1024
+    },
+    "parsing": "official eval_vg regex: exactly four matches of digit dot three decimals; scale x/y by original width/height",
+    "versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.38.2",
+      "Pillow": "12.0.0",
+      "huggingface-hub": "0.23.5"
+    }
+  },
+  "t": {
+    "model": "SY-Xuan/Pink_RefCOCO",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.38.2",
+      "accelerate": "0.27.2",
+      "sentencepiece": "0.2.0"
+    },
+    "input_modality": "T",
+    "preprocessing": "thermal uint8 first channel repeat3 lossless original-size PNG; official BaseDataset._construct_transforms: square224 BICUBIC; CLIP normalization; no padding",
+    "precision": "official REC: FP16 LLM/lm_head; CLIP/projector/adapters retain official load dtype; no quantization",
+    "prompt": "official random.choice(VisualGrounding) and llamav2; seeded per split; unused grounding-caption random draw retained",
+    "seed": 0,
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": 0.7,
+      "max_new_tokens": 1024
+    },
+    "parsing": "official eval_vg regex: exactly four matches of digit dot three decimals; scale x/y by original width/height",
+    "versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.38.2",
+      "Pillow": "12.0.0",
+      "huggingface-hub": "0.23.5"
+    }
+  },
+  "rgbt": {
+    "model": "SY-Xuan/Pink_RefCOCO",
+    "revision": "e4b2335acebcf609dfc5f5c0466dc5850486b9d5",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen complete native CLIP+visionadapters/selected-2 patch tokens/mm_projector raw A+B BEFORE original Llama image insertion cast; native text/positions/mask/cache once",
+    "input_policy": "original RGB / stored uint8 T channel0 repeat3; unchanged original224square PILbicubic/CLIPnormalization no padding",
+    "expression_policy": "verbatim expression; original seeded per-split full VisualGrounding choice/unused GroundingCaption draw and llamav2 system256patch tokens",
+    "prompt": "original build_prompts all selected records seed0 reset each split",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": 0.7,
+      "max_new_tokens": 1024
+    },
+    "seed": 0,
+    "precision": "original loader FP16 Llama/lm_head; original CLIP/visionadapters/projector retained FP32; raw sum BEFORE native FP16 cast",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.38.2",
+      "Pillow": "12.0.0",
+      "numpy": "1.26.4",
+      "accelerate": "0.27.2",
+      "safetensors": "0.7.0",
+      "sentencepiece": "0.2.0"
+    }
+  },
+  "efficiency": {
+    "method": "PINK official RGB REC",
+    "preprocessing": "official BaseDataset._construct_transforms: square224 BICUBIC; CLIP normalization; no padding",
+    "precision": "official REC: FP16 LLM/lm_head; CLIP/projector/adapters retain official load dtype; no quantization",
+    "prompt_policy": "official random.choice(VisualGrounding) and llamav2; seeded per split; unused grounding-caption random draw retained",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": 0.7,
+      "max_new_tokens": 1024
+    },
+    "parsing": "official eval_vg regex: exactly four matches of digit dot three decimals; scale x/y by original width/height",
+    "batch_size": 1
+  }
+}

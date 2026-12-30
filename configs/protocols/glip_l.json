@@ -1,0 +1,76 @@
+{
+  "rgb": {
+    "model": "GLIP-L",
+    "precision": "FP32",
+    "fusion": "elementwise mean of matching FPN levels before VL fusion",
+    "text_policy": "whole expression; right truncate at 256 including special tokens"
+  },
+  "t": {
+    "model": "GLIP-L",
+    "input_modality": "T",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "precision": "FP32 same historical RGB",
+    "resize": "Pillow short800 max1333, original GLIP rounding/normalization/padding"
+  },
+  "rgbt": {
+    "model": "GLIP-L",
+    "input_modality": "RGB+T",
+    "fusion": "A+B",
+    "precision": "FP32",
+    "resize": "native paired Pillow short800 max1333; normalization and padding unchanged",
+    "seed": 42
+  },
+  "efficiency": {
+    "method": "GLIP-L",
+    "accepted_inference_protocol": {
+      "setting": "zero-shot target datasets; no parameter updates",
+      "model": "GLIP-L",
+      "precision": "FP32",
+      "checkpoint": "<workspace>/RGBTGrounding/GLIP_baseline/checkpoints/glip_l_mmdet-abfe026b.pth",
+      "arguments": {
+        "model_size": "l",
+        "checkpoint": null,
+        "datasets": [
+          "flir",
+          "m3fd",
+          "mfad"
+        ],
+        "input_modes": [
+          "rgb"
+        ],
+        "all_attributes": false,
+        "short_edge": 800,
+        "max_edge": 1333,
+        "batch_size": 1,
+        "workers": 2,
+        "device": "cuda:0",
+        "output": "runs/custom_official_rgb/glip_l/full",
+        "seed": 42,
+        "log_interval": 50,
+        "dry_run": false,
+        "audit_only": false
+      },
+      "created_utc": "20261027T041947278208Z",
+      "output": "runs/custom_official_rgb/glip_l/full",
+      "status": "completed",
+      "fusion": "elementwise mean of matching FPN levels before VL fusion",
+      "text_policy": "whole expression; right truncate at 256 including special tokens",
+      "selection": "top model score, no GT-based selection; empty prediction is failure",
+      "pretraining_overlap": "Not independently audited; do not claim all images unseen",
+      "parameter_counts": {
+        "total_instantiated_parameters": 629241940,
+        "copied_thermal_visual_parameters": 198840116,
+        "parameters_by_module": {
+          "data_preprocessor": 0,
+          "backbone": 195200820,
+          "neck": 3639296,
+          "bbox_head": 122670060,
+          "language_model": 108891648,
+          "backbone_ir": 195200820,
+          "neck_ir": 3639296
+        }
+      }
+    },
+    "batch_size": 1
+  }
+}

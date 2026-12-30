@@ -1,0 +1,1523 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 2220" width="1000" height="2220" role="img" aria-labelledby="title">
+<title id="title">Table 6. Thermal · Acc@0.7</title>
+<style>
+text{fill:#192535;font:15px Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums;text-anchor:middle}
+.base{fill:#fff}.zebra{fill:#f6f8fa}.head{fill:#eaf0f6}.line{stroke:#cdd8e2;stroke-width:1;fill:none}
+.name{text-anchor:start;font-size:14px}.date,.count{fill:#506175;font-size:13.5px}.label{font-size:14px;font-weight:600}.group{font-weight:700;fill:#203c52}.best{font-weight:700;fill:#05675f}.empty{fill:#8391a0}
+@media(prefers-color-scheme:dark){
+text{fill:#e6edf3}.base{fill:#0d1117}.zebra{fill:#151c25}.head{fill:#1c2938}.line{stroke:#344052}.date,.count{fill:#abc0d3}.group{fill:#e6edf3}.best{fill:#69dec5}.empty{fill:#788da3}
+}
+</style>
+<rect class="base" width="1000" height="2220"/>
+<rect class="head" width="1000" height="64"/>
+<text x="10" y="37" class="name label">Method</text>
+<text x="251.5" y="37" class="label">Release</text>
+<text x="408.33" y="21" class="group">RefFLIR</text>
+<text x="645" y="21" class="group">RefM3FD</text>
+<text x="881.67" y="21" class="group">RefMFAD</text>
+<path class="line" d="M290 32l710 0"/>
+<text x="313.67" y="53" class="label">Val</text>
+<text x="361" y="53" class="label">Test</text>
+<text x="408.33" y="53" class="label">TestA</text>
+<text x="455.67" y="53" class="label">TestB</text>
+<text x="503" y="53" class="label">TestC</text>
+<text x="550.33" y="53" class="label">Val</text>
+<text x="597.67" y="53" class="label">Test</text>
+<text x="645" y="53" class="label">TestA</text>
+<text x="692.33" y="53" class="label">TestB</text>
+<text x="739.67" y="53" class="label">TestC</text>
+<text x="787" y="53" class="label">Val</text>
+<text x="834.33" y="53" class="label">Test</text>
+<text x="881.67" y="53" class="label">TestA</text>
+<text x="929" y="53" class="label">TestB</text>
+<text x="976.33" y="53" class="label">TestC</text>
+<g class="data">
+<text x="10" y="83" class="name">GLIP-L</text>
+<text x="251.5" y="83" class="date">2022-06</text>
+<text x="313.67" y="83">30.6</text>
+<text x="361" y="83">34.9</text>
+<text x="408.33" y="83">51.4</text>
+<text x="455.67" y="83">32.2</text>
+<text x="503" y="83">16.2</text>
+<text x="550.33" y="83">31.0</text>
+<text x="597.67" y="83">29.9</text>
+<text x="645" y="83">54.5</text>
+<text x="692.33" y="83">33.5</text>
+<text x="739.67" y="83">6.8</text>
+<text x="787" y="83">21.3</text>
+<text x="834.33" y="83">22.1</text>
+<text x="881.67" y="83">50.3</text>
+<text x="929" y="83">19.6</text>
+<text x="976.33" y="83">5.0</text>
+</g>
+<rect class="zebra" y="92" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="111" class="name">Kosmos-2</text>
+<text x="251.5" y="111" class="date">2023-06</text>
+<text x="313.67" y="111">23.4</text>
+<text x="361" y="111">31.8</text>
+<text x="408.33" y="111">56.2</text>
+<text x="455.67" y="111">28.9</text>
+<text x="503" y="111">2.8</text>
+<text x="550.33" y="111">23.2</text>
+<text x="597.67" y="111">25.7</text>
+<text x="645" y="111">41.4</text>
+<text x="692.33" y="111">37.9</text>
+<text x="739.67" y="111">3.6</text>
+<text x="787" y="111">18.8</text>
+<text x="834.33" y="111">17.8</text>
+<text x="881.67" y="111">44.0</text>
+<text x="929" y="111">15.8</text>
+<text x="976.33" y="111">1.8</text>
+</g>
+<g class="data">
+<text x="10" y="139" class="name">Shikra-7B</text>
+<text x="251.5" y="139" class="date">2023-06</text>
+<text x="313.67" y="139">19.9</text>
+<text x="361" y="139">27.1</text>
+<text x="408.33" y="139">49.2</text>
+<text x="455.67" y="139">22.0</text>
+<text x="503" y="139">3.6</text>
+<text x="550.33" y="139">16.7</text>
+<text x="597.67" y="139">22.9</text>
+<text x="645" y="139">39.1</text>
+<text x="692.33" y="139">31.8</text>
+<text x="739.67" y="139">2.4</text>
+<text x="787" y="139">15.6</text>
+<text x="834.33" y="139">14.6</text>
+<text x="881.67" y="139">35.1</text>
+<text x="929" y="139">13.1</text>
+<text x="976.33" y="139">1.9</text>
+</g>
+<rect class="zebra" y="148" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="167" class="name">Ferret-13B</text>
+<text x="251.5" y="167" class="date">2023-10</text>
+<text x="313.67" y="167">26.3</text>
+<text x="361" y="167">32.4</text>
+<text x="408.33" y="167">56.8</text>
+<text x="455.67" y="167">29.8</text>
+<text x="503" y="167">3.5</text>
+<text x="550.33" y="167">25.6</text>
+<text x="597.67" y="167">28.5</text>
+<text x="645" y="167">49.8</text>
+<text x="692.33" y="167">39.4</text>
+<text x="739.67" y="167">2.2</text>
+<text x="787" y="167">20.5</text>
+<text x="834.33" y="167">21.1</text>
+<text x="881.67" y="167">50.4</text>
+<text x="929" y="167">19.5</text>
+<text x="976.33" y="167">2.0</text>
+</g>
+<g class="data">
+<text x="10" y="195" class="name">MiniGPT-v2</text>
+<text x="251.5" y="195" class="date">2023-10</text>
+<text x="313.67" y="195">24.2</text>
+<text x="361" y="195">30.6</text>
+<text x="408.33" y="195">55.4</text>
+<text x="455.67" y="195">26.4</text>
+<text x="503" y="195">1.9</text>
+<text x="550.33" y="195">16.1</text>
+<text x="597.67" y="195">24.3</text>
+<text x="645" y="195">42.7</text>
+<text x="692.33" y="195">33.5</text>
+<text x="739.67" y="195">1.8</text>
+<text x="787" y="195">20.9</text>
+<text x="834.33" y="195">20.4</text>
+<text x="881.67" y="195">47.3</text>
+<text x="929" y="195">19.0</text>
+<text x="976.33" y="195">2.4</text>
+</g>
+<rect class="zebra" y="204" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="223" class="name">PINK</text>
+<text x="251.5" y="223" class="date">2023-10</text>
+<text x="313.67" y="223">21.5</text>
+<text x="361" y="223">29.5</text>
+<text x="408.33" y="223">54.1</text>
+<text x="455.67" y="223">24.2</text>
+<text x="503" y="223">2.1</text>
+<text x="550.33" y="223">18.5</text>
+<text x="597.67" y="223">23.9</text>
+<text x="645" y="223">39.3</text>
+<text x="692.33" y="223">36.6</text>
+<text x="739.67" y="223">1.6</text>
+<text x="787" y="223">17.8</text>
+<text x="834.33" y="223">17.1</text>
+<text x="881.67" y="223">44.9</text>
+<text x="929" y="223">15.1</text>
+<text x="976.33" y="223">0.8</text>
+</g>
+<g class="data">
+<text x="10" y="249" class="name">CogVLM-grounding-</text>
+<text x="10" y="266" class="name">generalist-17B</text>
+<text x="251.5" y="258" class="date">2023-11</text>
+<text x="313.67" y="258">47.9</text>
+<text x="361" y="258">55.8</text>
+<text x="408.33" y="258">79.9</text>
+<text x="455.67" y="258">50.6</text>
+<text x="503" y="258">30.2</text>
+<text x="550.33" y="258">49.4</text>
+<text x="597.67" y="258">48.4</text>
+<text x="645" y="258">71.7</text>
+<text x="692.33" y="258">59.6</text>
+<text x="739.67" y="258">21.6</text>
+<text x="787" y="258">37.5</text>
+<text x="834.33" y="258">37.0</text>
+<text x="881.67" y="258">64.8</text>
+<text x="929" y="258">35.0</text>
+<text x="976.33" y="258">17.2</text>
+</g>
+<rect class="zebra" y="274" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="293" class="name">CoVLM-2.8B</text>
+<text x="251.5" y="293" class="date">2023-11</text>
+<text x="313.67" y="293">18.3</text>
+<text x="361" y="293">26.9</text>
+<text x="408.33" y="293">49.7</text>
+<text x="455.67" y="293">22.5</text>
+<text x="503" y="293">1.0</text>
+<text x="550.33" y="293">16.1</text>
+<text x="597.67" y="293">21.1</text>
+<text x="645" y="293">36.1</text>
+<text x="692.33" y="293">31.0</text>
+<text x="739.67" y="293">0.8</text>
+<text x="787" y="293">14.1</text>
+<text x="834.33" y="293">13.8</text>
+<text x="881.67" y="293">35.7</text>
+<text x="929" y="293">12.1</text>
+<text x="976.33" y="293">0.6</text>
+</g>
+<g class="data">
+<text x="10" y="321" class="name">Florence-2-large-ft</text>
+<text x="251.5" y="321" class="date">2023-11</text>
+<text x="313.67" y="321">28.8</text>
+<text x="361" y="321">36.7</text>
+<text x="408.33" y="321">52.0</text>
+<text x="455.67" y="321">31.6</text>
+<text x="503" y="321">23.3</text>
+<text x="550.33" y="321">31.5</text>
+<text x="597.67" y="321">30.4</text>
+<text x="645" y="321">47.2</text>
+<text x="692.33" y="321">38.8</text>
+<text x="739.67" y="321">11.6</text>
+<text x="787" y="321">23.3</text>
+<text x="834.33" y="321">23.9</text>
+<text x="881.67" y="321">47.8</text>
+<text x="929" y="321">22.9</text>
+<text x="976.33" y="321">6.6</text>
+</g>
+<rect class="zebra" y="330" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="349" class="name">LION-FlanT5-XXL</text>
+<text x="251.5" y="349" class="date">2023-11</text>
+<text x="313.67" y="349">21.1</text>
+<text x="361" y="349">26.5</text>
+<text x="408.33" y="349">47.3</text>
+<text x="455.67" y="349">21.4</text>
+<text x="503" y="349">4.5</text>
+<text x="550.33" y="349">14.3</text>
+<text x="597.67" y="349">20.7</text>
+<text x="645" y="349">34.5</text>
+<text x="692.33" y="349">29.2</text>
+<text x="739.67" y="349">3.2</text>
+<text x="787" y="349">14.6</text>
+<text x="834.33" y="349">14.5</text>
+<text x="881.67" y="349">31.8</text>
+<text x="929" y="349">14.1</text>
+<text x="976.33" y="349">1.5</text>
+</g>
+<g class="data">
+<text x="10" y="377" class="name">NExT-Chat-7B-336</text>
+<text x="251.5" y="377" class="date">2023-11</text>
+<text x="313.67" y="377">16.3</text>
+<text x="361" y="377">22.0</text>
+<text x="408.33" y="377">40.6</text>
+<text x="455.67" y="377">18.9</text>
+<text x="503" y="377">0.3</text>
+<text x="550.33" y="377">9.5</text>
+<text x="597.67" y="377">15.2</text>
+<text x="645" y="377">23.5</text>
+<text x="692.33" y="377">26.0</text>
+<text x="739.67" y="377">0.1</text>
+<text x="787" y="377">10.0</text>
+<text x="834.33" y="377">10.3</text>
+<text x="881.67" y="377">25.1</text>
+<text x="929" y="377">9.8</text>
+<text x="976.33" y="377">0.1</text>
+</g>
+<rect class="zebra" y="386" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="405" class="name">SPHINX-v2-1k</text>
+<text x="251.5" y="405" class="date">2023-11</text>
+<text x="313.67" y="405">44.2</text>
+<text x="361" y="405">49.6</text>
+<text x="408.33" y="405">72.8</text>
+<text x="455.67" y="405">45.5</text>
+<text x="503" y="405">25.1</text>
+<text x="550.33" y="405">42.9</text>
+<text x="597.67" y="405">44.8</text>
+<text x="645" y="405">69.7</text>
+<text x="692.33" y="405">53.3</text>
+<text x="739.67" y="405">18.3</text>
+<text x="787" y="405">36.1</text>
+<text x="834.33" y="405">35.9</text>
+<text x="881.67" y="405">62.6</text>
+<text x="929" y="405">34.0</text>
+<text x="976.33" y="405">17.3</text>
+</g>
+<g class="data">
+<text x="10" y="433" class="name">APE-L_D</text>
+<text x="251.5" y="433" class="date">2023-12</text>
+<text x="313.67" y="433">32.9</text>
+<text x="361" y="433">39.1</text>
+<text x="408.33" y="433">54.8</text>
+<text x="455.67" y="433">42.2</text>
+<text x="503" y="433">18.8</text>
+<text x="550.33" y="433">34.5</text>
+<text x="597.67" y="433">33.6</text>
+<text x="645" y="433">57.9</text>
+<text x="692.33" y="433">38.6</text>
+<text x="739.67" y="433">10.1</text>
+<text x="787" y="433">24.9</text>
+<text x="834.33" y="433">26.3</text>
+<text x="881.67" y="433">55.1</text>
+<text x="929" y="433">24.1</text>
+<text x="976.33" y="433">7.5</text>
+</g>
+<rect class="zebra" y="442" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="461" class="name">CogAgent-chat-18B</text>
+<text x="251.5" y="461" class="date">2023-12</text>
+<text x="313.67" y="461">56.6</text>
+<text x="361" y="461">62.3</text>
+<text x="408.33" y="461">83.0</text>
+<text x="455.67" y="461">56.3</text>
+<text x="503" y="461">41.0</text>
+<text x="550.33" y="461">45.8</text>
+<text x="597.67" y="461">51.5</text>
+<text x="645" y="461">69.4</text>
+<text x="692.33" y="461">61.2</text>
+<text x="739.67" y="461">30.0</text>
+<text x="787" y="461">36.2</text>
+<text x="834.33" y="461">37.2</text>
+<text x="881.67" y="461">62.1</text>
+<text x="929" y="461">34.6</text>
+<text x="976.33" y="461">20.6</text>
+</g>
+<g class="data">
+<text x="10" y="489" class="name">Lenna-7B</text>
+<text x="251.5" y="489" class="date">2023-12</text>
+<text x="313.67" y="489">30.6</text>
+<text x="361" y="489">40.4</text>
+<text x="408.33" y="489">69.5</text>
+<text x="455.67" y="489">36.1</text>
+<text x="503" y="489">4.9</text>
+<text x="550.33" y="489">33.9</text>
+<text x="597.67" y="489">37.2</text>
+<text x="645" y="489">67.0</text>
+<text x="692.33" y="489">51.2</text>
+<text x="739.67" y="489">2.1</text>
+<text x="787" y="489">22.4</text>
+<text x="834.33" y="489">24.1</text>
+<text x="881.67" y="489">59.1</text>
+<text x="929" y="489">22.5</text>
+<text x="976.33" y="489">0.4</text>
+</g>
+<rect class="zebra" y="498" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="517" class="name">LLaVA-Grounding-v0-7B</text>
+<text x="251.5" y="517" class="date">2023-12</text>
+<text x="313.67" y="517">33.4</text>
+<text x="361" y="517">31.9</text>
+<text x="408.33" y="517">41.6</text>
+<text x="455.67" y="517">28.9</text>
+<text x="503" y="517">19.6</text>
+<text x="550.33" y="517">21.4</text>
+<text x="597.67" y="517">29.3</text>
+<text x="645" y="517">33.6</text>
+<text x="692.33" y="517">37.1</text>
+<text x="739.67" y="517">22.3</text>
+<text x="787" y="517">19.2</text>
+<text x="834.33" y="517">20.5</text>
+<text x="881.67" y="517">32.3</text>
+<text x="929" y="517">19.3</text>
+<text x="976.33" y="517">11.8</text>
+</g>
+<g class="data">
+<text x="10" y="545" class="name">GroundingGPT</text>
+<text x="251.5" y="545" class="date">2024-01</text>
+<text x="313.67" y="545">22.0</text>
+<text x="361" y="545">29.9</text>
+<text x="408.33" y="545">53.5</text>
+<text x="455.67" y="545">25.2</text>
+<text x="503" y="545">2.8</text>
+<text x="550.33" y="545">20.2</text>
+<text x="597.67" y="545">24.7</text>
+<text x="645" y="545">43.1</text>
+<text x="692.33" y="545">36.7</text>
+<text x="739.67" y="545">2.4</text>
+<text x="787" y="545">17.6</text>
+<text x="834.33" y="545">18.5</text>
+<text x="881.67" y="545">43.6</text>
+<text x="929" y="545">16.7</text>
+<text x="976.33" y="545">1.1</text>
+</g>
+<rect class="zebra" y="554" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="573" class="name">MM-GroundingDINO Swin-L</text>
+<text x="251.5" y="573" class="date">2024-01</text>
+<text x="313.67" y="573">41.4</text>
+<text x="361" y="573">43.3</text>
+<text x="408.33" y="573">55.7</text>
+<text x="455.67" y="573">42.5</text>
+<text x="503" y="573">28.2</text>
+<text x="550.33" y="573">38.1</text>
+<text x="597.67" y="573">39.1</text>
+<text x="645" y="573">63.6</text>
+<text x="692.33" y="573">46.5</text>
+<text x="739.67" y="573">14.7</text>
+<text x="787" y="573">27.9</text>
+<text x="834.33" y="573">27.3</text>
+<text x="881.67" y="573">55.9</text>
+<text x="929" y="573">24.6</text>
+<text x="976.33" y="573">9.2</text>
+</g>
+<g class="data">
+<text x="10" y="601" class="name">ASMv2-13B</text>
+<text x="251.5" y="601" class="date">2024-02</text>
+<text x="313.67" y="601">28.5</text>
+<text x="361" y="601">35.5</text>
+<text x="408.33" y="601">61.3</text>
+<text x="455.67" y="601">29.2</text>
+<text x="503" y="601">8.1</text>
+<text x="550.33" y="601">20.2</text>
+<text x="597.67" y="601">27.5</text>
+<text x="645" y="601">45.9</text>
+<text x="692.33" y="601">39.3</text>
+<text x="739.67" y="601">3.4</text>
+<text x="787" y="601">18.7</text>
+<text x="834.33" y="601">20.0</text>
+<text x="881.67" y="601">43.5</text>
+<text x="929" y="601">18.7</text>
+<text x="976.33" y="601">3.7</text>
+</g>
+<rect class="zebra" y="610" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="629" class="name">CogCoM-grounding-17B</text>
+<text x="251.5" y="629" class="date">2024-02</text>
+<text x="313.67" y="629">40.5</text>
+<text x="361" y="629">48.0</text>
+<text x="408.33" y="629">76.0</text>
+<text x="455.67" y="629">43.8</text>
+<text x="503" y="629">15.7</text>
+<text x="550.33" y="629">40.5</text>
+<text x="597.67" y="629">45.9</text>
+<text x="645" y="629">70.3</text>
+<text x="692.33" y="629">57.1</text>
+<text x="739.67" y="629">17.5</text>
+<text x="787" y="629">33.2</text>
+<text x="834.33" y="629">34.8</text>
+<text x="881.67" y="629">68.6</text>
+<text x="929" y="629">31.4</text>
+<text x="976.33" y="629">12.8</text>
+</g>
+<g class="data">
+<text x="10" y="657" class="name">VisCoT-13B</text>
+<text x="251.5" y="657" class="date">2024-03</text>
+<text x="313.67" y="657">37.5</text>
+<text x="361" y="657">43.3</text>
+<text x="408.33" y="657">70.1</text>
+<text x="455.67" y="657">39.2</text>
+<text x="503" y="657">13.6</text>
+<text x="550.33" y="657">29.2</text>
+<text x="597.67" y="657">34.6</text>
+<text x="645" y="657">54.9</text>
+<text x="692.33" y="657">48.1</text>
+<text x="739.67" y="657">7.5</text>
+<text x="787" y="657">25.8</text>
+<text x="834.33" y="657">25.7</text>
+<text x="881.67" y="657">58.0</text>
+<text x="929" y="657">23.6</text>
+<text x="976.33" y="657">4.8</text>
+</g>
+<rect class="zebra" y="666" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="685" class="name">Groma-7B</text>
+<text x="251.5" y="685" class="date">2024-04</text>
+<text x="313.67" y="685">45.6</text>
+<text x="361" y="685">54.2</text>
+<text x="408.33" y="685">78.6</text>
+<text x="455.67" y="685">48.8</text>
+<text x="503" y="685">24.7</text>
+<text x="550.33" y="685">44.6</text>
+<text x="597.67" y="685">47.2</text>
+<text x="645" y="685">70.6</text>
+<text x="692.33" y="685">60.2</text>
+<text x="739.67" y="685">19.9</text>
+<text x="787" y="685">38.1</text>
+<text x="834.33" y="685">40.1</text>
+<text x="881.67" y="685">71.1</text>
+<text x="929" y="685">37.5</text>
+<text x="976.33" y="685">17.8</text>
+</g>
+<g class="data">
+<text x="10" y="713" class="name">HiVG-L</text>
+<text x="251.5" y="713" class="date">2024-04</text>
+<text x="313.67" y="713">14.0</text>
+<text x="361" y="713">18.9</text>
+<text x="408.33" y="713">32.7</text>
+<text x="455.67" y="713">19.5</text>
+<text x="503" y="713">0.0</text>
+<text x="550.33" y="713">13.1</text>
+<text x="597.67" y="713">17.8</text>
+<text x="645" y="713">29.2</text>
+<text x="692.33" y="713">28.3</text>
+<text x="739.67" y="713">0.7</text>
+<text x="787" y="713">14.1</text>
+<text x="834.33" y="713">14.2</text>
+<text x="881.67" y="713">37.6</text>
+<text x="929" y="713">12.3</text>
+<text x="976.33" y="713">0.4</text>
+</g>
+<rect class="zebra" y="722" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="741" class="name">VisionLLMv2</text>
+<text x="251.5" y="741" class="date">2024-06</text>
+<text x="313.67" y="741">54.8</text>
+<text x="361" y="741">63.4</text>
+<text x="408.33" y="741">82.2</text>
+<text x="455.67" y="741">58.9</text>
+<text x="503" y="741">42.1</text>
+<text x="550.33" y="741">45.8</text>
+<text x="597.67" y="741">53.6</text>
+<text x="645" y="741">72.8</text>
+<text x="692.33" y="741">65.1</text>
+<text x="739.67" y="741">30.5</text>
+<text x="787" y="741">37.7</text>
+<text x="834.33" y="741">37.6</text>
+<text x="881.67" y="741">68.2</text>
+<text x="929" y="741">34.1</text>
+<text x="976.33" y="741">18.0</text>
+</g>
+<g class="data">
+<text x="10" y="769" class="name">InternVL2-8B</text>
+<text x="251.5" y="769" class="date">2024-07</text>
+<text x="313.67" y="769">21.2</text>
+<text x="361" y="769">29.7</text>
+<text x="408.33" y="769">52.8</text>
+<text x="455.67" y="769">27.3</text>
+<text x="503" y="769">1.9</text>
+<text x="550.33" y="769">10.7</text>
+<text x="597.67" y="769">13.8</text>
+<text x="645" y="769">23.4</text>
+<text x="692.33" y="769">20.9</text>
+<text x="739.67" y="769">0.4</text>
+<text x="787" y="769">12.3</text>
+<text x="834.33" y="769">13.3</text>
+<text x="881.67" y="769">33.8</text>
+<text x="929" y="769">11.9</text>
+<text x="976.33" y="769">0.4</text>
+</g>
+<rect class="zebra" y="778" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="797" class="name">Qwen2-VL-7B</text>
+<text x="251.5" y="797" class="date">2024-09</text>
+<text x="313.67" y="797">38.5</text>
+<text x="361" y="797">44.0</text>
+<text x="408.33" y="797">65.6</text>
+<text x="455.67" y="797">37.8</text>
+<text x="503" y="797">21.1</text>
+<text x="550.33" y="797">38.1</text>
+<text x="597.67" y="797">42.5</text>
+<text x="645" y="797">61.1</text>
+<text x="692.33" y="797">48.5</text>
+<text x="739.67" y="797">21.3</text>
+<text x="787" y="797">31.2</text>
+<text x="834.33" y="797">32.1</text>
+<text x="881.67" y="797">59.4</text>
+<text x="929" y="797">29.1</text>
+<text x="976.33" y="797">15.4</text>
+</g>
+<g class="data">
+<text x="10" y="825" class="name">Griffon-G-27B</text>
+<text x="251.5" y="825" class="date">2024-10</text>
+<text x="313.67" y="825">54.8</text>
+<text x="361" y="825">61.9</text>
+<text x="408.33" y="825">81.8</text>
+<text x="455.67" y="825">56.1</text>
+<text x="503" y="825">40.3</text>
+<text x="550.33" y="825">53.6</text>
+<text x="597.67" y="825">57.3</text>
+<text x="645" y="825">73.0</text>
+<text x="692.33" y="825">68.2</text>
+<text x="739.67" y="825">38.5</text>
+<text x="787" y="825">42.8</text>
+<text x="834.33" y="825" class="best">43.4</text>
+<text x="881.67" y="825">69.5</text>
+<text x="929" y="825" class="best">39.9</text>
+<text x="976.33" y="825">26.5</text>
+</g>
+<rect class="zebra" y="834" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="853" class="name">OneRef-L</text>
+<text x="251.5" y="853" class="date">2024-10</text>
+<text x="313.67" y="853">13.3</text>
+<text x="361" y="853">18.7</text>
+<text x="408.33" y="853">33.2</text>
+<text x="455.67" y="853">18.3</text>
+<text x="503" y="853">0.0</text>
+<text x="550.33" y="853">13.7</text>
+<text x="597.67" y="853">16.7</text>
+<text x="645" y="853">28.8</text>
+<text x="692.33" y="853">25.2</text>
+<text x="739.67" y="853">0.0</text>
+<text x="787" y="853">13.5</text>
+<text x="834.33" y="853">14.3</text>
+<text x="881.67" y="853">36.5</text>
+<text x="929" y="853">13.0</text>
+<text x="976.33" y="853">0.0</text>
+</g>
+<g class="data">
+<text x="10" y="881" class="name">ChatRex-7B</text>
+<text x="251.5" y="881" class="date">2024-11</text>
+<text x="313.67" y="881">55.3</text>
+<text x="361" y="881">62.2</text>
+<text x="408.33" y="881">82.6</text>
+<text x="455.67" y="881">56.3</text>
+<text x="503" y="881">40.7</text>
+<text x="550.33" y="881">53.0</text>
+<text x="597.67" y="881">51.3</text>
+<text x="645" y="881">73.9</text>
+<text x="692.33" y="881">60.1</text>
+<text x="739.67" y="881">26.7</text>
+<text x="787" y="881">37.7</text>
+<text x="834.33" y="881">36.6</text>
+<text x="881.67" y="881">66.5</text>
+<text x="929" y="881">33.7</text>
+<text x="976.33" y="881">17.0</text>
+</g>
+<rect class="zebra" y="890" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="909" class="name">DeepSeek-VL2</text>
+<text x="251.5" y="909" class="date">2024-12</text>
+<text x="313.67" y="909">41.6</text>
+<text x="361" y="909">52.0</text>
+<text x="408.33" y="909">78.9</text>
+<text x="455.67" y="909">44.8</text>
+<text x="503" y="909">22.0</text>
+<text x="550.33" y="909">42.9</text>
+<text x="597.67" y="909">44.1</text>
+<text x="645" y="909">66.5</text>
+<text x="692.33" y="909">55.9</text>
+<text x="739.67" y="909">17.8</text>
+<text x="787" y="909">34.7</text>
+<text x="834.33" y="909">36.5</text>
+<text x="881.67" y="909">65.8</text>
+<text x="929" y="909">33.6</text>
+<text x="976.33" y="909">17.8</text>
+</g>
+<g class="data">
+<text x="10" y="937" class="name">InternVL2.5-8B</text>
+<text x="251.5" y="937" class="date">2024-12</text>
+<text x="313.67" y="937">33.7</text>
+<text x="361" y="937">43.9</text>
+<text x="408.33" y="937">72.3</text>
+<text x="455.67" y="937">39.7</text>
+<text x="503" y="937">11.2</text>
+<text x="550.33" y="937">11.9</text>
+<text x="597.67" y="937">15.2</text>
+<text x="645" y="937">24.4</text>
+<text x="692.33" y="937">24.2</text>
+<text x="739.67" y="937">0.9</text>
+<text x="787" y="937">16.7</text>
+<text x="834.33" y="937">18.1</text>
+<text x="881.67" y="937">42.5</text>
+<text x="929" y="937">16.6</text>
+<text x="976.33" y="937">2.0</text>
+</g>
+<rect class="zebra" y="946" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="965" class="name">LLMDet-L</text>
+<text x="251.5" y="965" class="date">2025-01</text>
+<text x="313.67" y="965">43.8</text>
+<text x="361" y="965">48.4</text>
+<text x="408.33" y="965">62.2</text>
+<text x="455.67" y="965">49.7</text>
+<text x="503" y="965">29.9</text>
+<text x="550.33" y="965">44.6</text>
+<text x="597.67" y="965">46.1</text>
+<text x="645" y="965">69.3</text>
+<text x="692.33" y="965">55.1</text>
+<text x="739.67" y="965">20.5</text>
+<text x="787" y="965">30.7</text>
+<text x="834.33" y="965">31.1</text>
+<text x="881.67" y="965">61.1</text>
+<text x="929" y="965">28.4</text>
+<text x="976.33" y="965">11.6</text>
+</g>
+<g class="data">
+<text x="10" y="993" class="name">Migician-7B</text>
+<text x="251.5" y="993" class="date">2025-01</text>
+<text x="313.67" y="993">38.5</text>
+<text x="361" y="993">49.2</text>
+<text x="408.33" y="993">77.1</text>
+<text x="455.67" y="993">43.3</text>
+<text x="503" y="993">18.1</text>
+<text x="550.33" y="993">25.0</text>
+<text x="597.67" y="993">31.3</text>
+<text x="645" y="993">44.0</text>
+<text x="692.33" y="993">52.5</text>
+<text x="739.67" y="993">6.7</text>
+<text x="787" y="993">20.8</text>
+<text x="834.33" y="993">21.1</text>
+<text x="881.67" y="993">52.2</text>
+<text x="929" y="993">19.2</text>
+<text x="976.33" y="993">1.3</text>
+</g>
+<rect class="zebra" y="1002" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1021" class="name">Qwen2.5-VL-7B</text>
+<text x="251.5" y="1021" class="date">2025-02</text>
+<text x="313.67" y="1021">40.3</text>
+<text x="361" y="1021">46.6</text>
+<text x="408.33" y="1021">65.6</text>
+<text x="455.67" y="1021">42.8</text>
+<text x="503" y="1021">25.5</text>
+<text x="550.33" y="1021">35.7</text>
+<text x="597.67" y="1021">42.2</text>
+<text x="645" y="1021">52.8</text>
+<text x="692.33" y="1021">53.1</text>
+<text x="739.67" y="1021">26.6</text>
+<text x="787" y="1021">23.6</text>
+<text x="834.33" y="1021">23.8</text>
+<text x="881.67" y="1021">44.5</text>
+<text x="929" y="1021">21.0</text>
+<text x="976.33" y="1021">12.3</text>
+</g>
+<g class="data">
+<text x="10" y="1049" class="name">RexSeek-3B</text>
+<text x="251.5" y="1049" class="date">2025-03</text>
+<text x="313.67" y="1049">40.0</text>
+<text x="361" y="1049">49.9</text>
+<text x="408.33" y="1049">73.1</text>
+<text x="455.67" y="1049">41.9</text>
+<text x="503" y="1049">26.1</text>
+<text x="550.33" y="1049">35.7</text>
+<text x="597.67" y="1049">35.4</text>
+<text x="645" y="1049">58.2</text>
+<text x="692.33" y="1049">44.3</text>
+<text x="739.67" y="1049">11.4</text>
+<text x="787" y="1049">23.6</text>
+<text x="834.33" y="1049">23.7</text>
+<text x="881.67" y="1049">52.1</text>
+<text x="929" y="1049">21.2</text>
+<text x="976.33" y="1049">6.0</text>
+</g>
+<rect class="zebra" y="1058" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1077" class="name">UFO-InternVL2.5-8B-REC</text>
+<text x="251.5" y="1077" class="date">2025-03</text>
+<text x="313.67" y="1077">25.7</text>
+<text x="361" y="1077">36.6</text>
+<text x="408.33" y="1077">66.1</text>
+<text x="455.67" y="1077">30.3</text>
+<text x="503" y="1077">3.9</text>
+<text x="550.33" y="1077">28.6</text>
+<text x="597.67" y="1077">33.6</text>
+<text x="645" y="1077">58.5</text>
+<text x="692.33" y="1077">44.3</text>
+<text x="739.67" y="1077">5.1</text>
+<text x="787" y="1077">21.7</text>
+<text x="834.33" y="1077">23.5</text>
+<text x="881.67" y="1077">56.8</text>
+<text x="929" y="1077">21.2</text>
+<text x="976.33" y="1077">2.3</text>
+</g>
+<g class="data">
+<text x="10" y="1105" class="name">Vision-R1-7B</text>
+<text x="251.5" y="1105" class="date">2025-03</text>
+<text x="313.67" y="1105">49.5</text>
+<text x="361" y="1105">54.1</text>
+<text x="408.33" y="1105">77.1</text>
+<text x="455.67" y="1105">47.8</text>
+<text x="503" y="1105">30.0</text>
+<text x="550.33" y="1105">45.2</text>
+<text x="597.67" y="1105">50.3</text>
+<text x="645" y="1105">65.7</text>
+<text x="692.33" y="1105">59.0</text>
+<text x="739.67" y="1105">32.4</text>
+<text x="787" y="1105">33.4</text>
+<text x="834.33" y="1105">33.0</text>
+<text x="881.67" y="1105">56.8</text>
+<text x="929" y="1105">30.1</text>
+<text x="976.33" y="1105">18.5</text>
+</g>
+<rect class="zebra" y="1114" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1133" class="name">VPP-LLaVA-13B</text>
+<text x="251.5" y="1133" class="date">2025-03</text>
+<text x="313.67" y="1133">27.8</text>
+<text x="361" y="1133">34.1</text>
+<text x="408.33" y="1133">59.3</text>
+<text x="455.67" y="1133">28.3</text>
+<text x="503" y="1133">6.3</text>
+<text x="550.33" y="1133">27.4</text>
+<text x="597.67" y="1133">28.4</text>
+<text x="645" y="1133">48.2</text>
+<text x="692.33" y="1133">38.7</text>
+<text x="739.67" y="1133">4.0</text>
+<text x="787" y="1133">20.1</text>
+<text x="834.33" y="1133">21.2</text>
+<text x="881.67" y="1133">43.2</text>
+<text x="929" y="1133">21.0</text>
+<text x="976.33" y="1133">4.5</text>
+</g>
+<g class="data">
+<text x="10" y="1161" class="name">InternVL3-8B</text>
+<text x="251.5" y="1161" class="date">2025-04</text>
+<text x="313.67" y="1161">34.5</text>
+<text x="361" y="1161">44.7</text>
+<text x="408.33" y="1161">63.8</text>
+<text x="455.67" y="1161">39.8</text>
+<text x="503" y="1161">24.0</text>
+<text x="550.33" y="1161">24.4</text>
+<text x="597.67" y="1161">28.5</text>
+<text x="645" y="1161">37.7</text>
+<text x="692.33" y="1161">41.0</text>
+<text x="739.67" y="1161">13.3</text>
+<text x="787" y="1161">24.3</text>
+<text x="834.33" y="1161">24.3</text>
+<text x="881.67" y="1161">42.0</text>
+<text x="929" y="1161">22.2</text>
+<text x="976.33" y="1161">12.4</text>
+</g>
+<rect class="zebra" y="1170" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1189" class="name">PR1-Grounding-2B</text>
+<text x="251.5" y="1189" class="date">2025-04</text>
+<text x="313.67" y="1189">49.0</text>
+<text x="361" y="1189">55.7</text>
+<text x="408.33" y="1189">78.4</text>
+<text x="455.67" y="1189">49.4</text>
+<text x="503" y="1189">30.3</text>
+<text x="550.33" y="1189">7.1</text>
+<text x="597.67" y="1189">11.4</text>
+<text x="645" y="1189">12.8</text>
+<text x="692.33" y="1189">14.4</text>
+<text x="739.67" y="1189">8.5</text>
+<text x="787" y="1189">1.7</text>
+<text x="834.33" y="1189">1.2</text>
+<text x="881.67" y="1189">2.8</text>
+<text x="929" y="1189">0.9</text>
+<text x="976.33" y="1189">0.5</text>
+</g>
+<g class="data">
+<text x="10" y="1217" class="name">VLM-R1-REC-3B</text>
+<text x="251.5" y="1217" class="date">2025-04</text>
+<text x="313.67" y="1217">42.4</text>
+<text x="361" y="1217">51.6</text>
+<text x="408.33" y="1217">73.4</text>
+<text x="455.67" y="1217">47.2</text>
+<text x="503" y="1217">27.4</text>
+<text x="550.33" y="1217">35.7</text>
+<text x="597.67" y="1217">45.7</text>
+<text x="645" y="1217">59.9</text>
+<text x="692.33" y="1217">55.9</text>
+<text x="739.67" y="1217">27.7</text>
+<text x="787" y="1217">29.1</text>
+<text x="834.33" y="1217">28.4</text>
+<text x="881.67" y="1217">52.1</text>
+<text x="929" y="1217">25.7</text>
+<text x="976.33" y="1217">13.6</text>
+</g>
+<rect class="zebra" y="1226" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1245" class="name">DeepEyes-7B</text>
+<text x="251.5" y="1245" class="date">2025-05</text>
+<text x="313.67" y="1245">32.2</text>
+<text x="361" y="1245">36.9</text>
+<text x="408.33" y="1245">54.2</text>
+<text x="455.67" y="1245">34.1</text>
+<text x="503" y="1245">17.4</text>
+<text x="550.33" y="1245">32.7</text>
+<text x="597.67" y="1245">42.9</text>
+<text x="645" y="1245">51.9</text>
+<text x="692.33" y="1245">55.6</text>
+<text x="739.67" y="1245">27.5</text>
+<text x="787" y="1245">26.8</text>
+<text x="834.33" y="1245">26.4</text>
+<text x="881.67" y="1245">46.0</text>
+<text x="929" y="1245">24.3</text>
+<text x="976.33" y="1245">13.8</text>
+</g>
+<g class="data">
+<text x="10" y="1273" class="name">UniVG-R1</text>
+<text x="251.5" y="1273" class="date">2025-05</text>
+<text x="313.67" y="1273">48.0</text>
+<text x="361" y="1273">54.6</text>
+<text x="408.33" y="1273">79.0</text>
+<text x="455.67" y="1273">48.6</text>
+<text x="503" y="1273">28.4</text>
+<text x="550.33" y="1273">40.5</text>
+<text x="597.67" y="1273">47.0</text>
+<text x="645" y="1273">67.7</text>
+<text x="692.33" y="1273">56.4</text>
+<text x="739.67" y="1273">23.5</text>
+<text x="787" y="1273">34.8</text>
+<text x="834.33" y="1273">36.0</text>
+<text x="881.67" y="1273">67.6</text>
+<text x="929" y="1273">33.2</text>
+<text x="976.33" y="1273">15.9</text>
+</g>
+<rect class="zebra" y="1282" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1301" class="name">VisionReasoner-7B</text>
+<text x="251.5" y="1301" class="date">2025-05</text>
+<text x="313.67" y="1301">49.2</text>
+<text x="361" y="1301">56.0</text>
+<text x="408.33" y="1301">77.4</text>
+<text x="455.67" y="1301">48.4</text>
+<text x="503" y="1301">33.5</text>
+<text x="550.33" y="1301">41.1</text>
+<text x="597.67" y="1301">47.3</text>
+<text x="645" y="1301">62.4</text>
+<text x="692.33" y="1301">56.9</text>
+<text x="739.67" y="1301">29.1</text>
+<text x="787" y="1301">34.2</text>
+<text x="834.33" y="1301">33.6</text>
+<text x="881.67" y="1301">57.2</text>
+<text x="929" y="1301">30.3</text>
+<text x="976.33" y="1301">19.3</text>
+</g>
+<g class="data">
+<text x="10" y="1329" class="name">TreeVGR-7B</text>
+<text x="251.5" y="1329" class="date">2025-07</text>
+<text x="313.67" y="1329">42.9</text>
+<text x="361" y="1329">48.2</text>
+<text x="408.33" y="1329">66.1</text>
+<text x="455.67" y="1329">44.1</text>
+<text x="503" y="1329">29.1</text>
+<text x="550.33" y="1329">29.8</text>
+<text x="597.67" y="1329">36.8</text>
+<text x="645" y="1329">41.8</text>
+<text x="692.33" y="1329">51.4</text>
+<text x="739.67" y="1329">23.3</text>
+<text x="787" y="1329">25.8</text>
+<text x="834.33" y="1329">25.7</text>
+<text x="881.67" y="1329">45.2</text>
+<text x="929" y="1329">23.0</text>
+<text x="976.33" y="1329">13.8</text>
+</g>
+<rect class="zebra" y="1338" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1357" class="name">InternVL3.5-8B</text>
+<text x="251.5" y="1357" class="date">2025-08</text>
+<text x="313.67" y="1357">42.8</text>
+<text x="361" y="1357">56.0</text>
+<text x="408.33" y="1357">80.5</text>
+<text x="455.67" y="1357">51.3</text>
+<text x="503" y="1357">28.8</text>
+<text x="550.33" y="1357">39.3</text>
+<text x="597.67" y="1357">43.8</text>
+<text x="645" y="1357">61.9</text>
+<text x="692.33" y="1357">55.9</text>
+<text x="739.67" y="1357">21.5</text>
+<text x="787" y="1357">31.5</text>
+<text x="834.33" y="1357">32.0</text>
+<text x="881.67" y="1357">59.8</text>
+<text x="929" y="1357">29.0</text>
+<text x="976.33" y="1357">14.3</text>
+</g>
+<g class="data">
+<text x="10" y="1385" class="name">Ovis2.5-9B</text>
+<text x="251.5" y="1385" class="date">2025-08</text>
+<text x="313.67" y="1385">44.6</text>
+<text x="361" y="1385">53.2</text>
+<text x="408.33" y="1385">77.8</text>
+<text x="455.67" y="1385">46.7</text>
+<text x="503" y="1385">25.6</text>
+<text x="550.33" y="1385">38.7</text>
+<text x="597.67" y="1385">44.5</text>
+<text x="645" y="1385">68.9</text>
+<text x="692.33" y="1385">55.1</text>
+<text x="739.67" y="1385">16.7</text>
+<text x="787" y="1385">33.6</text>
+<text x="834.33" y="1385">33.3</text>
+<text x="881.67" y="1385">63.5</text>
+<text x="929" y="1385">30.5</text>
+<text x="976.33" y="1385">14.2</text>
+</g>
+<rect class="zebra" y="1394" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1413" class="name">Keye-VL-1.5-8B</text>
+<text x="251.5" y="1413" class="date">2025-09</text>
+<text x="313.67" y="1413">20.6</text>
+<text x="361" y="1413">27.7</text>
+<text x="408.33" y="1413">49.9</text>
+<text x="455.67" y="1413">19.7</text>
+<text x="503" y="1413">3.2</text>
+<text x="550.33" y="1413">8.9</text>
+<text x="597.67" y="1413">15.7</text>
+<text x="645" y="1413">23.2</text>
+<text x="692.33" y="1413">23.5</text>
+<text x="739.67" y="1413">1.1</text>
+<text x="787" y="1413">10.6</text>
+<text x="834.33" y="1413">9.8</text>
+<text x="881.67" y="1413">24.2</text>
+<text x="929" y="1413">8.8</text>
+<text x="976.33" y="1413">0.6</text>
+</g>
+<g class="data">
+<text x="10" y="1441" class="name">MiniCPM-V-4.5</text>
+<text x="251.5" y="1441" class="date">2025-09</text>
+<text x="313.67" y="1441">32.7</text>
+<text x="361" y="1441">40.3</text>
+<text x="408.33" y="1441">66.5</text>
+<text x="455.67" y="1441">34.5</text>
+<text x="503" y="1441">9.2</text>
+<text x="550.33" y="1441">32.7</text>
+<text x="597.67" y="1441">35.6</text>
+<text x="645" y="1441">56.5</text>
+<text x="692.33" y="1441">47.8</text>
+<text x="739.67" y="1441">11.7</text>
+<text x="787" y="1441">29.5</text>
+<text x="834.33" y="1441">29.9</text>
+<text x="881.67" y="1441">59.8</text>
+<text x="929" y="1441">27.1</text>
+<text x="976.33" y="1441">11.3</text>
+</g>
+<rect class="zebra" y="1450" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1469" class="name">Rex-Omni</text>
+<text x="251.5" y="1469" class="date">2025-10</text>
+<text x="313.67" y="1469">51.5</text>
+<text x="361" y="1469">58.1</text>
+<text x="408.33" y="1469">77.2</text>
+<text x="455.67" y="1469">53.4</text>
+<text x="503" y="1469">37.3</text>
+<text x="550.33" y="1469">39.9</text>
+<text x="597.67" y="1469">51.4</text>
+<text x="645" y="1469">63.1</text>
+<text x="692.33" y="1469">63.3</text>
+<text x="739.67" y="1469">35.7</text>
+<text x="787" y="1469">33.8</text>
+<text x="834.33" y="1469">33.5</text>
+<text x="881.67" y="1469">54.0</text>
+<text x="929" y="1469">30.6</text>
+<text x="976.33" y="1469">20.1</text>
+</g>
+<g class="data">
+<text x="10" y="1497" class="name">Qwen3-VL-8B</text>
+<text x="251.5" y="1497" class="date">2025-11</text>
+<text x="313.67" y="1497">49.8</text>
+<text x="361" y="1497">59.7</text>
+<text x="408.33" y="1497">79.5</text>
+<text x="455.67" y="1497">52.3</text>
+<text x="503" y="1497">39.5</text>
+<text x="550.33" y="1497">47.6</text>
+<text x="597.67" y="1497">55.7</text>
+<text x="645" y="1497">73.4</text>
+<text x="692.33" y="1497">66.4</text>
+<text x="739.67" y="1497">34.7</text>
+<text x="787" y="1497">39.0</text>
+<text x="834.33" y="1497">39.7</text>
+<text x="881.67" y="1497">62.6</text>
+<text x="929" y="1497">37.2</text>
+<text x="976.33" y="1497">23.7</text>
+</g>
+<rect class="zebra" y="1506" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1525" class="name">Qwen3-VL-2B</text>
+<text x="251.5" y="1525" class="date">2025-11</text>
+<text x="313.67" y="1525">46.5</text>
+<text x="361" y="1525">57.8</text>
+<text x="408.33" y="1525">81.0</text>
+<text x="455.67" y="1525">51.4</text>
+<text x="503" y="1525">33.0</text>
+<text x="550.33" y="1525">49.4</text>
+<text x="597.67" y="1525">55.2</text>
+<text x="645" y="1525">72.8</text>
+<text x="692.33" y="1525">64.3</text>
+<text x="739.67" y="1525">35.0</text>
+<text x="787" y="1525">41.2</text>
+<text x="834.33" y="1525">40.9</text>
+<text x="881.67" y="1525">64.6</text>
+<text x="929" y="1525">37.5</text>
+<text x="976.33" y="1525">25.1</text>
+</g>
+<g class="data">
+<text x="10" y="1553" class="name">Qwen3-VL-4B</text>
+<text x="251.5" y="1553" class="date">2025-11</text>
+<text x="313.67" y="1553">48.4</text>
+<text x="361" y="1553">59.2</text>
+<text x="408.33" y="1553">79.7</text>
+<text x="455.67" y="1553">53.8</text>
+<text x="503" y="1553">37.0</text>
+<text x="550.33" y="1553">49.4</text>
+<text x="597.67" y="1553">56.3</text>
+<text x="645" y="1553">75.4</text>
+<text x="692.33" y="1553">67.1</text>
+<text x="739.67" y="1553">34.6</text>
+<text x="787" y="1553">41.3</text>
+<text x="834.33" y="1553">40.3</text>
+<text x="881.67" y="1553">64.4</text>
+<text x="929" y="1553">38.3</text>
+<text x="976.33" y="1553">23.2</text>
+</g>
+<rect class="zebra" y="1562" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1581" class="name">Artemis-3B</text>
+<text x="251.5" y="1581" class="date">2025-12</text>
+<text x="313.67" y="1581">47.0</text>
+<text x="361" y="1581">54.2</text>
+<text x="408.33" y="1581">76.1</text>
+<text x="455.67" y="1581">48.8</text>
+<text x="503" y="1581">30.6</text>
+<text x="550.33" y="1581">41.1</text>
+<text x="597.67" y="1581">49.1</text>
+<text x="645" y="1581">62.7</text>
+<text x="692.33" y="1581">60.3</text>
+<text x="739.67" y="1581">31.7</text>
+<text x="787" y="1581">33.0</text>
+<text x="834.33" y="1581">33.0</text>
+<text x="881.67" y="1581">59.2</text>
+<text x="929" y="1581">29.7</text>
+<text x="976.33" y="1581">16.5</text>
+</g>
+<g class="data">
+<text x="10" y="1609" class="name">GLM-4.6V-Flash-9B</text>
+<text x="251.5" y="1609" class="date">2025-12</text>
+<text x="313.67" y="1609">48.8</text>
+<text x="361" y="1609">54.5</text>
+<text x="408.33" y="1609">76.9</text>
+<text x="455.67" y="1609">46.6</text>
+<text x="503" y="1609">30.5</text>
+<text x="550.33" y="1609">41.7</text>
+<text x="597.67" y="1609">50.0</text>
+<text x="645" y="1609">68.7</text>
+<text x="692.33" y="1609">59.9</text>
+<text x="739.67" y="1609">28.6</text>
+<text x="787" y="1609">38.1</text>
+<text x="834.33" y="1609">36.8</text>
+<text x="881.67" y="1609">61.9</text>
+<text x="929" y="1609">34.4</text>
+<text x="976.33" y="1609">21.8</text>
+</g>
+<rect class="zebra" y="1618" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1637" class="name">WeDetect-Ref-4B</text>
+<text x="251.5" y="1637" class="date">2025-12</text>
+<text x="313.67" y="1637" class="best">60.7</text>
+<text x="361" y="1637" class="best">68.4</text>
+<text x="408.33" y="1637" class="best">85.8</text>
+<text x="455.67" y="1637">62.0</text>
+<text x="503" y="1637">49.5</text>
+<text x="550.33" y="1637" class="best">56.0</text>
+<text x="597.67" y="1637" class="best">61.3</text>
+<text x="645" y="1637" class="best">80.0</text>
+<text x="692.33" y="1637" class="best">71.3</text>
+<text x="739.67" y="1637" class="best">41.1</text>
+<text x="787" y="1637" class="best">45.1</text>
+<text x="834.33" y="1637">43.3</text>
+<text x="881.67" y="1637">71.6</text>
+<text x="929" y="1637">39.8</text>
+<text x="976.33" y="1637">25.3</text>
+</g>
+<g class="data">
+<text x="10" y="1665" class="name">EGM-8B</text>
+<text x="251.5" y="1665" class="date">2026-01</text>
+<text x="313.67" y="1665">32.1</text>
+<text x="361" y="1665">44.2</text>
+<text x="408.33" y="1665">76.1</text>
+<text x="455.67" y="1665">39.5</text>
+<text x="503" y="1665">6.8</text>
+<text x="550.33" y="1665">42.9</text>
+<text x="597.67" y="1665">44.0</text>
+<text x="645" y="1665">71.8</text>
+<text x="692.33" y="1665">54.8</text>
+<text x="739.67" y="1665">12.8</text>
+<text x="787" y="1665">31.9</text>
+<text x="834.33" y="1665">32.5</text>
+<text x="881.67" y="1665">64.9</text>
+<text x="929" y="1665">29.7</text>
+<text x="976.33" y="1665">11.1</text>
+</g>
+<rect class="zebra" y="1674" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1693" class="name">Youtu-VL-4B-Instruct</text>
+<text x="251.5" y="1693" class="date">2026-01</text>
+<text x="313.67" y="1693">40.3</text>
+<text x="361" y="1693">51.9</text>
+<text x="408.33" y="1693">75.4</text>
+<text x="455.67" y="1693">52.0</text>
+<text x="503" y="1693">23.2</text>
+<text x="550.33" y="1693">46.4</text>
+<text x="597.67" y="1693">49.5</text>
+<text x="645" y="1693">75.8</text>
+<text x="692.33" y="1693">60.2</text>
+<text x="739.67" y="1693">19.6</text>
+<text x="787" y="1693">35.4</text>
+<text x="834.33" y="1693">35.2</text>
+<text x="881.67" y="1693">72.4</text>
+<text x="929" y="1693">32.2</text>
+<text x="976.33" y="1693">11.1</text>
+</g>
+<g class="data">
+<text x="10" y="1721" class="name">ObjEmbed-4B</text>
+<text x="251.5" y="1721" class="date">2026-02</text>
+<text x="313.67" y="1721">59.0</text>
+<text x="361" y="1721">65.9</text>
+<text x="408.33" y="1721">79.6</text>
+<text x="455.67" y="1721" class="best">62.5</text>
+<text x="503" y="1721" class="best">50.4</text>
+<text x="550.33" y="1721">49.4</text>
+<text x="597.67" y="1721">55.4</text>
+<text x="645" y="1721">73.1</text>
+<text x="692.33" y="1721">66.2</text>
+<text x="739.67" y="1721">34.7</text>
+<text x="787" y="1721">33.5</text>
+<text x="834.33" y="1721">32.0</text>
+<text x="881.67" y="1721">51.7</text>
+<text x="929" y="1721">30.2</text>
+<text x="976.33" y="1721">18.1</text>
+</g>
+<rect class="zebra" y="1730" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1749" class="name">Qwen3.5-9B</text>
+<text x="251.5" y="1749" class="date">2026-02</text>
+<text x="313.67" y="1749">49.5</text>
+<text x="361" y="1749">59.6</text>
+<text x="408.33" y="1749">79.8</text>
+<text x="455.67" y="1749">51.9</text>
+<text x="503" y="1749">38.9</text>
+<text x="550.33" y="1749">51.2</text>
+<text x="597.67" y="1749">56.1</text>
+<text x="645" y="1749">72.5</text>
+<text x="692.33" y="1749">65.3</text>
+<text x="739.67" y="1749">37.0</text>
+<text x="787" y="1749">40.3</text>
+<text x="834.33" y="1749">38.3</text>
+<text x="881.67" y="1749">58.3</text>
+<text x="929" y="1749">36.1</text>
+<text x="976.33" y="1749">23.9</text>
+</g>
+<g class="data">
+<text x="10" y="1777" class="name">Qwen3.5-0.8B</text>
+<text x="251.5" y="1777" class="date">2026-03</text>
+<text x="313.67" y="1777">43.6</text>
+<text x="361" y="1777">48.3</text>
+<text x="408.33" y="1777">69.9</text>
+<text x="455.67" y="1777">45.9</text>
+<text x="503" y="1777">25.0</text>
+<text x="550.33" y="1777">47.6</text>
+<text x="597.67" y="1777">51.4</text>
+<text x="645" y="1777">67.0</text>
+<text x="692.33" y="1777">60.5</text>
+<text x="739.67" y="1777">33.1</text>
+<text x="787" y="1777">36.9</text>
+<text x="834.33" y="1777">35.4</text>
+<text x="881.67" y="1777">56.5</text>
+<text x="929" y="1777">32.8</text>
+<text x="976.33" y="1777">22.0</text>
+</g>
+<rect class="zebra" y="1786" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1805" class="name">RealVLG-R1-GSPO-Bbox-3B</text>
+<text x="251.5" y="1805" class="date">2026-03</text>
+<text x="313.67" y="1805">19.2</text>
+<text x="361" y="1805">29.9</text>
+<text x="408.33" y="1805">55.1</text>
+<text x="455.67" y="1805">21.1</text>
+<text x="503" y="1805">4.1</text>
+<text x="550.33" y="1805">7.7</text>
+<text x="597.67" y="1805">15.7</text>
+<text x="645" y="1805">22.7</text>
+<text x="692.33" y="1805">27.3</text>
+<text x="739.67" y="1805">1.0</text>
+<text x="787" y="1805">12.7</text>
+<text x="834.33" y="1805">12.4</text>
+<text x="881.67" y="1805">28.8</text>
+<text x="929" y="1805">11.6</text>
+<text x="976.33" y="1805">1.7</text>
+</g>
+<g class="data">
+<text x="10" y="1833" class="name">LocateAnything</text>
+<text x="251.5" y="1833" class="date">2026-05</text>
+<text x="313.67" y="1833">51.5</text>
+<text x="361" y="1833">59.6</text>
+<text x="408.33" y="1833">78.5</text>
+<text x="455.67" y="1833">54.5</text>
+<text x="503" y="1833">37.4</text>
+<text x="550.33" y="1833">48.2</text>
+<text x="597.67" y="1833">53.7</text>
+<text x="645" y="1833">72.5</text>
+<text x="692.33" y="1833">65.5</text>
+<text x="739.67" y="1833">30.6</text>
+<text x="787" y="1833">39.3</text>
+<text x="834.33" y="1833">38.1</text>
+<text x="881.67" y="1833">64.8</text>
+<text x="929" y="1833">34.6</text>
+<text x="976.33" y="1833">19.8</text>
+</g>
+<rect class="zebra" y="1842" width="1000" height="42"/>
+<g class="data">
+<text x="10" y="1859" class="name">LLaVA-OneVision-2-8B-</text>
+<text x="10" y="1876" class="name">Instruct</text>
+<text x="251.5" y="1868" class="date">2026-05</text>
+<text x="313.67" y="1868">25.5</text>
+<text x="361" y="1868">33.8</text>
+<text x="408.33" y="1868">62.4</text>
+<text x="455.67" y="1868">22.5</text>
+<text x="503" y="1868">7.0</text>
+<text x="550.33" y="1868">20.2</text>
+<text x="597.67" y="1868">27.6</text>
+<text x="645" y="1868">47.2</text>
+<text x="692.33" y="1868">36.5</text>
+<text x="739.67" y="1868">4.1</text>
+<text x="787" y="1868">16.1</text>
+<text x="834.33" y="1868">17.0</text>
+<text x="881.67" y="1868">39.2</text>
+<text x="929" y="1868">14.8</text>
+<text x="976.33" y="1868">3.3</text>
+</g>
+<g class="data">
+<text x="10" y="1903" class="name">Gemma4-E4B-it</text>
+<text x="251.5" y="1903" class="date">2026-07</text>
+<text x="313.67" y="1903">33.4</text>
+<text x="361" y="1903">42.8</text>
+<text x="408.33" y="1903">70.0</text>
+<text x="455.67" y="1903">34.5</text>
+<text x="503" y="1903">13.5</text>
+<text x="550.33" y="1903">15.5</text>
+<text x="597.67" y="1903">21.7</text>
+<text x="645" y="1903">32.7</text>
+<text x="692.33" y="1903">35.2</text>
+<text x="739.67" y="1903">3.7</text>
+<text x="787" y="1903">17.9</text>
+<text x="834.33" y="1903">16.7</text>
+<text x="881.67" y="1903">40.4</text>
+<text x="929" y="1903">14.4</text>
+<text x="976.33" y="1903">3.7</text>
+</g>
+<rect class="zebra" y="1912" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1931" class="name">IoU-PD</text>
+<text x="251.5" y="1931" class="date">2026-07</text>
+<text x="313.67" y="1931">41.6</text>
+<text x="361" y="1931">54.6</text>
+<text x="408.33" y="1931">79.6</text>
+<text x="455.67" y="1931">52.2</text>
+<text x="503" y="1931">25.2</text>
+<text x="550.33" y="1931">45.8</text>
+<text x="597.67" y="1931">52.7</text>
+<text x="645" y="1931">76.2</text>
+<text x="692.33" y="1931">64.9</text>
+<text x="739.67" y="1931">25.7</text>
+<text x="787" y="1931">38.5</text>
+<text x="834.33" y="1931">38.7</text>
+<text x="881.67" y="1931">69.2</text>
+<text x="929" y="1931">35.8</text>
+<text x="976.33" y="1931">18.2</text>
+</g>
+<g class="data">
+<text x="10" y="1959" class="name">Moondream3.1-9B-A2B</text>
+<text x="251.5" y="1959" class="date">2026-07</text>
+<text x="313.67" y="1959">59.2</text>
+<text x="361" y="1959">64.7</text>
+<text x="408.33" y="1959">83.0</text>
+<text x="455.67" y="1959">58.8</text>
+<text x="503" y="1959">44.4</text>
+<text x="550.33" y="1959">53.6</text>
+<text x="597.67" y="1959">57.6</text>
+<text x="645" y="1959">77.4</text>
+<text x="692.33" y="1959">67.9</text>
+<text x="739.67" y="1959">35.4</text>
+<text x="787" y="1959">40.2</text>
+<text x="834.33" y="1959">41.1</text>
+<text x="881.67" y="1959" class="best">73.8</text>
+<text x="929" y="1959">37.2</text>
+<text x="976.33" y="1959">20.2</text>
+</g>
+<rect class="zebra" y="1968" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="1987" class="name">OP-HRG-Qwen3VL-4B</text>
+<text x="251.5" y="1987" class="date">2026-07</text>
+<text x="313.67" y="1987">54.3</text>
+<text x="361" y="1987">62.5</text>
+<text x="408.33" y="1987">82.2</text>
+<text x="455.67" y="1987">55.9</text>
+<text x="503" y="1987">41.3</text>
+<text x="550.33" y="1987">48.8</text>
+<text x="597.67" y="1987">55.0</text>
+<text x="645" y="1987">73.0</text>
+<text x="692.33" y="1987">65.0</text>
+<text x="739.67" y="1987">34.5</text>
+<text x="787" y="1987">39.4</text>
+<text x="834.33" y="1987">39.2</text>
+<text x="881.67" y="1987">66.0</text>
+<text x="929" y="1987">35.9</text>
+<text x="976.33" y="1987">21.9</text>
+</g>
+<g class="data">
+<text x="10" y="2015" class="name">VLX-Seek-1.5-10B</text>
+<text x="251.5" y="2015" class="date">2026-07</text>
+<text x="313.67" y="2015">48.2</text>
+<text x="361" y="2015">59.3</text>
+<text x="408.33" y="2015">72.8</text>
+<text x="455.67" y="2015">56.9</text>
+<text x="503" y="2015">43.1</text>
+<text x="550.33" y="2015">41.1</text>
+<text x="597.67" y="2015">45.4</text>
+<text x="645" y="2015">54.1</text>
+<text x="692.33" y="2015">56.4</text>
+<text x="739.67" y="2015">32.0</text>
+<text x="787" y="2015">27.4</text>
+<text x="834.33" y="2015">26.6</text>
+<text x="881.67" y="2015">43.7</text>
+<text x="929" y="2015">23.6</text>
+<text x="976.33" y="2015">17.7</text>
+</g>
+<rect class="zebra" y="2024" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="2043" class="name">Hi-Token-3B</text>
+<text x="251.5" y="2043" class="date">2026-08</text>
+<text x="313.67" y="2043">22.0</text>
+<text x="361" y="2043">30.5</text>
+<text x="408.33" y="2043">55.9</text>
+<text x="455.67" y="2043">25.9</text>
+<text x="503" y="2043">1.4</text>
+<text x="550.33" y="2043">7.1</text>
+<text x="597.67" y="2043">7.3</text>
+<text x="645" y="2043">15.7</text>
+<text x="692.33" y="2043">7.7</text>
+<text x="739.67" y="2043">0.0</text>
+<text x="787" y="2043">1.1</text>
+<text x="834.33" y="2043">1.5</text>
+<text x="881.67" y="2043">3.4</text>
+<text x="929" y="2043">1.5</text>
+<text x="976.33" y="2043">0.0</text>
+</g>
+<g class="data">
+<text x="10" y="2071" class="name">Qwen3.8-27B</text>
+<text x="251.5" y="2071" class="date">2026-08</text>
+<text x="313.67" y="2071">51.2</text>
+<text x="361" y="2071">59.1</text>
+<text x="408.33" y="2071">78.6</text>
+<text x="455.67" y="2071">51.6</text>
+<text x="503" y="2071">38.2</text>
+<text x="550.33" y="2071">53.6</text>
+<text x="597.67" y="2071">58.7</text>
+<text x="645" y="2071">74.6</text>
+<text x="692.33" y="2071">68.8</text>
+<text x="739.67" y="2071">40.3</text>
+<text x="787" y="2071">44.1</text>
+<text x="834.33" y="2071">41.8</text>
+<text x="881.67" y="2071">63.4</text>
+<text x="929" y="2071">39.1</text>
+<text x="976.33" y="2071" class="best">27.3</text>
+</g>
+<rect class="zebra" y="2080" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="2099" class="name">GroundAnything</text>
+<text x="251.5" y="2099" class="date">2026-09</text>
+<text x="313.67" y="2099">38.7</text>
+<text x="361" y="2099">43.6</text>
+<text x="408.33" y="2099">64.6</text>
+<text x="455.67" y="2099">39.8</text>
+<text x="503" y="2099">21.8</text>
+<text x="550.33" y="2099">36.9</text>
+<text x="597.67" y="2099">34.9</text>
+<text x="645" y="2099">49.6</text>
+<text x="692.33" y="2099">39.6</text>
+<text x="739.67" y="2099">20.1</text>
+<text x="787" y="2099">31.1</text>
+<text x="834.33" y="2099">31.4</text>
+<text x="881.67" y="2099">51.5</text>
+<text x="929" y="2099">29.0</text>
+<text x="976.33" y="2099">18.5</text>
+</g>
+<g class="data">
+<text x="10" y="2127" class="name">GroundingPI-4B</text>
+<text x="251.5" y="2127" class="date">2026-09</text>
+<text x="313.67" y="2127">52.1</text>
+<text x="361" y="2127">59.6</text>
+<text x="408.33" y="2127">81.4</text>
+<text x="455.67" y="2127">53.8</text>
+<text x="503" y="2127">36.4</text>
+<text x="550.33" y="2127">32.7</text>
+<text x="597.67" y="2127">37.6</text>
+<text x="645" y="2127">62.6</text>
+<text x="692.33" y="2127">46.8</text>
+<text x="739.67" y="2127">10.4</text>
+<text x="787" y="2127">40.8</text>
+<text x="834.33" y="2127">41.6</text>
+<text x="881.67" y="2127">67.2</text>
+<text x="929" y="2127">38.7</text>
+<text x="976.33" y="2127">24.8</text>
+</g>
+<rect class="zebra" y="2136" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="2155" class="name">Jag</text>
+<text x="251.5" y="2155" class="date">2026-10</text>
+<text x="313.67" y="2155">16.4</text>
+<text x="361" y="2155">26.4</text>
+<text x="408.33" y="2155">48.7</text>
+<text x="455.67" y="2155">23.3</text>
+<text x="503" y="2155">0.0</text>
+<text x="550.33" y="2155">12.5</text>
+<text x="597.67" y="2155">20.8</text>
+<text x="645" y="2155">36.2</text>
+<text x="692.33" y="2155">30.9</text>
+<text x="739.67" y="2155">0.0</text>
+<text x="787" y="2155">14.5</text>
+<text x="834.33" y="2155">15.6</text>
+<text x="881.67" y="2155">40.7</text>
+<text x="929" y="2155">13.8</text>
+<text x="976.33" y="2155">0.0</text>
+</g>
+<g class="data">
+<text x="10" y="2183" class="name">LOCUS-2B</text>
+<text x="251.5" y="2183" class="date">2026-10</text>
+<text x="313.67" y="2183">47.4</text>
+<text x="361" y="2183">56.6</text>
+<text x="408.33" y="2183">82.1</text>
+<text x="455.67" y="2183">50.9</text>
+<text x="503" y="2183">27.7</text>
+<text x="550.33" y="2183">50.6</text>
+<text x="597.67" y="2183">50.5</text>
+<text x="645" y="2183">73.1</text>
+<text x="692.33" y="2183">62.3</text>
+<text x="739.67" y="2183">24.2</text>
+<text x="787" y="2183">38.4</text>
+<text x="834.33" y="2183">37.4</text>
+<text x="881.67" y="2183">69.5</text>
+<text x="929" y="2183">35.1</text>
+<text x="976.33" y="2183">15.5</text>
+</g>
+<rect class="zebra" y="2192" width="1000" height="28"/>
+<g class="data">
+<text x="10" y="2211" class="name">WeVisOne-VL-4B</text>
+<text x="251.5" y="2211" class="date">2026-10</text>
+<text x="313.67" y="2211">56.6</text>
+<text x="361" y="2211">61.4</text>
+<text x="408.33" y="2211">79.1</text>
+<text x="455.67" y="2211">56.9</text>
+<text x="503" y="2211">40.9</text>
+<text x="550.33" y="2211">51.8</text>
+<text x="597.67" y="2211">58.9</text>
+<text x="645" y="2211">76.0</text>
+<text x="692.33" y="2211">68.3</text>
+<text x="739.67" y="2211">40.2</text>
+<text x="787" y="2211">40.9</text>
+<text x="834.33" y="2211">41.0</text>
+<text x="881.67" y="2211">63.6</text>
+<text x="929" y="2211">37.6</text>
+<text x="976.33" y="2211">26.0</text>
+</g>
+<path class="line" d="M0 64l1000 0"/>
+<path class="line" d="M213 0l0 2220"/>
+<path class="line" d="M290 0l0 2220"/>
+<path class="line" d="M526.67 0l0 2220"/>
+<path class="line" d="M763.33 0l0 2220"/>
+<rect class="line" x=".5" y=".5" width="999" height="2219"/></svg>

@@ -1,0 +1,88 @@
+{
+  "rgb": {
+    "model": "JefferyZhan/Griffon-G-gemma2-27B",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.45.2",
+      "accelerate": "1.10.1",
+      "flash-attn": "2.8.3.post2",
+      "sentencepiece": "0.2.0"
+    },
+    "preprocessing": "official REC: Resize square1022 then CLIP preprocess; no visual prompt input",
+    "precision": "official REC: BF16 model; vision tower cast FP16 by official builder; image tensors half then BF16",
+    "prompt": "Can you point out {expression} in the image and provide the coordinates of its location?",
+    "generation": {
+      "num_beams": 1,
+      "max_new_tokens": 128,
+      "use_cache": true,
+      "return_dict_in_generate": true,
+      "output_scores": true
+    },
+    "parsing": "official extract regex (4 coordinates with 3 decimal places); first accepted box; original width/height scaling; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.45.2",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "t": {
+    "model": "JefferyZhan/Griffon-G-gemma2-27B",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.45.2",
+      "accelerate": "1.10.1",
+      "flash-attn": "2.8.3.post2",
+      "sentencepiece": "0.2.0"
+    },
+    "thermal_representation": "stored uint8 first channel repeat3, unchanged original dimensions",
+    "preprocessing": "official REC: Resize square1022 then CLIP preprocess; no visual prompt input",
+    "precision": "official REC: BF16 model; vision tower cast FP16 by official builder; image tensors half then BF16",
+    "prompt": "Can you point out {expression} in the image and provide the coordinates of its location?",
+    "generation": {
+      "num_beams": 1,
+      "max_new_tokens": 128,
+      "use_cache": true,
+      "return_dict_in_generate": true,
+      "output_scores": true
+    },
+    "parsing": "official extract regex (4 coordinates with 3 decimal places); first accepted box; original width/height scaling; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.45.2",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "rgbt": {
+    "model": "JefferyZhan/Griffon-G-gemma2-27B",
+    "revision": "4fc24e02543630cf275452657fef9d5efb1a49ed",
+    "input_modality": "RGB+T",
+    "fusion": "raw F_RGB+F_T after complete native vision+mm_projector before language insertion",
+    "prompt": "Can you point out {expression} in the image and provide the coordinates of its location?",
+    "precision": "native BF16 model, FP16 vision; image half then BF16",
+    "generation": {
+      "num_beams": 1,
+      "max_new_tokens": 128,
+      "use_cache": true,
+      "return_dict_in_generate": true,
+      "output_scores": true
+    },
+    "preprocessing": "original image then native square1022 Resize and CLIP preprocess",
+    "decoding": "first box accepted by original author extract regex, normalized xyxy scaled by original dimensions; no GT selection",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.45.2",
+      "torchvision": "0.23.0",
+      "accelerate": "1.10.1"
+    }
+  },
+  "efficiency": {
+    "method": "Griffon-G-27B",
+    "batch_size": 1
+  }
+}

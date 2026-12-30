@@ -1,0 +1,153 @@
+{
+  "rgb": {
+    "model": "nvidia/EGM-8B (final RL)",
+    "preprocessing": "Original RGB bytes -> official native SGLang/Qwen3VL processor; no external resize/pad",
+    "prompt": "Locate {sent}, output its bbox coordinates using JSON format",
+    "generation": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "presence_penalty": 0.0,
+      "top_k": 20,
+      "repetition_penalty": 1.0,
+      "max_tokens": 4096
+    },
+    "precision": "Official SGLang --dtype auto; resolved dtype in server_args.json/service.log",
+    "seed": 42,
+    "versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "sglang": "0.5.5",
+      "openai": "2.6.1"
+    }
+  },
+  "t": {
+    "model": "nvidia/EGM-8B",
+    "input_modality": "T",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "preprocessing": "Original thermal repeated3 -> unchanged SGLang native processor; no external resize/pad",
+    "prompt": "Locate {sent}, output its bbox coordinates using JSON format",
+    "generation": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "presence_penalty": 0.0,
+      "top_k": 20,
+      "repetition_penalty": 1.0,
+      "max_tokens": 4096
+    },
+    "seed": 42,
+    "precision": "SGLang dtype auto, same RGB engine settings"
+  },
+  "rgbt": {
+    "method": "EGM-8B native SGLang REC with project frozen RGB-T feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen native visual tower, main merger and deepstack mergers separately encode original RGB and repeated-channel T; elementwise raw sum before native language consumption",
+    "revision": "f5bc2e9d12386875c827b10ec7fe396e8215d6d6",
+    "preprocessing": "original paired geometry, native SGLang/Qwen3VL processor unchanged; paired metadata must agree",
+    "generation": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "presence_penalty": 0.0,
+      "top_k": 20,
+      "repetition_penalty": 1.0,
+      "max_tokens": 4096
+    },
+    "seed": 42,
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "sglang": "0.5.5",
+      "openai": "2.6.1",
+      "numpy": "2.2.6",
+      "Pillow": "12.3.0"
+    }
+  },
+  "efficiency": {
+    "method": "EGM-8B",
+    "accepted_inference_protocol": {
+      "model": "nvidia/EGM-8B (final RL)",
+      "checkpoint_integrity": {
+        "repo": "nvidia/EGM-8B",
+        "revision": "f5bc2e9d12386875c827b10ec7fe396e8215d6d6"
+      },
+      "official_code_revision": "cdadfdbb32740bfa0d41e6865201ae1462f09dd6",
+      "official_eval_sources": {
+        "vendor/EGM/verl/scripts/sglang_infer.py": "7fb04712ee549d03b9d826ca3e6a9e86ecfd9b213ed50d030d7dc0b3057c02cd",
+        "vendor/EGM/verl/scripts/sglang_infer.sh": "9d174b819f9fe6b45863b423bbcf3cec7f1a402f2db3e16773bedc5c26a3fd55"
+      },
+      "rgb_only": true,
+      "target_dataset_training": false,
+      "preprocessing": "Original RGB bytes -> official native SGLang/Qwen3VL processor; no external resize/pad",
+      "processor_config": {
+        "crop_size": null,
+        "data_format": "channels_first",
+        "default_to_square": true,
+        "device": null,
+        "disable_grouping": null,
+        "do_center_crop": null,
+        "do_convert_rgb": true,
+        "do_normalize": true,
+        "do_pad": null,
+        "do_rescale": true,
+        "do_resize": true,
+        "image_mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "image_processor_type": "Qwen2VLImageProcessorFast",
+        "image_std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "input_data_format": null,
+        "max_pixels": null,
+        "merge_size": 2,
+        "min_pixels": null,
+        "pad_size": null,
+        "patch_size": 16,
+        "processor_class": "Qwen3VLProcessor",
+        "resample": 3,
+        "rescale_factor": 0.00392156862745098,
+        "return_tensors": null,
+        "size": {
+          "longest_edge": 16777216,
+          "shortest_edge": 65536
+        },
+        "temporal_patch_size": 2
+      },
+      "prompt": "Locate {sent}, output its bbox coordinates using JSON format",
+      "generation": {
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "presence_penalty": 0.0,
+        "top_k": 20,
+        "repetition_penalty": 1.0,
+        "max_tokens": 4096
+      },
+      "chat_template": {
+        "source": "official checkpoint chat_template.jinja; explicitly loaded to avoid path-name heuristic"
+      },
+      "selection": "Official parser: first bbox_2d, else first numeric quad, else last four numbers; no GT selection",
+      "coordinate_remap": "Official scale_bbox: 0..1000 -> original dimensions; round and clip",
+      "precision": "Official SGLang --dtype auto; resolved dtype in server_args.json/service.log",
+      "metric": "Acc@0.5 / Acc@0.7 with float32 IoU >= threshold; invalid is a miss",
+      "seed": 42,
+      "datasets": [
+        "rgbtvg_flir",
+        "rgbtvg_m3fd",
+        "rgbtvg_mfad"
+      ],
+      "record_limit": null,
+      "concurrency": 16,
+      "versions": {
+        "torch": "2.8.0",
+        "transformers": "4.57.1",
+        "sglang": "0.5.5",
+        "openai": "2.6.1"
+      }
+    },
+    "batch_size": 1
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "rgb": {
+    "model": "microsoft/Florence-2-large-ft",
+    "preprocessing": "official AutoProcessor; native dynamic image size",
+    "prompt": "<CAPTION_TO_PHRASE_GROUNDING>{expression}",
+    "generation": {
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "num_beams": 3
+    },
+    "parsing": "official processor.post_process_generation; select returned label with maximum content-word recall against expression (ties: more label words, then earlier output); fallback first output if no lexical overlap; no GT; image-size pixel coordinates"
+  },
+  "t": {
+    "model": "microsoft/Florence-2-large-ft",
+    "input_modality": "T",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "preprocessing": "Original thermal repeated3 -> unchanged native AutoProcessor (checkpoint768x768)",
+    "prompt": "<CAPTION_TO_PHRASE_GROUNDING>{expression}",
+    "generation": {
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "num_beams": 3
+    },
+    "parsing": "official processor.post_process_generation; select returned label with maximum content-word recall against expression (ties: more label words, then earlier output); fallback first output if no lexical overlap; no GT; image-size pixel coordinates"
+  },
+  "rgbt": {
+    "model": "microsoft/Florence-2-large-ft",
+    "revision": "4a12a2b54b7016a48a22037fbd62da90cd566f2a",
+    "method": "Florence-2-large-ft frozen RGB-T feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen native _encode_image twice; full577x1024 projected+normalized features A+B before native joint seq2seq encoder",
+    "precision": "native FP16, no quantization",
+    "preprocessing": "native AutoProcessor independently768x768 on original pair; original florence2_inputs budget helper",
+    "generation": {
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "num_beams": 3
+    },
+    "parsing": "official processor.post_process_generation followed by unchanged historical content-word label recall; ties more label words then earlier; fallback first; project single-box reduction, no GT or union",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.45.2",
+      "numpy": "2.2.6",
+      "Pillow": "12.3.0",
+      "safetensors": "0.8.0"
+    },
+    "seed": 20261116
+  },
+  "efficiency": {
+    "method": "Florence-2-large-ft",
+    "accepted_inference_protocol": {
+      "model": "microsoft/Florence-2-large-ft",
+      "model_revision": "4a12a2b54b7016a48a22037fbd62da90cd566f2a",
+      "checkpoint_integrity": {
+        "repo": "microsoft/Florence-2-large-ft",
+        "revision": "4a12a2b54b7016a48a22037fbd62da90cd566f2a"
+      },
+      "official_source": "microsoft/Florence-2-large-ft model card; CAPTION_TO_PHRASE_GROUNDING",
+      "rgb_only": true,
+      "target_dataset_training": false,
+      "preprocessing": "official AutoProcessor; native dynamic image size",
+      "prompt": "<CAPTION_TO_PHRASE_GROUNDING>{expression}",
+      "generation": {
+        "max_new_tokens": 1024,
+        "do_sample": false,
+        "num_beams": 3
+      },
+      "parsing": "official processor.post_process_generation; select returned label with maximum content-word recall against expression (ties: more label words, then earlier output); fallback first output if no lexical overlap; no GT; image-size pixel coordinates",
+      "metric": "float32 IoU >= 0.5/0.7; invalid/degenerate boxes are misses",
+      "datasets": [
+        "rgbtvg_flir",
+        "rgbtvg_m3fd",
+        "rgbtvg_mfad"
+      ],
+      "input_budget_policy": "v1: preserve in-budget inputs; oversized inputs use official processor truncation=True, max_length=encoder max_position_embeddings (includes image tokens)"
+    },
+    "batch_size": 1
+  }
+}

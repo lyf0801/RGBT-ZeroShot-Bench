@@ -1,0 +1,35 @@
+--- a/rexseek/model/vision_encoder/__init__.py
++++ b/rexseek/model/vision_encoder/__init__.py
+@@ -1,4 +1,9 @@
+ from .builder import build_vision_tower
+-from .convnext import ConvNextVisionEncoder
++try:
++    from .convnext import ConvNextVisionEncoder
++except ModuleNotFoundError as exc:
++    if exc.name not in {"open_clip", "timm"}:
++        raise
++    ConvNextVisionEncoder = None
+ 
+ __all__ = ["build_vision_tower", "ConvNextVisionEncoder"]
+--- a/rexseek/model/vision_encoder/builder.py
++++ b/rexseek/model/vision_encoder/builder.py
+@@ -1,7 +1,12 @@
+ import os
+ 
+ from .clip_encoder import CLIPVisionTower
+-from .openclip_encoder import OpenCLIPVisionTower
++try:
++    from .openclip_encoder import OpenCLIPVisionTower
++except ModuleNotFoundError as exc:
++    if exc.name not in {"deepspeed", "open_clip"}:
++        raise
++    OpenCLIPVisionTower = None
+ 
+ 
+ def build_vision_tower(vision_tower_cfg, freeze_vision_tower=True, **kwargs):
+@@ -19,3 +24,5 @@
+             freeze_vision_tower=freeze_vision_tower,
+             **kwargs,
+         )
++    if OpenCLIPVisionTower is None:
++        raise ImportError("This vision tower requires the optional deepspeed dependency")

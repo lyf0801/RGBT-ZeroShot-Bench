@@ -1,0 +1,43 @@
+{
+  "model": "LLaVA-Grounding v0 7B + official 0.3B grounding module",
+  "source_commit": "668b7cc3d536ee721d09d04eeff56f8221d72e62",
+  "weight_repo": "Haozhangcx/llava_grounding_gd_vp",
+  "weight_revision": "46a8a3859b436b98a0d39330b083fcfa36de279a",
+  "model_shards": {
+    "pytorch_model-00001-of-00002.bin": "685c1a455304146bbe97e879a0cf6d2cf6a6b6e2f729233f7e2fe862f2f15b78",
+    "pytorch_model-00002-of-00002.bin": "966920c249f35aedeccb70f129c47930ee2b1adb681348e6087bb18b3516d3ed"
+  },
+  "clip_checkpoint_sha256": "f1a17cdbe0f36fec524f5cafb1c261ea3bbbc13e346e0f74fc9eb0460dedd0d3",
+  "official_config": "configs/openseed/openseed_swint_lang_joint_2st_visual_prompt.yaml",
+  "input_modality": "RGB",
+  "preprocessing": "official Flickr mapper: CLIP-L/14 processor and 1024-square ResizeScale+FixedSizeCrop",
+  "prompt": "official REC format: {expression} (with grounding)",
+  "box_policy": "official predicted_boxes[0], direct box head; no mask-to-box",
+  "precision": "FP16 (official loader)",
+  "transformers_version": "4.34.0",
+  "load_compatibility": "drop only deterministic rotary_emb.inv_freq buffers absent in Transformers 4.34, then strict-load every other key",
+  "invalid_policy": "count as miss; no resampling",
+  "iou": "project float32 continuous xyxy; >=0.5 and >=0.7",
+  "limit": null,
+  "data_root": "../dataset_and_pretrain_model/datasets/VG/image_data",
+  "annotations": {
+    "rgbtvg_flir/train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+    "rgbtvg_flir/val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+    "rgbtvg_flir/test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+    "rgbtvg_flir/testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+    "rgbtvg_flir/testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+    "rgbtvg_flir/testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e",
+    "rgbtvg_m3fd/train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+    "rgbtvg_m3fd/val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+    "rgbtvg_m3fd/test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+    "rgbtvg_m3fd/testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+    "rgbtvg_m3fd/testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+    "rgbtvg_m3fd/testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19",
+    "rgbtvg_mfad/train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+    "rgbtvg_mfad/val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+    "rgbtvg_mfad/test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+    "rgbtvg_mfad/testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+    "rgbtvg_mfad/testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+    "rgbtvg_mfad/testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+  }
+}

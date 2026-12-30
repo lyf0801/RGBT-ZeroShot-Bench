@@ -1,0 +1,20 @@
+{
+  "repo": "moondream/moondream3.1-9B-A2B",
+  "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+  "model_identifier": "moondream3.1-9B-A2B",
+  "tokenizer_repo": "moondream/starmie-v1",
+  "tokenizer_revision": "35192e10a54e36eabe0a7cc57a2c1aab371cafc5",
+  "interface": "moondream.vl(local=True, model=...).detect(original_rgb_pil, original_expression)",
+  "settings": null,
+  "official_detect_defaults": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_objects": 50,
+    "derived_max_tokens": 151
+  },
+  "runtime_overrides": {},
+  "preprocessing": "Unchanged official Photon PIL adapter (JPEG quality95) and native dynamic 378 crops, max_crops12; no external resize or padding",
+  "precision": "Official checkpoint mixed BF16/FP8/F32 and Photon defaults; no additional quantization or dtype conversion",
+  "selection": "First emitted native object; no GT ranking; preserve all objects",
+  "coordinate_policy": "Official normalized xyxy in [0,1], mapped once to original pixels; no additional clipping"
+}

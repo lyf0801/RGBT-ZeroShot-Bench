@@ -1,0 +1,76 @@
+{
+  "id": "tencent/WeVisOne-VL-4B",
+  "sha": "6b44a45873b4bbc7dca383922504430dc60eca23",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "size": 1570
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "2ef4acc87bbda78cdcfaa8c711581c17daa82c66",
+      "size": 24539
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "a8528a2160943ea4d69638c5472e1e514c4b19be",
+      "size": 3566
+    },
+    {
+      "rfilename": "chat_template.jinja",
+      "blobId": "124386803f142761528f710e77ae483f5f8c4fc4",
+      "size": 5292
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "6e8ce8012b72848b612b0ca5f81415d75289d2fd",
+      "size": 1664
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "e5b4332db40d71a44420f020d0e91f38f4eaafab",
+      "size": 228
+    },
+    {
+      "rfilename": "mask_decoder.pt",
+      "blobId": "66be5fa90f5ad276fd2d9e6a59bcd30ee9fa4e68",
+      "size": 38534741,
+      "lfs": {
+        "sha256": "8528460481bd09d0780c53559b08194c7abbd29dff0d51783b619158acbe7b46",
+        "size": 38534741,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "86b034ca284b2d1db4de42801ff525f736a32c59",
+      "size": 9661250408,
+      "lfs": {
+        "sha256": "002c3ac0783af7c86dc28b282c84dd4bcd0c29dcb3b5e0d584492fe3212acb4a",
+        "size": 9661250408,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "processor_config.json",
+      "blobId": "33818c7f9e991ad735fd240209f4fa73e6c28c50",
+      "size": 1191
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "bb99faa441c660301f179ad43c22b25a752761d2",
+      "size": 11607393,
+      "lfs": {
+        "sha256": "3bb172429b952469b51c64783f52fa01c26d1b30f1f31a4693e385a43f9cfc5e",
+        "size": 11607393,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "a9c1d26c5c62be6defea67c4d0371599e9afc1e6",
+      "size": 424
+    }
+  ]
+}

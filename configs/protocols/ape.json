@@ -1,0 +1,24 @@
+{
+  "rgb": {
+    "method": "APE-L_D (official APE visual-language grounding)",
+    "model": "checkpoints/ape/ape_l_d_model_final.pth"
+  },
+  "t": {
+    "method": "APE-L_D T-only zero-shot transfer",
+    "input_modality": "T",
+    "thermal_representation": "first stored thermal channel repeated 3x; uint8; no equalization, pseudocolor, external resize, per-image normalization or thermal training",
+    "preprocessing": "unchanged RGB baseline APE LazyConfig and DefaultPredictor; original thermal size; official aspect-ratio resize max1024 and model normalization"
+  },
+  "rgbt": {
+    "method": "APE-L_D RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "raw elementwise RGB_backbone[level] + T_backbone[level] before original neck; all returned corresponding feature levels",
+    "precision": "FP32 all parameters and language; benchmark baseline (not author eval-only FP16)",
+    "preprocessing": "original equal-size registered pair; same native DefaultPredictor aspect-preserving transform; native normalization/padding per branch",
+    "seed": 20261115
+  },
+  "efficiency": {
+    "method": "APE-L_D FP32",
+    "batch_size": 1
+  }
+}

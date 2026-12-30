@@ -1,0 +1,77 @@
+{
+  "id": "ufo",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.9",
+  "python_patch": "3.9.25",
+  "requirements": "configs/environments/requirements/347da8208484.txt",
+  "extensions": {
+    "mmcv": "2.1.0",
+    "mmengine": "0.10.7"
+  },
+  "source_builds": {},
+  "additional_packages": [],
+  "rgb_imports": {
+    "torch": {
+      "version": "2.1.2+cu121",
+      "module": "miniconda3/envs/GroundingDINO/lib/python3.9/site-packages/torch/__init__.py",
+      "distribution_version": "2.1.2+cu121"
+    },
+    "torchvision": {
+      "version": "0.16.2+cu121",
+      "module": "miniconda3/envs/GroundingDINO/lib/python3.9/site-packages/torchvision/__init__.py",
+      "distribution_version": "0.16.2+cu121"
+    },
+    "transformers": {
+      "version": "4.37.2",
+      "module": ".venvs/ufo_zenith/runtime/transformers/__init__.py",
+      "distribution_version": "4.37.2"
+    },
+    "tokenizers": {
+      "version": "0.15.2",
+      "module": ".venvs/ufo_zenith/runtime/tokenizers/__init__.py",
+      "distribution_version": "0.15.2"
+    },
+    "huggingface-hub": {
+      "version": "0.36.2",
+      "module": "miniconda3/envs/GroundingDINO/lib/python3.9/site-packages/huggingface_hub/__init__.py",
+      "distribution_version": "0.36.2"
+    },
+    "numpy": {
+      "version": "1.26.4",
+      "module": "miniconda3/envs/GroundingDINO/lib/python3.9/site-packages/numpy/__init__.py",
+      "distribution_version": "1.26.4"
+    },
+    "pillow": {
+      "version": "11.3.0",
+      "module": "miniconda3/envs/GroundingDINO/lib/python3.9/site-packages/PIL/__init__.py",
+      "distribution_version": "11.3.0"
+    },
+    "accelerate": {
+      "version": "0.27.2",
+      "module": ".venvs/ufo_zenith/runtime/accelerate/__init__.py",
+      "distribution_version": "0.27.2"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": [
+        "ufo_zenith"
+      ]
+    },
+    "t": {
+      "package_views": [
+        "ufo_zenith"
+      ]
+    },
+    "rgbt": {
+      "package_views": [
+        "ufo_zenith"
+      ]
+    },
+    "efficiency": {
+      "package_views": [
+        "ufo_zenith"
+      ]
+    }
+  }
+}

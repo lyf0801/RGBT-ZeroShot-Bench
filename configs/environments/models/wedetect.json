@@ -1,0 +1,84 @@
+{
+  "id": "wedetect",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.12",
+  "python_patch": "3.12.15",
+  "requirements": "configs/environments/requirements/c30fce3d274d.txt",
+  "extensions": {},
+  "source_builds": {},
+  "additional_packages": [
+    "nvidia-ml-py",
+    "scipy",
+    "sentencepiece"
+  ],
+  "rgb_imports": {
+    "torch": {
+      "version": "2.8.0+cu128",
+      "module": ".venvs/griffong/runtime/torch/__init__.py",
+      "distribution_version": "2.8.0"
+    },
+    "torchvision": {
+      "version": "0.23.0+cu128",
+      "module": ".venvs/griffong/runtime/torchvision/__init__.py",
+      "distribution_version": "0.23.0"
+    },
+    "transformers": {
+      "version": "4.57.1",
+      "module": ".venvs/wedetect/lib/python3.12/site-packages/transformers/__init__.py",
+      "distribution_version": "4.57.1"
+    },
+    "tokenizers": {
+      "version": "0.22.1",
+      "module": ".venvs/wedetect/lib/python3.12/site-packages/tokenizers/__init__.py",
+      "distribution_version": "0.22.1"
+    },
+    "huggingface-hub": {
+      "version": "0.36.2",
+      "module": ".venvs/griffong/runtime/huggingface_hub/__init__.py",
+      "distribution_version": "0.36.2"
+    },
+    "numpy": {
+      "version": "2.2.6",
+      "module": ".venvs/griffong/runtime/numpy/__init__.py",
+      "distribution_version": "2.2.6"
+    },
+    "pillow": {
+      "version": "12.3.0",
+      "module": ".venvs/griffong/runtime/PIL/__init__.py",
+      "distribution_version": "12.3.0"
+    },
+    "accelerate": {
+      "version": "1.10.0",
+      "module": ".venvs/wedetect/lib/python3.12/site-packages/accelerate/__init__.py",
+      "distribution_version": "1.10.0"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": [
+        "griffong",
+        "wedetect"
+      ]
+    },
+    "t": {
+      "package_views": [
+        "griffong",
+        "wedetect"
+      ]
+    },
+    "rgbt": {
+      "package_views": [
+        "egm",
+        "vlxseek_zenith",
+        "wedetect",
+        "wedetect_rgbt_zenith"
+      ]
+    },
+    "efficiency": {
+      "package_views": [
+        "egm",
+        "wedetect_rgbt_zenith"
+      ]
+    }
+  }
+}

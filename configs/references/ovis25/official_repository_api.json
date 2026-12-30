@@ -1,0 +1,136 @@
+{
+  "id": "ATH-MaaS/Ovis2.5-9B",
+  "sha": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "size": 1570
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "522e362a614385ed1d4d5fb9763eca960784b6c4",
+      "size": 548
+    },
+    {
+      "rfilename": "NOTICE",
+      "blobId": "d7db7f83ae74d1da885293c137e223081ab0de72",
+      "size": 416
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "800e1a396a300ee2bfdb993abe532c9873cd8f0b",
+      "size": 14606
+    },
+    {
+      "rfilename": "added_tokens.json",
+      "blobId": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+      "size": 707
+    },
+    {
+      "rfilename": "chat_template.json",
+      "blobId": "622708c37df0b4cec4bfb72bd282a45d6e990228",
+      "size": 1692
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "098cd3f90374ba7e8a41352d64c56cc1e7ac48f3",
+      "size": 2071
+    },
+    {
+      "rfilename": "configuration_ovis2_5.py",
+      "blobId": "0a90e12def7a1ae18e663bda3741eb197c44d2e0",
+      "size": 3936
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "d44b45bfc98fbdf410b07eda1b654fc9bce96b47",
+      "size": 277
+    },
+    {
+      "rfilename": "merges.txt",
+      "blobId": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+      "size": 1671853
+    },
+    {
+      "rfilename": "model-00001-of-00004.safetensors",
+      "blobId": "eaf4ffe826045c39f96e4af76cea30a5d9da67ce",
+      "size": 4905356464,
+      "lfs": {
+        "sha256": "156f99e6196bf357567737efe2658cd81498731071cf7102af75a62f62563a0f",
+        "size": 4905356464,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00002-of-00004.safetensors",
+      "blobId": "60ed5104a7a34b37aa4ec3c9f64b97fdc010aa5d",
+      "size": 4915960936,
+      "lfs": {
+        "sha256": "79aed96720f1dbc0b8b4f0e59284235a2300b40255f39d31c39fa6f82de075cb",
+        "size": 4915960936,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00003-of-00004.safetensors",
+      "blobId": "f1210906b80f4b0a919e8aeb32758c1ddfb97823",
+      "size": 4974672744,
+      "lfs": {
+        "sha256": "16eaccd4c4fbd3a1721fe9ed50ea99ee36d16effbd2ba1ccf62ddb86d9136559",
+        "size": 4974672744,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00004-of-00004.safetensors",
+      "blobId": "948d55b62f029f4b351298423934008788bbb5c2",
+      "size": 3553737368,
+      "lfs": {
+        "sha256": "79cb70a40fc3720d6e90a84e59ed035be93f84a832c423f999acc651f3b2c811",
+        "size": 3553737368,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model.safetensors.index.json",
+      "blobId": "817674f62b0fffddf8003f3f9bb371e63cfb4e11",
+      "size": 84690
+    },
+    {
+      "rfilename": "modeling_ovis2_5.py",
+      "blobId": "8984df165c84ccc3df06c3b5bb983f0f2e9e0d6a",
+      "size": 44342
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "64b9bf1b69656ce79e8c6b34fd066d37b4edb534",
+      "size": 394
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "ac23c0aaa2434523c494330aeb79c58395378103",
+      "size": 613
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+      "size": 11422654,
+      "lfs": {
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "size": 11422654,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "dde2dcb5a0b35b5f5de513353663c368d0f07355",
+      "size": 7250
+    },
+    {
+      "rfilename": "vocab.json",
+      "blobId": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "size": 2776833
+    }
+  ]
+}

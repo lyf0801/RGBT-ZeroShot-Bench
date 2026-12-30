@@ -1,0 +1,74 @@
+{
+  "id": "lion",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.10",
+  "python_patch": "3.10.19",
+  "requirements": "configs/environments/requirements/937ce6f9a302.txt",
+  "extensions": {},
+  "source_builds": {},
+  "additional_packages": [],
+  "rgb_imports": {
+    "torch": {
+      "version": "2.3.1+cu121",
+      "module": "miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/torch/__init__.py",
+      "distribution_version": "2.3.1+cu121"
+    },
+    "torchvision": {
+      "version": "0.18.1",
+      "module": "miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/torchvision/__init__.py",
+      "distribution_version": "0.18.1"
+    },
+    "transformers": {
+      "version": "4.42.4",
+      "module": ".venvs/lion/lib/python3.10/site-packages/transformers/__init__.py",
+      "distribution_version": "4.42.4"
+    },
+    "tokenizers": {
+      "version": "0.19.1",
+      "module": ".venvs/lion/lib/python3.10/site-packages/tokenizers/__init__.py",
+      "distribution_version": "0.19.1"
+    },
+    "huggingface-hub": {
+      "version": "0.25.2",
+      "module": ".venvs/lion/lib/python3.10/site-packages/huggingface_hub/__init__.py",
+      "distribution_version": "0.25.2"
+    },
+    "numpy": {
+      "version": "1.26.0",
+      "module": "miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/numpy/__init__.py",
+      "distribution_version": "1.26.0"
+    },
+    "pillow": {
+      "version": "12.0.0",
+      "module": "miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/PIL/__init__.py",
+      "distribution_version": "12.0.0"
+    },
+    "accelerate": {
+      "version": "0.32.1",
+      "module": ".venvs/lion/lib/python3.10/site-packages/accelerate/__init__.py",
+      "distribution_version": "0.32.1"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": [
+        "lion"
+      ]
+    },
+    "t": {
+      "package_views": [
+        "lion_t_zenith"
+      ]
+    },
+    "rgbt": {
+      "package_views": [
+        "lion"
+      ]
+    },
+    "efficiency": {
+      "package_views": [
+        "lion_t_zenith"
+      ]
+    }
+  }
+}

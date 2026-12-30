@@ -1,0 +1,83 @@
+{
+  "rgb": {
+    "model": "OpenGVLab/ASMv2 official 13B",
+    "input_modality": "RGB",
+    "input_size": [
+      336,
+      336
+    ],
+    "precision": "FP16; no quantization",
+    "preprocessing": "official process_images: CLIP mean-color square padding then CLIP336",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {phrase}",
+    "generation": {
+      "do_sample": false,
+      "temperature": 0,
+      "top_p": null,
+      "num_beams": 1,
+      "max_new_tokens": 128
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "OpenGVLab/ASMv2 official 13B",
+    "input_modality": "T",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "input_size": [
+      336,
+      336
+    ],
+    "precision": "FP16; no quantization",
+    "preprocessing": "official process_images: CLIP mean-color square padding then CLIP336",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {phrase}",
+    "generation": {
+      "do_sample": false,
+      "temperature": 0,
+      "top_p": null,
+      "num_beams": 1,
+      "max_new_tokens": 128
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "method": "ASMv2-13B RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "raw elementwise encode_images(RGB) + encode_images(T) after same CLIP tower and nonlinear native mm_projector; before language image-token replacement",
+    "revision": "dc06175574bb8a3bc33f2441e760437f88be1113",
+    "precision": "FP16; original native ASMv2 loader, no quantization",
+    "preprocessing": "original equal-size registered pair; native process_images CLIP-mean square padding then CLIP336 independently; 576 corresponding projected tokens",
+    "generation": {
+      "do_sample": false,
+      "temperature": 0,
+      "top_p": null,
+      "num_beams": 1,
+      "max_new_tokens": 128,
+      "use_cache": true
+    },
+    "seed": 20261115,
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.31.0",
+      "accelerate": "0.21.0"
+    }
+  },
+  "efficiency": {
+    "model": "OpenGVLab/ASMv2 official 13B",
+    "input_modality": "RGB",
+    "input_size": [
+      336,
+      336
+    ],
+    "precision": "FP16; no quantization",
+    "preprocessing": "official process_images: CLIP mean-color square padding then CLIP336",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {phrase}",
+    "generation": {
+      "do_sample": false,
+      "temperature": 0,
+      "top_p": null,
+      "num_beams": 1,
+      "max_new_tokens": 128
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7",
+    "batch_size": 1
+  }
+}

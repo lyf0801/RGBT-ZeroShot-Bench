@@ -1,0 +1,67 @@
+{
+  "rgb": {
+    "method": "WeDetect-Base-Uni + ObjEmbed-4B",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "timm": "1.0.22",
+      "accelerate": "1.10.0"
+    },
+    "text_prompt": "Find an object that matches the given caption. {expression} <local_text>",
+    "image_prompt": "native task-specific REC prompt + two object tokens/proposal + coarse/detailed global tokens",
+    "preprocessing": "official ObjEmbed process_vision_info image_patch_size16, 900-1200 tokens; native processor do_resize=False; proposer 640x640 letterbox RGB /255",
+    "proposals": {
+      "network": "official WeDetect-Base-Uni",
+      "num_prompts": 256,
+      "num_proposals": 100,
+      "cache": "per RGB image: native BF16 object embeddings, sigmoid-FP32 quality, FP32 proposals; independent of text"
+    },
+    "precision": "official BF16 ObjEmbed/ROI coordinates; FP32 proposer and returned original boxes; FlashAttention2",
+    "inference": "separate native object and text embedding forwards; sigmoid(scaled normalized similarity) times sigmoid(predicted IoU); native CPU argmax top1"
+  },
+  "t": {
+    "method": "WeDetect-Base-Uni + ObjEmbed-4B",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "timm": "1.0.22",
+      "accelerate": "1.10.1"
+    },
+    "input_modality": "T only; original uint8 first channel repeated3",
+    "text_prompt": "Find an object that matches the given caption. {expression} <local_text>",
+    "image_prompt": "native task-specific REC prompt + two object tokens/proposal + coarse/detailed global tokens",
+    "preprocessing": "official ObjEmbed process_vision_info image_patch_size16, 900-1200 tokens; native processor do_resize=False; proposer 640x640 letterbox RGB /255",
+    "proposals": {
+      "network": "official WeDetect-Base-Uni",
+      "num_prompts": 256,
+      "num_proposals": 100,
+      "cache": "per thermal image: native BF16 object embeddings, sigmoid-FP32 quality, FP32 proposals; independent of text"
+    },
+    "precision": "official BF16 ObjEmbed/ROI coordinates; FP32 proposer and returned original boxes; FlashAttention2",
+    "inference": "separate native object and text embedding forwards; sigmoid(scaled normalized similarity) times sigmoid(predicted IoU); native CPU argmax top1"
+  },
+  "rgbt": {
+    "model": "ObjEmbed-4B + WeDetect-Base-Uni",
+    "input_modality": "RGB+T",
+    "fusion": "complete Base-Uni backbone+neck three levels before native proposal head; common boxes; complete ObjEmbed image/ROI projector and ALL three DeepStack appearance levels before original language; single coordinate/quality token copies",
+    "input_policy": "original RGB / stored uint8 T firstchannel repeat3; author proposer640 and native dynamic patch16 processor",
+    "expression_policy": "original verbatim expression; native image-prompt and text-only query templates",
+    "prompt": "Find an object that matches the given caption. {expression} <local_text>",
+    "generation": null,
+    "precision": "unchanged current singlemodal BF16 ObjEmbed/ROI boxes; FP32 proposer/proposal boxes/returned quality",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6",
+      "torchvision": "0.23.0",
+      "flash-attn": "2.8.3.post2"
+    }
+  },
+  "efficiency": {
+    "method": "WeDetect-Base-Uni + ObjEmbed-4B",
+    "batch_size": 1
+  }
+}

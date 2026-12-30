@@ -1,0 +1,91 @@
+{
+  "rgb": {
+    "model_key": "onevision2",
+    "repo": "lmms-lab-encoder/LLaVA-OneVision-2-8B-Instruct",
+    "revision": "878cde7e04fd962a6082951d8f83083a73fea588",
+    "preprocessing": "official bundled OV2 processor, original PIL RGB; no external resize/padding or pixel budget override",
+    "prompt": "Bounding box coordinates are specified in the format (top-left x, top-left y, bottom-right x, bottom-right y). All values are integers bounded between 0 and 1000. Please provide the bounding box coordinate of the region this sentence describes: {expression}",
+    "decoding": {
+      "max_new_tokens": 256,
+      "do_sample": false,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "coordinate_policy": "xyxy normalized 0-1000 per official OV2 VG/COCO quantization tool; map once to original pixels; no unit guessing",
+    "seed": "SHA256 of 2026, model key, dataset, split, original index, filename and original expression; independent of rank/resume",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "5.9.0",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0"
+    }
+  },
+  "t": {
+    "model_key": "onevision2",
+    "repo": "lmms-lab-encoder/LLaVA-OneVision-2-8B-Instruct",
+    "revision": "878cde7e04fd962a6082951d8f83083a73fea588",
+    "preprocessing": "official bundled OV2 processor, lossless original-size thermal repeat3 PNG; no external resize/padding or pixel budget override",
+    "prompt": "Bounding box coordinates are specified in the format (top-left x, top-left y, bottom-right x, bottom-right y). All values are integers bounded between 0 and 1000. Please provide the bounding box coordinate of the region this sentence describes: {expression}",
+    "decoding": {
+      "max_new_tokens": 256,
+      "do_sample": false,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "coordinate_policy": "xyxy normalized 0-1000 per official OV2 VG/COCO quantization tool; map once to original pixels; no unit guessing",
+    "seed": "SHA256 of 2026, model key, dataset, split, original index, filename and original expression; independent of rank/resume",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "5.9.0",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0"
+    }
+  },
+  "rgbt": {
+    "model": "lmms-lab-encoder/LLaVA-OneVision-2-8B-Instruct",
+    "revision": "878cde7e04fd962a6082951d8f83083a73fea588",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen complete native OneVision encoder/postnorm/nonlinear merger and optional native position terms rawA+B BEFORE original Qwen3 language image scatter; one language text/1Dpositions/mask/cache stream",
+    "input_policy": "original RGB / stored uint8 T channel0 repeat3; identical native dynamic patch14/packed patch_positions/image_grid_thw; no external resize or pixel budget override",
+    "expression_policy": "insert the verbatim expression into the benchmark REC prompt",
+    "prompt": "Bounding box coordinates are specified in the format (top-left x, top-left y, bottom-right x, bottom-right y). All values are integers bounded between 0 and 1000. Please provide the bounding box coordinate of the region this sentence describes: {expression}",
+    "generation": {
+      "max_new_tokens": 256,
+      "do_sample": false,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "seed": "original SHA256 identity of 2026,onevision2,dataset,split,index,filename,caption",
+    "precision": "native BF16/FlashAttention2, no quantization or offload",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "5.9.0",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "flash-attn": "2.8.3.post2"
+    }
+  },
+  "efficiency": {
+    "method": "LLaVA-OneVision-2-8B-Instruct",
+    "model": "lmms-lab-encoder/LLaVA-OneVision-2-8B-Instruct",
+    "revision": "878cde7e04fd962a6082951d8f83083a73fea588",
+    "preprocessing": "official bundled OV2 processor, original PIL RGB; no external resize/padding or pixel budget override",
+    "prompt": "Bounding box coordinates are specified in the format (top-left x, top-left y, bottom-right x, bottom-right y). All values are integers bounded between 0 and 1000. Please provide the bounding box coordinate of the region this sentence describes: {expression}",
+    "decoding": {
+      "max_new_tokens": 256,
+      "do_sample": false,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "coordinate_policy": "xyxy normalized 0-1000 per official OV2 VG/COCO quantization tool; map once to original pixels; no unit guessing",
+    "precision": "BF16",
+    "batch_size": 1
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "rgb": {
+    "model": "GD-ML/UniVG-R1",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.49.0",
+      "qwen-vl-utils": "0.0.10",
+      "flash-attn": "2.8.3.post2"
+    },
+    "preprocessing": "official single-image zero-shot LISA: AutoProcessor max_pixels=640000; process_vision_info; original RGB, dynamic aspect ratio",
+    "precision": "official BF16 + flash_attention_2; no quantization",
+    "prompt": "Output the bounding box in the image corresponding to the instruction: {expression}. First output the thinking process in <think> </think> tags and then output the bounding box in <answer> </answer> tags.",
+    "generation": {
+      "max_new_tokens": 256,
+      "other_parameters": "checkpoint generation_config unchanged",
+      "seed": 1234
+    },
+    "parsing": "official zero-shot: decode full generated sequence, first integer coordinate pair ((x1,y1),(x2,y2)); coordinates/1000 * original width,height; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.49.0",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "t": {
+    "model": "GD-ML/UniVG-R1",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.49.0",
+      "qwen-vl-utils": "0.0.10",
+      "flash-attn": "2.8.3.post2"
+    },
+    "preprocessing": "official single-image zero-shot LISA: AutoProcessor max_pixels=640000; process_vision_info; original-size thermal repeat3 lossless PNG, dynamic aspect ratio",
+    "precision": "official BF16 + flash_attention_2; no quantization",
+    "prompt": "Output the bounding box in the image corresponding to the instruction: {expression}. First output the thinking process in <think> </think> tags and then output the bounding box in <answer> </answer> tags.",
+    "generation": {
+      "max_new_tokens": 256,
+      "other_parameters": "checkpoint generation_config unchanged",
+      "seed": 1234
+    },
+    "parsing": "official zero-shot: decode full generated sequence, first integer coordinate pair ((x1,y1),(x2,y2)); coordinates/1000 * original width,height; no GT selection",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.49.0",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "rgbt": {
+    "model": "GD-ML/UniVG-R1",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.49.0",
+      "qwen-vl-utils": "0.0.10",
+      "flash-attn": "2.8.3.post2",
+      "Pillow": "12.3.0"
+    },
+    "input_modality": "RGB+T",
+    "author_prompt": "Output the bounding box in the image corresponding to the instruction: {expression}. First output the thinking process in <think> </think> tags and then output the bounding box in <answer> </answer> tags.",
+    "prompt_provenance": "UniVG-R1 official zero-shot LISA prompt",
+    "generation": {
+      "max_new_tokens": 256,
+      "other_parameters": "checkpoint generation_config unchanged",
+      "seed": 1234
+    },
+    "precision": "BF16, unquantized, flash_attention_2; official AutoProcessor max_pixels=640000 and process_vision_info"
+  },
+  "efficiency": {
+    "method": "UniVG-R1 official RGB efficiency",
+    "prompt": "Output the bounding box in the image corresponding to the instruction: {expression}. First output the thinking process in <think> </think> tags and then output the bounding box in <answer> </answer> tags.",
+    "preprocessing": "official AutoProcessor max_pixels=640000 + process_vision_info",
+    "precision": "BF16",
+    "generation": {
+      "max_new_tokens": 256,
+      "seed": 1234
+    },
+    "parsing": "official LISA first integer coordinate pair, /1000 to original pixels"
+  }
+}

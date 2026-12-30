@@ -1,0 +1,63 @@
+{
+  "rgb": {
+    "model": "microsoft/kosmos-2-patch14-224",
+    "input_modality": "RGB",
+    "preprocessing": "official Kosmos-2 processor (RGB resize/normalize to 224x224)",
+    "prompt": "<grounding><phrase> {expression}</phrase>",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "precision": "FP32",
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "microsoft/kosmos-2-patch14-224",
+    "input_modality": "T",
+    "preprocessing": "original uint8 thermal first channel repeated3; official Kosmos-2 processor resize/normalize224",
+    "prompt": "<grounding><phrase> {expression}</phrase>",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "precision": "FP32",
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "microsoft/kosmos-2-patch14-224",
+    "revision": "e91cfbcb4ce051b6a55bfb5f96165a3bbf5eb82c",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen native vision/post_layernorm/L2normalize/latent_query_projector twice raw A+B before native text embedding insertion",
+    "input_policy": "original RGB and uint8 T first channel repeat3; native processor224 only; matching paired source dimensions required",
+    "task": "<grounding><phrase> {expression}</phrase>",
+    "expression_policy": "same original RGB/T whitespace collapse, case preserved; author grounding/phrase task",
+    "precision": "FP32",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "decoding": "unchanged official patch_index post_process_generation; current select_entity text matching then first box, normalized xyxy to original pixels; no GT choice/union",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.38.2",
+      "Pillow": "12.0.0",
+      "tokenizers": "0.15.2"
+    }
+  },
+  "efficiency": {
+    "method": "Kosmos-2",
+    "input_size": "224x224",
+    "precision": "FP32",
+    "prompt": "<grounding><phrase> {expression}</phrase>",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "batch_size": 1
+  }
+}

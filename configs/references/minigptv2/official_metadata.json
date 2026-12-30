@@ -1,0 +1,32 @@
+{
+  "checkpoints/llama2-7b-chat/tokenizer.model": {
+    "repo": "NousResearch/Llama-2-7b-chat-hf",
+    "revision": "351844e75ed0bcbbe3f10671b3c808d2b83894ee",
+    "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+    "url": "https://hf-mirror.com/NousResearch/Llama-2-7b-chat-hf/resolve/351844e75ed0bcbbe3f10671b3c808d2b83894ee/tokenizer.model"
+  },
+  "checkpoints/llama2-7b-chat/config.json": {
+    "repo": "NousResearch/Llama-2-7b-chat-hf",
+    "revision": "351844e75ed0bcbbe3f10671b3c808d2b83894ee",
+    "sha256": "3c66a81e29ce617a74ff2e4055e7fb275b5c9457103864745693fbce59b368a2",
+    "url": "https://hf-mirror.com/NousResearch/Llama-2-7b-chat-hf/resolve/351844e75ed0bcbbe3f10671b3c808d2b83894ee/config.json"
+  },
+  "checkpoints/llama2-7b-chat/tokenizer_config.json": {
+    "repo": "NousResearch/Llama-2-7b-chat-hf",
+    "revision": "351844e75ed0bcbbe3f10671b3c808d2b83894ee",
+    "sha256": "37951d5a1e0c6a77f88c61f79972f17e889b62258aadff4c61eacd3fb567fe72",
+    "url": "https://hf-mirror.com/NousResearch/Llama-2-7b-chat-hf/resolve/351844e75ed0bcbbe3f10671b3c808d2b83894ee/tokenizer_config.json"
+  },
+  "checkpoints/llama2-7b-chat/model.safetensors.index.json": {
+    "repo": "NousResearch/Llama-2-7b-chat-hf",
+    "revision": "351844e75ed0bcbbe3f10671b3c808d2b83894ee",
+    "sha256": "11b694a9d4bffdac71733db7f782be0df1f87a65fb9ef05bcf6d317029c22364",
+    "url": "https://hf-mirror.com/NousResearch/Llama-2-7b-chat-hf/resolve/351844e75ed0bcbbe3f10671b3c808d2b83894ee/model.safetensors.index.json"
+  },
+  "checkpoints/llama2-7b-chat/special_tokens_map.json": {
+    "repo": "NousResearch/Llama-2-7b-chat-hf",
+    "revision": "351844e75ed0bcbbe3f10671b3c808d2b83894ee",
+    "sha256": "2ea88203b955648951a454e73a73967ff77ba4e79ae8ceb4400d4ab2cb040777",
+    "url": "https://hf-mirror.com/NousResearch/Llama-2-7b-chat-hf/resolve/351844e75ed0bcbbe3f10671b3c808d2b83894ee/special_tokens_map.json"
+  }
+}

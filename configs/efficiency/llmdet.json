@@ -1,0 +1,37 @@
+{
+  "protocol": "llmdet_hf_author_rec_v1",
+  "method": "LLMDet-L (author REC selection; HF forward)",
+  "official_commit": "53366243fba758ad3d7a042c0c1457dee91a02b2",
+  "official_detector_source_sha256": "42361f0f1b6fca50424ebeba28c42b1299dafc65bd3bae9db134fe265d68392a",
+  "model_sha256": "6799bea5a4fe67ddda9ba55cf46cff06ae82653f3415e2d7d08428e02f3a0766",
+  "files_sha256": {
+    "scripts/evaluate_llmdet_rec.py": "223c2d681c406f24b5747b0a2cc770f6cbbd2fd8e103446b59b445f8cf34155e",
+    "scripts/llmdet_rec_runtime.py": "cc8656bebe1f8f653bbfad8c4cc65c4c28358a5fe736fc396565f36a4ea90931",
+    "checkpoints/llmdet_large/config.json": "7669f371f9ae2d642881ecd7b1769095384439c8a9e01b5f958eaed298919cb2",
+    "checkpoints/llmdet_large/preprocessor_config.json": "c17fd68afb1f124bfb87a494d409925eec4201b3487c8a694dde64d9ce7109a3",
+    "checkpoints/llmdet_large/tokenizer_config.json": "03070b03f452696da3d89489fa8a4e53730ab74ed2ae466d53923ab5376ce7b5",
+    "checkpoints/llmdet_large/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "scripts/llmdet_rec_bootstrap.py": "d58e9186e7c482db4f3337ebdc006bd1a82e11f6c28553839d80bea95b009e46"
+  },
+  "input": "original RGB; author Pillow FixScaleResize800/1333; official checkpoint normalization",
+  "prediction": "author NLTK subject-token mean; top30; clamp; author spatial rerank; top1",
+  "checkpoint_difference": "Swin-L HF; paper other benchmarks use Swin-T only p5",
+  "forward_parity": "HF conversion; MMDetection numerical equivalence not asserted",
+  "precision": "float32",
+  "nltk_version": "3.8.1",
+  "max_text_tokens": 256,
+  "datasets": [
+    "rgbtvg_flir",
+    "rgbtvg_m3fd",
+    "rgbtvg_mfad"
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test",
+    "testA",
+    "testB",
+    "testC"
+  ],
+  "limit": null
+}

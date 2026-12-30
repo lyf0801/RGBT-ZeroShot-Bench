@@ -1,0 +1,98 @@
+{
+  "rgb": {
+    "model": "xyzzzh/Hi-Token",
+    "preprocessing": "official AutoProcessor from checkpoint; original RGB; native dynamic size; no resize override",
+    "precision": "official torch_dtype=auto (BF16 checkpoint); no quantization",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}.",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "parsing": "retain special tokens; 12 axis/place-value tokens; indices/999 * original width,height; no GT selection",
+    "versions": {
+      "torch": "2.10.0",
+      "torchvision": "0.25.0",
+      "transformers": "4.56.2",
+      "Pillow": "11.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "t": {
+    "model": "xyzzzh/Hi-Token",
+    "preprocessing": "official AutoProcessor from checkpoint; original uint8 thermal channel repeated3; native dynamic size; no resize override",
+    "precision": "official torch_dtype=auto (BF16 checkpoint); no quantization",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}.",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "parsing": "retain special tokens; 12 axis/place-value tokens; indices/999 * original width,height; no GT selection",
+    "versions": {
+      "torch": "2.10.0",
+      "torchvision": "0.25.0",
+      "transformers": "4.56.2",
+      "Pillow": "11.3.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "rgbt": {
+    "model": "xyzzzh/Hi-Token",
+    "revision": "846569732bc6ef45f5c0c376079c6dc676331579",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen Qwen2.5 visual encoder plus complete merger/projector raw A+B before image-slot scatter",
+    "input_policy": "original RGB; stored uint8 T first channel repeated3; native AutoProcessor separately, no external resize; identical grids and chats required",
+    "task": "Please provide the bounding box coordinate of the region this sentence describes: {expression}.",
+    "precision": "native torch_dtype=auto (BF16)",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "decoding": "native 12 axis/place-value tokens; indices/999 * original width,height; no union or GT selection",
+    "runtime_versions": {
+      "torch": "2.10.0",
+      "torchvision": "0.25.0",
+      "transformers": "4.56.2",
+      "Pillow": "11.3.0"
+    }
+  },
+  "efficiency": {
+    "method": "Hi-Token-3B",
+    "accepted_inference_protocol": {
+      "model": "xyzzzh/Hi-Token",
+      "checkpoint_integrity": {
+        "repo": "xyzzzh/Hi-Token",
+        "revision": "846569732bc6ef45f5c0c376079c6dc676331579"
+      },
+      "official_model_card_revision": "846569732bc6ef45f5c0c376079c6dc676331579",
+      "rgb_only": true,
+      "target_dataset_training": false,
+      "record_limit": null,
+      "preprocessing": "official AutoProcessor from checkpoint; original RGB; native dynamic size; no resize override",
+      "precision": "official torch_dtype=auto (BF16 checkpoint); no quantization",
+      "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}.",
+      "generation": {
+        "max_new_tokens": 128,
+        "do_sample": false,
+        "use_cache": true
+      },
+      "parsing": "retain special tokens; 12 axis/place-value tokens; indices/999 * original width,height; no GT selection",
+      "metric": "float32 IoU >= 0.5/0.7; invalid/degenerate boxes are misses; inference errors abort",
+      "datasets": [
+        "rgbtvg_flir",
+        "rgbtvg_m3fd",
+        "rgbtvg_mfad"
+      ],
+      "versions": {
+        "torch": "2.10.0",
+        "torchvision": "0.25.0",
+        "transformers": "4.56.2",
+        "Pillow": "11.3.0",
+        "huggingface-hub": "0.36.2"
+      }
+    },
+    "batch_size": 1
+  }
+}

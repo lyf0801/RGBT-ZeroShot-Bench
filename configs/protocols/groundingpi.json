@@ -1,0 +1,98 @@
+{
+  "rgb": {
+    "model": "GroundingPI/GroundingPI",
+    "precision": "bfloat16",
+    "parsing": "official grounding_pi.client.parse_response; first returned box; no GT selection",
+    "preprocessing": "Original RGB -> checkpoint native processor; official IMAGE_MAX_TOKEN_NUM=512",
+    "generation": {
+      "temperature": 0,
+      "top_p": 1,
+      "top_k": 0,
+      "repetition_penalty": 1,
+      "non_thinking": true,
+      "max_tokens": 4096
+    },
+    "versions": {
+      "torch": "2.9.1",
+      "torchvision": "0.24.1",
+      "transformers": "5.7.0"
+    }
+  },
+  "t": {
+    "model": "GroundingPI/GroundingPI",
+    "precision": "bfloat16",
+    "parsing": "official grounding_pi.client.parse_response; first returned box; no GT selection",
+    "preprocessing": "Original uint8 thermal first channel repeated3 -> lossless PNG -> checkpoint native processor; official IMAGE_MAX_TOKEN_NUM=512",
+    "generation": {
+      "temperature": 0,
+      "top_p": 1,
+      "top_k": 0,
+      "repetition_penalty": 1,
+      "non_thinking": true,
+      "max_tokens": 4096
+    },
+    "versions": {
+      "torch": "2.9.1",
+      "torchvision": "0.24.1",
+      "transformers": "5.7.0"
+    }
+  },
+  "rgbt": {
+    "model": "GroundingPI/GroundingPI",
+    "revision": "08d397c8769f7f10b96ff6d56ee6f56acb04181f",
+    "input_modality": "RGB+T",
+    "fusion": "shared frozen complete MoonViT3D+projector features raw A+B before image embedding scatter",
+    "input_policy": "original RGB bytes; stored uint8 T first channel repeated3, original size; native K3/MoonViT processor for each; identical grids and positions required",
+    "task": "official build_refer_bbox_prompt(prepare_phrase(original_caption))",
+    "precision": "native BF16",
+    "decoding": "official parse_response bbox canonical grammar/finish; first returned box; 0..999 -> (width-1,height-1); no union/GT selection",
+    "runtime_versions": {
+      "torch": "2.9.1",
+      "torchvision": "0.24.1",
+      "Pillow": "13.0.0"
+    }
+  },
+  "efficiency": {
+    "method": "GroundingPI-4B",
+    "accepted_inference_protocol": {
+      "model": "GroundingPI/GroundingPI",
+      "checkpoint_integrity": {
+        "repo": "GroundingPI/GroundingPI",
+        "revision": "08d397c8769f7f10b96ff6d56ee6f56acb04181f"
+      },
+      "rgb_only": true,
+      "target_dataset_training": false,
+      "record_limit": null,
+      "max_tokens": 4096,
+      "backend": "official native Transformers reference service",
+      "precision": "bfloat16",
+      "attention": "sdpa",
+      "image_max_token_num": 512,
+      "parsing": "official grounding_pi.client.parse_response; first returned box; no GT selection",
+      "coordinate_remap": "official client: 0..999 -> original width-1 and height-1",
+      "phrase_preprocessing": "Cc whitespace runs -> ASCII space, then official NFC/trim/validation",
+      "official_code_revision": "090932430bbbeea004cfa461767ede7f563c0f3a",
+      "datasets": [
+        "rgbtvg_flir",
+        "rgbtvg_m3fd",
+        "rgbtvg_mfad"
+      ],
+      "preprocessing": "Original RGB -> checkpoint native processor; official IMAGE_MAX_TOKEN_NUM=512",
+      "generation": {
+        "temperature": 0,
+        "top_p": 1,
+        "top_k": 0,
+        "repetition_penalty": 1,
+        "non_thinking": true,
+        "max_tokens": 4096
+      },
+      "metric": "Acc@0.5/0.7, float32 IoU >= threshold; invalid/missing prediction is a miss",
+      "versions": {
+        "torch": "2.9.1",
+        "torchvision": "0.24.1",
+        "transformers": "5.7.0"
+      }
+    },
+    "batch_size": 1
+  }
+}

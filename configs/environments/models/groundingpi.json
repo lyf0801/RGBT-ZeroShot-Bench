@@ -1,0 +1,71 @@
+{
+  "id": "groundingpi",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.12",
+  "python_patch": "3.12.15",
+  "requirements": "configs/environments/requirements/a74b8883a471.txt",
+  "extensions": {},
+  "source_builds": {
+    "transformers": "5.7.0"
+  },
+  "additional_packages": [],
+  "rgb_imports": {
+    "torch": {
+      "version": "2.9.1+cu128",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/torch/__init__.py",
+      "distribution_version": "2.9.1"
+    },
+    "torchvision": {
+      "version": "0.24.1+cu128",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/torchvision/__init__.py",
+      "distribution_version": "0.24.1"
+    },
+    "transformers": {
+      "version": "5.7.0",
+      "module": "vendor/GroundingPI/vendor/transformers/src/transformers/__init__.py",
+      "distribution_version": "5.7.0"
+    },
+    "tokenizers": {
+      "version": "0.22.2",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/tokenizers/__init__.py",
+      "distribution_version": "0.22.2"
+    },
+    "huggingface-hub": {
+      "version": "1.33.0",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/huggingface_hub/__init__.py",
+      "distribution_version": "1.33.0"
+    },
+    "numpy": {
+      "version": "2.5.4",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/numpy/__init__.py",
+      "distribution_version": "2.5.4"
+    },
+    "pillow": {
+      "version": "13.0.0",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/PIL/__init__.py",
+      "distribution_version": "13.0.0"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": [
+        "groundingpi"
+      ]
+    },
+    "t": {
+      "package_views": [
+        "groundingpi_t_zenith"
+      ]
+    },
+    "rgbt": {
+      "package_views": [
+        "groundingpi_t_zenith"
+      ]
+    },
+    "efficiency": {
+      "package_views": [
+        "groundingpi"
+      ]
+    }
+  }
+}

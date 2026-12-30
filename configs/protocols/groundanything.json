@@ -1,0 +1,70 @@
+{
+  "rgb": {
+    "model": "GroundingPI/GroundAnything (official DLM)",
+    "image_size": "official dynamic processor; original RGB sent to native service",
+    "decoding": "official DLM denoise service, temperature=0, max_tokens=512"
+  },
+  "t": {
+    "model": "GroundingPI/GroundAnything (official DLM)",
+    "image_size": "uint8 thermal first channel repeated3 at original size; lossless PNG to unchanged native processor",
+    "decoding": "official DLM denoise service, temperature=0, max_tokens=512"
+  },
+  "rgbt": {
+    "model": "GroundingPI/GroundAnything",
+    "revision": "bce44c7dc699c6502e7b19ed5e5e62eb5a648970",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen complete MoonViT3D+trained projector outputs raw A+B before native one-image prefill",
+    "precision": "native BF16",
+    "prompt": "unchanged official build_refer_bbox_prompt(prepare_phrase(expression))",
+    "preprocessing": {
+      "media_proc_cfg": {
+        "in_patch_limit": 4096,
+        "patch_size": 14,
+        "image_mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "image_std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "merge_kernel_size": 2,
+        "fixed_output_tokens": null,
+        "patch_limit_on_one_side": 512,
+        "in_patch_limit_each_frame": 16384,
+        "in_patch_limit_video": 655360,
+        "sample_fps": 8.0,
+        "max_num_frames_each_video": null,
+        "temporal_merge_kernel_size": 4,
+        "timestamp_mode": "hh:mm:ss.fff",
+        "transparent_bg_config": {
+          "pattern": "chessboard",
+          "chessboard_square_size": 8,
+          "chessboard_square_on_top_left": true,
+          "chessboard_white_value": 255,
+          "chessboard_gray_value": 180
+        },
+        "transparent_bg_fill_stage": "after_resize",
+        "config_type": "media_proc.processors.moonvit.MoonViTMediaProcessorConfig"
+      },
+      "auto_map": {
+        "AutoProcessor": "processing_groundinganything.GroundAnythingProcessor"
+      }
+    },
+    "versions": {
+      "torch": "2.9.1",
+      "transformers": "5.5.4",
+      "sglang": "0.5.6.post2",
+      "sgl-kernel": "0.3.20",
+      "triton": "3.5.1"
+    }
+  },
+  "efficiency": {
+    "method": "GroundAnything",
+    "batch_size": 1,
+    "prompt": "official build_refer_bbox_prompt(prepare_phrase(expression))",
+    "generation": "official temperature=0 top_p=1 max_tokens=512 ignore_eos stop=<|box_end|>"
+  }
+}

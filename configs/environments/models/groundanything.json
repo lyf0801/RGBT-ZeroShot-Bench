@@ -1,0 +1,61 @@
+{
+  "id": "groundanything",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.12",
+  "python_patch": "3.12.15",
+  "requirements": "configs/environments/requirements/406a2a9afb42.txt",
+  "extensions": {},
+  "source_builds": {},
+  "additional_packages": [],
+  "rgb_imports": {
+    "torch": {
+      "version": "2.9.1+cu128",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/torch/__init__.py",
+      "distribution_version": "2.9.1"
+    },
+    "torchvision": {
+      "version": "0.24.1+cu128",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/torchvision/__init__.py",
+      "distribution_version": "0.24.1"
+    },
+    "transformers": {
+      "version": "5.5.4",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/transformers/__init__.py",
+      "distribution_version": "5.5.4"
+    },
+    "tokenizers": {
+      "version": "0.22.2",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/tokenizers/__init__.py",
+      "distribution_version": "0.22.2"
+    },
+    "huggingface-hub": {
+      "version": "1.33.0",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/huggingface_hub/__init__.py",
+      "distribution_version": "1.33.0"
+    },
+    "numpy": {
+      "version": "2.5.4",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/numpy/__init__.py",
+      "distribution_version": "2.5.4"
+    },
+    "pillow": {
+      "version": "13.0.0",
+      "module": "miniconda3/envs/GroundingAnything/lib/python3.12/site-packages/PIL/__init__.py",
+      "distribution_version": "13.0.0"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": []
+    },
+    "t": {
+      "package_views": []
+    },
+    "rgbt": {
+      "package_views": []
+    },
+    "efficiency": {
+      "package_views": []
+    }
+  }
+}

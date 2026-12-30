@@ -1,0 +1,80 @@
+{
+  "id": "covlm",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.10",
+  "python_patch": "3.10.19",
+  "requirements": "configs/environments/requirements/e821423c9c96.txt",
+  "extensions": {},
+  "source_builds": {
+    "transformers": "4.34.0.dev0"
+  },
+  "additional_packages": [],
+  "rgb_imports": {
+    "torch": {
+      "version": "1.13.1+cu117",
+      "module": ".venvs/lenna_zenith/runtime/torch/__init__.py",
+      "distribution_version": "1.13.1+cu117"
+    },
+    "torchvision": {
+      "version": "0.14.1+cu117",
+      "module": ".venvs/lenna_zenith/runtime/torchvision/__init__.py",
+      "distribution_version": "0.14.1+cu117"
+    },
+    "transformers": {
+      "version": "4.34.0.dev0",
+      "module": "vendor/CoVLM_zenith/transformers/src/transformers/__init__.py",
+      "distribution_version": "4.31.0"
+    },
+    "tokenizers": {
+      "version": "0.13.3",
+      "module": ".venvs/lenna_zenith/runtime/tokenizers/__init__.py",
+      "distribution_version": "0.13.3"
+    },
+    "huggingface-hub": {
+      "version": "0.36.2",
+      "module": ".venvs/lenna_zenith/runtime/huggingface_hub/__init__.py",
+      "distribution_version": "0.36.2"
+    },
+    "numpy": {
+      "version": "1.24.2",
+      "module": ".venvs/lenna_zenith/runtime/numpy/__init__.py",
+      "distribution_version": "1.24.2"
+    },
+    "pillow": {
+      "version": "9.4.0",
+      "module": ".venvs/lenna_zenith/runtime/PIL/__init__.py",
+      "distribution_version": "9.4.0"
+    },
+    "accelerate": {
+      "version": "0.21.0",
+      "module": ".venvs/lenna_zenith/runtime/accelerate/__init__.py",
+      "distribution_version": "0.21.0"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": [
+        "covlm_zenith",
+        "lenna_zenith"
+      ]
+    },
+    "t": {
+      "package_views": [
+        "covlm_zenith",
+        "lenna_zenith"
+      ]
+    },
+    "rgbt": {
+      "package_views": [
+        "covlm_zenith",
+        "lenna_zenith"
+      ]
+    },
+    "efficiency": {
+      "package_views": [
+        "covlm_zenith",
+        "lenna_zenith"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 40" width="220" height="40">
+<title>Explore predictions</title>
+<style>
+text{font:bold 16px Arial,Helvetica,sans-serif;fill:#0b151b}
+.compact{display:none}
+@media(max-width:167px){.wide{display:none}.compact{display:block;font-size:21px}}
+</style>
+<rect x="3" y=".5" width="214" height="39" rx="10" stroke="#314152" fill="#62f5cf"/>
+<g class="wide">
+  <g transform="translate(14 9.2) scale(.9)" fill="none" stroke="#0b151b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M9 3H3v6M15 3h6v6M3 15v6h6M21 15v6h-6M8 8h8v8H8Z"/></g>
+  <text x="43" y="25.6" textLength="165" lengthAdjust="spacingAndGlyphs">Explore predictions</text>
+</g>
+<text class="compact" x="50%" y="27" text-anchor="middle" textLength="198" lengthAdjust="spacingAndGlyphs">Explore predictions</text>
+</svg>

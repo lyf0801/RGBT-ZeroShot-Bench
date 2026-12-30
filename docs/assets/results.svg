@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 284" width="1200" height="284" font-family="Arial, sans-serif" fill="#f6faff" role="img" aria-labelledby="title desc">
+<title id="title">When do paired inputs help?</title>
+<desc id="desc">51, 29 and 12 of 76 models exceed both individual modalities on RefFLIR, RefM3FD and RefMFAD. Mean RGB-T Acc at 0.5 on TestA, TestB and TestC is 81.1, 58.0 and 38.5 percent.</desc>
+<rect width="1200" height="284" rx="18" fill="#101b25"/>
+<path d="M600 30V254" stroke="#334353" stroke-width="2"/>
+<g transform="translate(34 0)"><text y="52" font-size="29" font-weight="bold">When does RGB-T help?</text><text y="85" fill="#b1c3d2" font-size="19">Methods beating both single inputs at Acc@0.5</text>
+<text y="132" font-size="22">RefFLIR</text>
+<rect x="122" y="116" width="300" height="16" rx="6" fill="#293947"/>
+<rect x="122" y="116" width="201.32" height="16" rx="6" fill="#62f5cf"/>
+<text y="132" x="529" font-size="23" font-weight="bold" text-anchor="end" fill="#62f5cf">51 / 76</text>
+<text y="186" font-size="22">RefM3FD</text>
+<rect x="122" y="170" width="300" height="16" rx="6" fill="#293947"/>
+<rect x="122" y="170" width="114.47" height="16" rx="6" fill="#62f5cf"/>
+<text y="186" x="529" font-size="23" font-weight="bold" text-anchor="end" fill="#62f5cf">29 / 76</text>
+<text y="240" font-size="22">RefMFAD</text>
+<rect x="122" y="224" width="300" height="16" rx="6" fill="#293947"/>
+<rect x="122" y="224" width="47.37" height="16" rx="6" fill="#62f5cf"/>
+<text y="240" x="529" font-size="23" font-weight="bold" text-anchor="end" fill="#62f5cf">12 / 76</text>
+</g>
+<g transform="translate(634 0)"><text y="52" font-size="29" font-weight="bold">Which targets are hardest?</text><text y="85" fill="#b1c3d2" font-size="19">Mean RGB-T Acc@0.5 across 76 models and 3 datasets</text>
+<text y="132" font-size="22">TestA</text>
+<rect x="122" y="116" width="300" height="16" rx="6" fill="#293947"/>
+<rect x="122" y="116" width="243.37" height="16" rx="6" fill="#ffbf61"/>
+<text y="132" x="529" font-size="23" font-weight="bold" text-anchor="end" fill="#ffbf61">81.1%</text>
+<text y="186" font-size="22">TestB</text>
+<rect x="122" y="170" width="300" height="16" rx="6" fill="#293947"/>
+<rect x="122" y="170" width="174.08" height="16" rx="6" fill="#ffbf61"/>
+<text y="186" x="529" font-size="23" font-weight="bold" text-anchor="end" fill="#ffbf61">58.0%</text>
+<text y="240" font-size="22">TestC</text>
+<rect x="122" y="224" width="300" height="16" rx="6" fill="#293947"/>
+<rect x="122" y="224" width="115.57" height="16" rx="6" fill="#ffbf61"/>
+<text y="240" x="529" font-size="23" font-weight="bold" text-anchor="end" fill="#ffbf61">38.5%</text>
+</g>
+</svg>

@@ -1,0 +1,80 @@
+{
+  "rgb": {
+    "model": "MTalha2001/LOCUS-2B",
+    "revision": "f393d11b2cba16ac700fa2cafb0fb053b834319e",
+    "input_modality": "RGB",
+    "preprocessing": "original RGB image passed to the official Qwen3-VL processor; LOCUS max_pixels=640*640",
+    "inference": {
+      "accept": 1.0,
+      "verify": true,
+      "max_passes": 8,
+      "allow_none": true,
+      "graphs": false
+    },
+    "precision": "BF16 Qwen3-VL backbone/autocast; native LOCUS box head",
+    "runtime_versions": {
+      "torch": "2.10.0",
+      "transformers": "5.22.2",
+      "peft": "0.21.2",
+      "huggingface-hub": "2.4.0"
+    },
+    "iou": "float32 continuous xyxy; Acc@0.5 and Acc@0.7"
+  },
+  "t": {
+    "model": "MTalha2001/LOCUS-2B",
+    "revision": "f393d11b2cba16ac700fa2cafb0fb053b834319e",
+    "input_modality": "T uint8 first channel repeated3",
+    "preprocessing": "original-size lossless thermal repeat3 image passed to the official Qwen3-VL processor; LOCUS max_pixels=640*640",
+    "inference": {
+      "accept": 1.0,
+      "verify": true,
+      "max_passes": 8,
+      "allow_none": true,
+      "graphs": false
+    },
+    "precision": "BF16 Qwen3-VL backbone/autocast; native LOCUS box head",
+    "runtime_versions": {
+      "torch": "2.10.0",
+      "transformers": "5.22.2",
+      "peft": "0.21.2",
+      "huggingface-hub": "2.4.0"
+    },
+    "iou": "float32 continuous xyxy; Acc@0.5 and Acc@0.7"
+  },
+  "rgbt": {
+    "model": "MTalha2001/LOCUS-2B",
+    "revision": "f393d11b2cba16ac700fa2cafb0fb053b834319e",
+    "input_modality": "RGB+T",
+    "fusion": "complete final projected tokens AND ALL3DeepStack rawA+B before native shared image prefix; keep author draft/head/verification on same prefix",
+    "input_policy": "original RGB / stored uint8 T firstchannel repeat3; unchanged original native processor area<=640square",
+    "expression_policy": "native expression unchanged; author Locate: head plus DraftVerify prompt/token JSON preamble",
+    "inference": {
+      "accept": 1.0,
+      "verify": true,
+      "max_passes": 8,
+      "allow_none": true,
+      "graphs": false
+    },
+    "precision": "original BF16 backbone/autocast and native FP32 box query/head",
+    "runtime_versions": {
+      "torch": "2.10.0",
+      "transformers": "5.22.2",
+      "peft": "0.21.2",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6"
+    }
+  },
+  "efficiency": {
+    "method": "LOCUS-2B native draft-and-verify RGB",
+    "inference": {
+      "accept": 1.0,
+      "verify": true,
+      "max_passes": 8,
+      "allow_none": true,
+      "graphs": false
+    },
+    "precision": "BF16 Qwen3-VL backbone/autocast; native LOCUS box head",
+    "preprocessing": "original RGB image passed to the official Qwen3-VL processor; LOCUS max_pixels=640*640",
+    "batch_size": 1
+  }
+}

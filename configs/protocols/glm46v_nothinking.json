@@ -1,0 +1,103 @@
+{
+  "rgb": {
+    "model": "zai-org/GLM-4.6V-Flash",
+    "revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+    "input_modality": "RGB",
+    "preprocessing": "official GLM-4.6V AutoProcessor; original RGB; native dynamic resolution, no external resize",
+    "prompt": "Please pinpoint the bounding box [[x1,y1,x2,y2], …] in the image as per the given description. {expression}",
+    "precision": "BF16",
+    "generation": {
+      "max_new_tokens": 8192,
+      "other_parameters": "official checkpoint generation_config.json",
+      "thinking": "official enable_thinking=False; template adds /nothink and empty thinking prefix"
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "5.9.0",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "1.5.0",
+      "accelerate": "1.11.0"
+    },
+    "seed": "sha256(dataset/split/global_index) first32bits",
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "zai-org/GLM-4.6V-Flash",
+    "revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+    "input_modality": "T",
+    "preprocessing": "official GLM-4.6V AutoProcessor; original-resolution triplicated thermal; native dynamic resolution, no external resize",
+    "prompt": "Please pinpoint the bounding box [[x1,y1,x2,y2], …] in the image as per the given description. {expression}",
+    "precision": "BF16",
+    "generation": {
+      "max_new_tokens": 8192,
+      "other_parameters": "official checkpoint generation_config.json",
+      "thinking": "official enable_thinking=False; template adds /nothink and empty thinking prefix"
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "5.9.0",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "1.5.0",
+      "accelerate": "1.11.0"
+    },
+    "seed": "sha256(dataset/split/global_index) first32bits",
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "zai-org/GLM-4.6V-Flash",
+    "revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+    "input_modality": "RGB+T",
+    "fusion": "raw F_RGB+F_T after complete native vision/downsample/merger and native split, before language image-slot scatter",
+    "prompt": "Please pinpoint the bounding box [[x1,y1,x2,y2], …] in the image as per the given description. {expression}",
+    "precision": "BF16",
+    "generation": {
+      "max_new_tokens": 8192,
+      "other_parameters": "native checkpoint generation_config.json"
+    },
+    "seed": "native sha256(dataset/split/index) first32bits",
+    "preprocessing": "original image + unchanged native AutoProcessor; paired grids/text/patch positions must match",
+    "decoding": "native final-answer unique normalized0-1000 xyxy; multiple/missing/invalid boxes miss; no GT selection",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "5.9.0",
+      "tokenizers": "0.22.2",
+      "accelerate": "1.11.0"
+    }
+  },
+  "efficiency": {
+    "method": "GLM-4.6V-Flash-9B (non-thinking)",
+    "accepted_inference_protocol": {
+      "model": "zai-org/GLM-4.6V-Flash",
+      "revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+      "checkpoint_integrity": {
+        "repo": "zai-org/GLM-4.6V-Flash",
+        "revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e"
+      },
+      "input_modality": "RGB",
+      "thinking_mode": "disabled",
+      "preprocessing": "official GLM-4.6V AutoProcessor; original RGB; native dynamic resolution, no external resize",
+      "source_commit": "11201646b9233db4068b7a98f0122a7f6ce85098",
+      "prompt": "Please pinpoint the bounding box [[x1,y1,x2,y2], …] in the image as per the given description. {expression}",
+      "output": "official normalized0..1000 xyxy; final answer only; exactly one box; no GT selection",
+      "precision": "BF16",
+      "generation": {
+        "max_new_tokens": 8192,
+        "other_parameters": "official checkpoint generation_config.json",
+        "thinking": "official enable_thinking=False; template adds /nothink and empty thinking prefix"
+      },
+      "attention": "official Transformers default SDPA",
+      "invalid_policy": "benchmark single-box parser: missing/multiple/malformed/nonfinite/out-of-range/degenerate counts as miss; no clipping",
+      "runtime_versions": {
+        "torch": "2.8.0",
+        "transformers": "5.9.0",
+        "tokenizers": "0.22.2",
+        "huggingface-hub": "1.5.0",
+        "accelerate": "1.11.0"
+      },
+      "limit": null,
+      "seed": "sha256(dataset/split/global_index) first32bits",
+      "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+    },
+    "batch_size": 1
+  }
+}

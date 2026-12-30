@@ -1,0 +1,82 @@
+{
+  "rgb": {
+    "model": "qijimrc/CogCoM",
+    "preprocessing": "original RGB -> official BlipImageEvalProcessor(490), bicubic square resize, CLIP normalization; no external resize/padding",
+    "prompt": "Find the region in image that \"{phrase}\" describes.",
+    "decoding": {
+      "dtype": "BF16, official SAT --bf16",
+      "max_length": 2048,
+      "top_p": 0.4,
+      "top_k": 1,
+      "temperature": 0.8,
+      "repetition_penalty": 1.2,
+      "add_preprompt": false,
+      "no_prompt": false,
+      "english": true,
+      "parse_result": false
+    },
+    "versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.37.0",
+      "SwissArmyTransformer": "0.4.12",
+      "xformers": "0.0.27",
+      "Pillow": "12.0.0"
+    },
+    "seed": 2026
+  },
+  "t": {
+    "model": "qijimrc/CogCoM",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "preprocessing": "original thermal repeated3 -> official BlipImageEvalProcessor(490); bicubic resize and CLIP normalization",
+    "prompt": "Find the region in image that \"{phrase}\" describes.",
+    "decoding": {
+      "dtype": "BF16, official SAT --bf16",
+      "max_length": 2048,
+      "top_p": 0.4,
+      "top_k": 1,
+      "temperature": 0.8,
+      "repetition_penalty": 1.2,
+      "add_preprompt": false,
+      "no_prompt": false,
+      "english": true,
+      "parse_result": false
+    },
+    "versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.37.0",
+      "SwissArmyTransformer": "0.4.12",
+      "xformers": "0.0.27",
+      "Pillow": "12.0.0"
+    },
+    "seed": 2026
+  },
+  "rgbt": {
+    "method": "CogCoM-grounding-17B RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen SAT EVA490 and GLU projector separately encode paired RGB/T; raw feature RGB+T before native BOI/EOI insertion and one language stream",
+    "revision": "32c4c557bb639064a2773266ff3c73efeab01480",
+    "precision": "official SAT BF16; no quantization",
+    "preprocessing": "original paired geometry; same native get_image_processor490 bicubic/CLIP normalization independently for each modality; native crop geometry paired",
+    "generation": {
+      "max_length": 2048,
+      "top_p": 0.4,
+      "top_k": 1,
+      "temperature": 0.8,
+      "repetition_penalty": 1.2
+    },
+    "seed": 2026,
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.37.0",
+      "sentencepiece": "0.2.1",
+      "SwissArmyTransformer": "0.4.12"
+    }
+  },
+  "efficiency": {
+    "method": "CogCoM-grounding-17B",
+    "batch_size": 1
+  }
+}

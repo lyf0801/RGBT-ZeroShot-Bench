@@ -1,0 +1,11 @@
+{
+  "id": "NousResearch/Llama-2-7b-chat-hf",
+  "sha": "351844e75ed0bcbbe3f10671b3c808d2b83894ee",
+  "siblings": [
+    {
+      "rfilename": "model.safetensors.index.json",
+      "blobId": "cbe75f3ff6fdfd5c5e084d6a4968e6d10ce0490d",
+      "size": 26788
+    }
+  ]
+}

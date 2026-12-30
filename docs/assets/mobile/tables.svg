@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 100" width="124" height="100">
+<title>Results</title>
+<rect x="3.5" y="1" width="117" height="98" rx="15" stroke="#314152" fill="#172430"/>
+<g transform="translate(41.6 12) scale(1.7)" fill="none" stroke="#62f5cf" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 3v18h17M9 16v-5m5 5V5m5 11V8"/></g>
+<text x="50%" y="82" text-anchor="middle" textLength="95" lengthAdjust="spacingAndGlyphs" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="bold" fill="#f6faff">Results</text>
+</svg>

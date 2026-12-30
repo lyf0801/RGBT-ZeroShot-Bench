@@ -1,0 +1,169 @@
+{
+  "model": "nvidia/LocateAnything-3B",
+  "revision": "c32291ca5e996f5a7a485845b4f57a233936bba0",
+  "weight_sha256": {
+    "model-00001-of-00002.safetensors": "923cfc10fed19808067da6df85a9a4220ddc1f9eb91ceee94c0fecd05d0f2d58",
+    "model-00002-of-00002.safetensors": "3459ba101f40594f3f62d3312014f1f8378b4ba3da3b1d562480045938fc7d47"
+  },
+  "official_bundle_sha256": {
+    "batch_infer.py": "bae753daad8e3b8fad8067edad53eccef981aaf61c68c5b9c8e0a0f8734587c4",
+    "trainer_state.json": "7643ea5610ef26a7d1464734cd9852f810001cc770cacb623569b657e8e75ec7",
+    "config.json": "59e6b5104f9d948db6a38f778e29f86d5c01e373f46d02008fc3070377917007",
+    "integrity_verified.json": "134064efbb7086345392556a897a3dcd83b4c0d56b5eed4ec39450839c695267",
+    "modeling_vit.py": "96479eb121c840f009a32830c78740154171290419108caefcf8778580700373",
+    "download_provenance.json": "2fd506fbabca30b2146c82ab7aecab952fd0c4d39f1a75232a7201a07c82563e",
+    "vocab.json": "87a257b04b17642a0688c98cd1df89c398bda4fee532d6f88b38a659ecb4ac8d",
+    "mask_magi_utils.py": "646b565e38b30d58cafe30aeecf0283aee83d198ce8e57936c3488c1dc7b9276",
+    "image_processing_locateanything.py": "5109868add766c7e244487ecfff6a6f5a4aa1497b38b385a33a969f12e23b4ec",
+    "tokenizer_config.json": "930b057de30312f861a22780017b09eccd87e893d966bd004bf4d70eec0e2652",
+    "processing_locateanything.py": "682145ed054b1e912e66273b476e51a25b2d666d4a37b26385af9300b66d40d8",
+    "generate_utils.py": "863187051772549928bf103b58f6176263c9b786fb19ef83fd7b2e76169fa65e",
+    "all_results.json": "cdbb1ac6cf64b37bf3f52282f3dc1a5c21fa0a6a8ccf6d8637221649f7f0179d",
+    "model.safetensors.index.json": "2ecc63fee5f958ffc8142fa29ff7b704a58e80349e9c9ca155a9710d97700271",
+    "mask_sdpa_utils.py": "7e9d600eb25283963cc1696da060813066b9795da467cf9fb0ca68bfc8de1e1d",
+    "modeling_qwen2.py": "aadb676c0a587a16b7071977c159df16299fad22d88ee8ed9754881ab7f59575",
+    "configuration_locateanything.py": "d2738cc180add2b77e88b8cf2bc87ff012f23bd417a99150a033f61b0a8eb857",
+    "special_tokens_map.json": "bfadce2f545458bf9d39fc9153cd2ac1077371ed5ab553fa4988061fefe67ac7",
+    "added_tokens.json": "1a87d2bec4c707c3946235046555d91f9df6986b8dd4a3ac53e6d0b24c36d176",
+    "chat_template.json": "a0cb84f5108587c8a2e944ad7d4b123bb413c34baeef30e3d6d7a3bb486a835d",
+    "modeling_locateanything.py": "ffe736fb8ded5d597201704ccd85134d18a8e4dea43d309228644737234b7244",
+    "processor_config.json": "1274db3b9504d37e57ea41ba7de547194d381265c5946f6db8560f851a940992",
+    "configuration_qwen2.py": "1fda5efb735cae465debd414afc673389fe731afd95c934a469faa23d3d7fdf1",
+    "README.md": "761d6cd50b579b7a178a6976222484769b049f91dd937cdde39e5ef9d7d3abb7",
+    "generation_config.json": "f15f5de33244a61325923e99bad2c061029acb8d6dd5c57f8458b3949ddd8f97",
+    "preprocessor_config.json": "34f0dc33b40ee26d280d7ed93614c90b1d41a68d6ccfe5a8341e274e6169f94e"
+  },
+  "evaluator_sha256": "bf173d8c8c0df6cf519083e69269038152a47646a51170f344718ea05eeeddea",
+  "prompt": "Locate a single instance that matches the following description: {expression}.",
+  "expression_normalization": "none; preserve original case and whitespace",
+  "generation": {
+    "generation_mode": "hybrid",
+    "max_new_tokens": 2048,
+    "temperature": 0.7,
+    "do_sample": true,
+    "top_p": 0.9,
+    "repetition_penalty": 1.1,
+    "use_cache": true
+  },
+  "seed": 2026,
+  "seed_identity": "seed,dataset,split,index,filename,raw expression; modality omitted",
+  "precision": "BF16 CUDA / FP32 CPU; author worker default",
+  "preprocessing": "original-size PIL RGB -> unchanged official processor; no external resize/padding",
+  "author_worker": "AST-exact class from pinned checkpoint README.md",
+  "selection": "author parse_boxes -> first returned box in raw order; invalid first is miss, no fallback; benchmark single-box adaptation, no GT",
+  "annotations": {
+    "rgbtvg_flir/train": {
+      "sha256": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+      "full_n": 7000,
+      "selected_n": 7000
+    },
+    "rgbtvg_flir/val": {
+      "sha256": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+      "full_n": 608,
+      "selected_n": 608
+    },
+    "rgbtvg_flir/test": {
+      "sha256": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+      "full_n": 2104,
+      "selected_n": 2104
+    },
+    "rgbtvg_flir/testA": {
+      "sha256": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+      "full_n": 837,
+      "selected_n": 837
+    },
+    "rgbtvg_flir/testB": {
+      "sha256": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+      "full_n": 640,
+      "selected_n": 640
+    },
+    "rgbtvg_flir/testC": {
+      "sha256": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e",
+      "full_n": 968,
+      "selected_n": 968
+    },
+    "rgbtvg_m3fd/train": {
+      "sha256": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+      "full_n": 3604,
+      "selected_n": 3604
+    },
+    "rgbtvg_m3fd/val": {
+      "sha256": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+      "full_n": 168,
+      "selected_n": 168
+    },
+    "rgbtvg_m3fd/test": {
+      "sha256": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+      "full_n": 3776,
+      "selected_n": 3776
+    },
+    "rgbtvg_m3fd/testA": {
+      "sha256": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+      "full_n": 1232,
+      "selected_n": 1232
+    },
+    "rgbtvg_m3fd/testB": {
+      "sha256": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+      "full_n": 1094,
+      "selected_n": 1094
+    },
+    "rgbtvg_m3fd/testC": {
+      "sha256": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19",
+      "full_n": 1848,
+      "selected_n": 1848
+    },
+    "rgbtvg_mfad/train": {
+      "sha256": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+      "full_n": 16000,
+      "selected_n": 16000
+    },
+    "rgbtvg_mfad/val": {
+      "sha256": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+      "full_n": 1256,
+      "selected_n": 1256
+    },
+    "rgbtvg_mfad/test": {
+      "sha256": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+      "full_n": 4244,
+      "selected_n": 4244
+    },
+    "rgbtvg_mfad/testA": {
+      "sha256": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+      "full_n": 789,
+      "selected_n": 789
+    },
+    "rgbtvg_mfad/testB": {
+      "sha256": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+      "full_n": 2452,
+      "selected_n": 2452
+    },
+    "rgbtvg_mfad/testC": {
+      "sha256": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd",
+      "full_n": 2544,
+      "selected_n": 2544
+    }
+  },
+  "datasets": [
+    "rgbtvg_flir",
+    "rgbtvg_m3fd",
+    "rgbtvg_mfad"
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test",
+    "testA",
+    "testB",
+    "testC"
+  ],
+  "limit": null,
+  "paired_protocol_sha256": "36ea0c5881cfa7d971b345569873774af88c02cf5963d889a7054c11b70eddf1",
+  "modality": "rgb",
+  "input_pixels": "original RGB",
+  "environment": {
+    "torch": "2.3.1+cu121",
+    "transformers": "4.57.1",
+    "numpy": "1.26.4",
+    "Pillow": "12.0.0"
+  }
+}

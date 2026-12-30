@@ -1,0 +1,51 @@
+{
+  "id": "SY-Xuan/Pink_RefCOCO",
+  "sha": "e4b2335acebcf609dfc5f5c0466dc5850486b9d5",
+  "siblings": [
+    {
+      "rfilename": "added_tokens.json",
+      "blobId": "5fd0147cdefa6f7d7e64c26c96633fde6a933da9",
+      "size": 248
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "7017355dc743fbe38576ec0f2139c2cb3fa1ba4a",
+      "size": 1166
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "81e4802e5819d7759c46acbe055c75e4b6d092c5",
+      "size": 133
+    },
+    {
+      "rfilename": "saved_parameters.pth",
+      "blobId": "cb92ac4459c9c141ba2a303c5511024d091de1ac",
+      "size": 551852071,
+      "lfs": {
+        "sha256": "beeda789b9bba59b8b7d521b1852870a45cea24cffef19d5e6c4ebd3ca6cbe16",
+        "size": 551852071,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "1091bdd0b5da36c070d47157e9905323b7afa476",
+      "size": 2167
+    },
+    {
+      "rfilename": "tokenizer.model",
+      "blobId": "6c00c742ce03c627d6cd5b795984876fa49fa899",
+      "size": 499723,
+      "lfs": {
+        "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+        "size": 499723,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "2f6cf9646c2721af632ccdbbd7602e588553e0cc",
+      "size": 4257
+    }
+  ]
+}

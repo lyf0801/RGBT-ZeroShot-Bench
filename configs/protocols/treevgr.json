@@ -1,0 +1,107 @@
+{
+  "rgb": {
+    "expression_policy": "verbatim",
+    "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+    "model_key": "treevgr",
+    "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+    "single_box_policy": "first box in FINAL answer, in response order; ignore reasoning boxes; invalid first box is a miss, never fall through; no union, GT selection, or clipping",
+    "spec": {
+      "coordinates": "absolute xyxy in PROCESSOR image pixels, inverse-map x*original_width/processed_width and y*original_height/processed_height; current checkpoint/project-task reference supported by GT-free controlled-resolution probe on 2026-11-14; NOT an author-published independent REC contract",
+      "generation": {
+        "do_sample": true,
+        "max_new_tokens": 1024,
+        "repetition_penalty": 1.0,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "use_cache": true
+      },
+      "processor": {
+        "max_pixels": 12845056,
+        "min_pixels": 1003520
+      },
+      "repo": "HaochenWang/TreeVGR-7B",
+      "revision": "5c8b749d6ff99e916c16ad6543f36c5342ad9214"
+    },
+    "system_prompt": "A conversation between user and assistant. The user asks a question, and the Assistant solves it. The assistant MUST first think about the reasoning process in the mind and then provide the user with the answer. The reasoning process and answer are enclosed within <think> </think> and <answer> </answer> tags, respectively. When referring to particular objects in the reasoning process, the assistant MUST localize the object with bounding box coordinates between <box> and </box>. You MUST strictly follow the format.",
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "versions": {
+      "Pillow": "12.3.0",
+      "torch": "2.8.0",
+      "transformers": "4.57.1"
+    }
+  },
+  "t": {
+    "expression_policy": "verbatim",
+    "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+    "model_key": "treevgr",
+    "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+    "single_box_policy": "first box in FINAL answer, in response order; ignore reasoning boxes; invalid first box is a miss, never fall through; no union, GT selection, or clipping",
+    "spec": {
+      "coordinates": "absolute xyxy in PROCESSOR image pixels, inverse-map x*original_width/processed_width and y*original_height/processed_height; current checkpoint/project-task reference supported by GT-free controlled-resolution probe on 2026-11-14; NOT an author-published independent REC contract",
+      "generation": {
+        "do_sample": true,
+        "max_new_tokens": 1024,
+        "repetition_penalty": 1.0,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "use_cache": true
+      },
+      "processor": {
+        "max_pixels": 12845056,
+        "min_pixels": 1003520
+      },
+      "repo": "HaochenWang/TreeVGR-7B",
+      "revision": "5c8b749d6ff99e916c16ad6543f36c5342ad9214"
+    },
+    "system_prompt": "A conversation between user and assistant. The user asks a question, and the Assistant solves it. The assistant MUST first think about the reasoning process in the mind and then provide the user with the answer. The reasoning process and answer are enclosed within <think> </think> and <answer> </answer> tags, respectively. When referring to particular objects in the reasoning process, the assistant MUST localize the object with bounding box coordinates between <box> and </box>. You MUST strictly follow the format.",
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "versions": {
+      "Pillow": "12.3.0",
+      "torch": "2.8.0",
+      "transformers": "4.57.1"
+    }
+  },
+  "rgbt": {
+    "model": "TreeVGR-7B",
+    "input_modality": "RGB+T",
+    "preprocessing": "same frozen official AutoProcessor applied independently to original-resolution RGB and repeated-channel T",
+    "fusion": "native Qwen2.5-VL complete visual encoder and merger independently encode both inputs; raw corresponding projected token sum A+B before native image-placeholder scatter",
+    "system_prompt": "A conversation between user and assistant. The user asks a question, and the Assistant solves it. The assistant MUST first think about the reasoning process in the mind and then provide the user with the answer. The reasoning process and answer are enclosed within <think> </think> and <answer> </answer> tags, respectively. When referring to particular objects in the reasoning process, the assistant MUST localize the object with bounding box coordinates between <box> and </box>. You MUST strictly follow the format.",
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "expression_policy": "verbatim source expression",
+    "generation": {
+      "top_p": 0.001,
+      "top_k": 1,
+      "temperature": 0.01,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 1024,
+      "use_cache": true,
+      "do_sample": true
+    },
+    "precision": "BF16, no quantization",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6",
+      "qwen-vl-utils": "0.0.14"
+    }
+  },
+  "efficiency": {
+    "method": "TreeVGR-7B aligned RGB efficiency",
+    "system_prompt": "A conversation between user and assistant. The user asks a question, and the Assistant solves it. The assistant MUST first think about the reasoning process in the mind and then provide the user with the answer. The reasoning process and answer are enclosed within <think> </think> and <answer> </answer> tags, respectively. When referring to particular objects in the reasoning process, the assistant MUST localize the object with bounding box coordinates between <box> and </box>. You MUST strictly follow the format.",
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "generation": {
+      "top_p": 0.001,
+      "top_k": 1,
+      "temperature": 0.01,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 1024,
+      "use_cache": true,
+      "do_sample": true
+    },
+    "parsing": "first final answer box; invalid first box is a miss; no union/GT selection"
+  }
+}

@@ -1,0 +1,11 @@
+diff --git a/accessory/model/LLM/llama_ens5.py b/accessory/model/LLM/llama_ens5.py
+index ef3961f..43a2220 100644
+--- a/accessory/model/LLM/llama_ens5.py
++++ b/accessory/model/LLM/llama_ens5.py
+@@ -320,3 +320,5 @@ class Transformer(nn.Module):
+             else:
+-                self.dinov2_vitg14 = torch.hub.load("facebookresearch/dinov2", "dinov2_vitg14", pretrained=False)
++                from pathlib import Path as LocalPath
++                repo = LocalPath(__file__).resolve().parents[4] / "dinov2"
++                self.dinov2_vitg14 = torch.hub.load(str(repo), "dinov2_vitg14", source="local", pretrained=False)
+             self.dinov2_vitg14.to(self.norm.weight)

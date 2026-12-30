@@ -1,0 +1,39 @@
+{
+  "rgb": {
+    "model": "cogvlm",
+    "batch_size": 1,
+    "seed": 2026,
+    "task_prompt": "Can you point out {expression} in the image and provide the bounding boxes of their location?",
+    "single_box_policy": "first returned language-selected candidate; no GT selection"
+  },
+  "t": {
+    "model": "cogvlm",
+    "batch_size": 1,
+    "seed": 2026,
+    "task_prompt": "Can you point out {expression} in the image and provide the bounding boxes of their location?",
+    "single_box_policy": "first returned language-selected candidate; no GT selection"
+  },
+  "rgbt": {
+    "method": "CogVLM-grounding-generalist-17B RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen native EVA490 and GLU projector encode paired RGB/T; raw corresponding spatial RGB+T after GLU and before native BOI/EOI insertion",
+    "revision": "f3440bb2344cf1fe226857042c5a1ea323a9a0fb",
+    "precision": "native BF16 model; no quantization or offload",
+    "preprocessing": "original paired geometry; each native build_conversation_input_ids image transform independently resizes to490 and normalizes",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false
+    },
+    "seed": 2026,
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.33.2",
+      "sentencepiece": "0.2.0"
+    }
+  },
+  "efficiency": {
+    "method": "CogVLM-grounding-generalist-17B",
+    "batch_size": 1
+  }
+}

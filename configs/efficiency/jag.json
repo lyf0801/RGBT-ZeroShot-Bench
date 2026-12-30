@@ -1,0 +1,89 @@
+{
+  "model": "xyzzzh/Jag",
+  "checkpoint_integrity": {
+    "repo": "xyzzzh/Jag",
+    "revision": "8db6a87d99698e69137650b91cac528c7ec4fa12",
+    "sha256": {
+      "model.safetensors": "d31f3fda334a84d8ac66da546994b799c32acafc79b04d663493e132fa408516",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+    },
+    "selected_files": null
+  },
+  "official_code_revision": "57dcfa28b2174dc81f883ceb1f2af808b89ff249",
+  "official_source_sha256": {
+    "jag/__init__.py": "acfeae3fb3e2178595591ffb383c88a19c878f5b93397aab5066549fc1cf7e2f",
+    "jag/base_predict.py": "7144bf2795c50ef530fbaea17e795efa13928fc0fdd35d01fa5f39c6075afe8d",
+    "jag/batching.py": "0158d9f176ea60242000a48894ae0ac060dc3009e3a21182fa6a106602540660",
+    "jag/benchmark.py": "fe48e3624b05cd646f79739fd119f19c2c164947eb5c6be15eaa860af0d768dd",
+    "jag/data.py": "709eff1883efbdcb5aa080ba1feb168389a2e480bb1aed5b63a97ff4aab99e24",
+    "jag/evaluate.py": "0203c0c3a6ad94a9e880bbeea93e911059c249070b50b32793901bf1ff4c7853",
+    "jag/evaluate_base.py": "69c0b9e86ca5cbab82e46384bc2111d21d74508b3012e170fe19de1beb76b7d8",
+    "jag/evaluate_batched.py": "7cb87c73a6c6e758ca894aad14a7fc272c8ac421909865a41be259812f645146",
+    "jag/evaluation.py": "d408a26796e135a0c032942acbec5abe6929d5790c5ea0fa847ed2c5d247894c",
+    "jag/geometry.py": "3eff5b273fdc25979628b09ee5a37e1be6bbcb791214bf0f5f7e239f9933f982",
+    "jag/hub.py": "d938a4a61de7070fd1466a4576ca8eb8a3bca6a46c01ec33272d66569c0d652e",
+    "jag/model.py": "a1ba3c41db5c3d116a4be260770b1986e9e486b81c16544b67afd1e81370bf8e",
+    "jag/monitoring.py": "c6e1e1c3c49fe591b43ba6628b50096389a9a6ca51339e643a6c8f80ba97f2f7",
+    "jag/predict.py": "11cfe610be7bc3ce9219ce2ab672479206272dd2b7ddceec484ee08f38b15072",
+    "jag/recipes.py": "ea0e87915a65905212173a15b93c979deadfebc93119c608139c025dfd159c62",
+    "jag/resources.py": "4ed35f479bddacc2c680c209f1630a2417ec527036c408521cee400655191c0c",
+    "jag/trainer.py": "b8bcb9fadfd291aef4d1a47ce2cc05d4df866e4f608d3503f8667e3265a34ab8"
+  },
+  "rgb_only": true,
+  "target_dataset_training": false,
+  "record_limit": null,
+  "preprocessing": "official GroundingPredictor; original RGB; dynamic native Qwen3.5 processor",
+  "max_pixels": 262144,
+  "max_length": 2048,
+  "precision": "official quality setting: FP32 weights, CUDA BF16 autocast",
+  "attention": "sdpa",
+  "prompt": "Locate the object described by: {expression.strip()}",
+  "decoding": "single forward normalized cxcywh; official clipping and original-image pixel mapping",
+  "metric": "float32 IoU >= 0.5/0.7; no GT supplied to model or box selection",
+  "datasets": [
+    "rgbtvg_flir",
+    "rgbtvg_m3fd",
+    "rgbtvg_mfad"
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test",
+    "testA",
+    "testB",
+    "testC"
+  ],
+  "annotations": {
+    "rgbtvg_flir": {
+      "train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+      "val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+      "test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+      "testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+      "testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+      "testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e"
+    },
+    "rgbtvg_m3fd": {
+      "train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+      "val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+      "test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+      "testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+      "testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+      "testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19"
+    },
+    "rgbtvg_mfad": {
+      "train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+      "val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+      "test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+      "testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+      "testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+      "testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+    }
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "torchvision": "0.25.0",
+    "transformers": "5.9.0",
+    "Pillow": "11.3.0",
+    "huggingface-hub": "1.5.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "rgb": {
+    "method": "chatrex",
+    "output_correction": "Benchmark selection rule: first literal <objN> tag inside complete case-sensitive <objects>...</objects> regions in raw response text order, including repeated ground labels; region content may span lines. Ignore object mentions outside these regions. Missing tag, out-of-range first index or invalid first proposal geometry is invalid; never skip to a later index. No union, score sorting, GT selection or candidate-zero fallback."
+  },
+  "t": {
+    "method": "chatrex",
+    "output_correction": "Benchmark selection rule: first literal <objN> tag inside complete case-sensitive <objects>...</objects> regions in raw response text order, including repeated ground labels; region content may span lines. Ignore object mentions outside these regions. Missing tag, out-of-range first index or invalid first proposal geometry is invalid; never skip to a later index. No union, score sorting, GT selection or candidate-zero fallback."
+  },
+  "rgbt": {
+    "method": "UPN-Large + ChatRex-7B RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "UPN native per-image flattened projected backbone features summed before transformer; ChatRex native projected global AND ROI proposal tokens summed before one language generation",
+    "revision": "55e8fe852bea416045aabecb35de24ab81cf6ffa",
+    "precision": "official FP32 model weights; ChatRex BF16 autocast; UPN FP32; no quantization",
+    "preprocessing": "original equal-size registered pair; same author UPN800/1333 and ChatRex square-padding, CLIP336 plus ConvNeXt768 independently per modality; identical fused proposals to both ROI branches",
+    "proposals": {
+      "network": "UPN-Large fused raw backbone sum",
+      "prompt_type": "fine_grained_prompt",
+      "min_score": 0.3,
+      "nms_value": 0.8,
+      "cache": "isolated per-shard RGB-T only; both source identities and both pixel hashes"
+    },
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 512,
+      "eos_and_pad": "native processor tokenizer"
+    },
+    "seed": 20,
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.44.2",
+      "timm": "1.0.7",
+      "mmengine": "0.8.2",
+      "open-clip-torch": "2.26.1"
+    }
+  },
+  "efficiency": {
+    "method": "UPN-Large + ChatRex-7B",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.44.2",
+      "timm": "1.0.7",
+      "mmengine": "0.8.2",
+      "open-clip-torch": "2.26.1"
+    },
+    "batch_size": 1,
+    "inference": "existing ChatRexRuntime: FP32 ChatRex weights with BF16 autocast; FP32 UPN; original UPN fine_grained_prompt, min_score=.3, NMS=.8; original ChatRex processor and greedy512"
+  }
+}

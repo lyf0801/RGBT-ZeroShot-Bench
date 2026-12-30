@@ -1,0 +1,82 @@
+{
+  "rgb": {
+    "method": "WeDetect-Base-Uni + WeDetect-Ref-4B",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "timm": "1.0.22",
+      "accelerate": "1.10.0"
+    },
+    "prompt": "Please detect the \"{expression}\" in the image",
+    "preprocessing": "official Ref process_vision_info image_patch_size16, 900-1600 tokens; native processor do_resize=False; proposer 640x640 letterbox RGB /255",
+    "proposals": {
+      "network": "official WeDetect-Base-Uni",
+      "num_prompts": 256,
+      "num_proposals": 100,
+      "cache": "per RGB image, independent of text"
+    },
+    "precision": "official BF16 Ref and proposal coordinates; FP32 proposer; FlashAttention2",
+    "inference": "one native forward classifier, sigmoid then CUDA torch.topk(k=1); no generation or threshold"
+  },
+  "t": {
+    "method": "WeDetect-Base-Uni + WeDetect-Ref-4B",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "timm": "1.0.22",
+      "accelerate": "1.10.0"
+    },
+    "input_modality": "thermal",
+    "prompt": "Please detect the \"{expression}\" in the image",
+    "preprocessing": "official Ref process_vision_info image_patch_size16, 900-1600 tokens; native processor do_resize=False; proposer 640x640 letterbox RGB /255",
+    "proposals": {
+      "network": "official WeDetect-Base-Uni",
+      "num_prompts": 256,
+      "num_proposals": 100,
+      "cache": "per converted thermal image, independent of text; isolated from RGB"
+    },
+    "precision": "official BF16 Ref and proposal coordinates; FP32 proposer; FlashAttention2",
+    "inference": "one native forward classifier, sigmoid then CUDA torch.topk(k=1); no generation or threshold"
+  },
+  "rgbt": {
+    "method": "WeDetect-Base-Uni + WeDetect-Ref-4B",
+    "revision": "990e6a9320e0a04f08c6c1e9760c3f0e8f6ba9ef",
+    "input_modality": "RGB-T",
+    "fusion": "same frozen weights encode RGB and original uint8 thermal channel0 repeated to 3 channels; raw elementwise feature sum at native visual branch outputs",
+    "prompt": "Please detect the \"{expression}\" in the image; assistant proposal tokens are the official repeated <object> sequence",
+    "preprocessing": "Base-Uni official 640x640 RGB letterbox and /255; Ref official process_vision_info image_patch_size=16 with 900-1600 visual tokens and processor do_resize=False, separately for RGB and repeated-channel T",
+    "proposals": {
+      "network": "official WeDetect-Base-Uni",
+      "backbone": "ConvNeXt-Base",
+      "num_prompts": 256,
+      "num_proposals": 100,
+      "fusion": "A+B before unchanged neck/head",
+      "cache": "per paired RGB/T image"
+    },
+    "precision": "official BF16 Ref-4B; FP32 Base-Uni",
+    "inference": "one native Ref forward; sigmoid candidate logits and CUDA torch.topk(k=1); no threshold or GT selection",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "timm": "1.0.22",
+      "accelerate": "1.10.0"
+    }
+  },
+  "efficiency": {
+    "method": "WeDetect-Ref-4B + WeDetect-Base-Uni accepted RGB efficiency",
+    "revision": "990e6a9320e0a04f08c6c1e9760c3f0e8f6ba9ef",
+    "prompt": "Please detect the \"{expression}\" in the image",
+    "preprocessing": "official Ref process_vision_info image_patch_size16, 900-1600 tokens; native processor do_resize=False; proposer 640x640 letterbox RGB /255",
+    "proposals": {
+      "network": "official WeDetect-Base-Uni",
+      "num_prompts": 256,
+      "num_proposals": 100,
+      "cache": "per RGB image, independent of text"
+    },
+    "precision": "official BF16 Ref and proposal coordinates; FP32 proposer; FlashAttention2",
+    "inference": "one native forward classifier, sigmoid then CUDA torch.topk(k=1); no generation or threshold"
+  }
+}

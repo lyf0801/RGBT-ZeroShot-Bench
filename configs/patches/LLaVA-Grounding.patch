@@ -1,0 +1,23 @@
+diff --git a/llava/model/openseed/architectures/openseed_model.py b/llava/model/openseed/architectures/openseed_model.py
+index 17749aa..e7524e9 100644
+--- a/llava/model/openseed/architectures/openseed_model.py
++++ b/llava/model/openseed/architectures/openseed_model.py
+@@ -737,6 +737,11 @@ class OpenSeeD(nn.Module):
+                     matched_idx = torch.argmax(pred_logits[i, :, gd_idx],dim=0)
+                     matched_boxes = pred_boxes[i][matched_idx]
+                     matched_boxes = matched_boxes[None, :]
++                    # The official box-only top-1 path does not consume masks,
++                    # but the return list is appended unconditionally below.
++                    # Keep a shape-compatible placeholder to avoid an
++                    # UnboundLocalError without changing box selection.
++                    matched_masks = pred_masks.new_zeros((1, 256, 256))
+                 else:
+                     matched_idx = torch.where(pred_logits[i, :, gd_idx].softmax(dim=0) > matching_threshold)[0]
+                     # print(matched_idx, pred_logits[i, :, gd_idx].softmax(dim=0)[matched_idx])
+@@ -757,4 +762,4 @@ class OpenSeeD(nn.Module):
+     
+ @register_model
+ def get_segmentation_model(cfg, **kwargs):
+-    return OpenSeeD(cfg)
+\ No newline at end of file
++    return OpenSeeD(cfg)

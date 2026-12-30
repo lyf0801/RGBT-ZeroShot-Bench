@@ -1,0 +1,65 @@
+{
+  "id": "glip_l",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.9",
+  "python_patch": "3.9.25",
+  "requirements": "configs/environments/requirements/9abec0b293b0.txt",
+  "extensions": {
+    "mmcv": "2.1.0",
+    "mmdet": "3.3.0",
+    "mmengine": "0.10.7"
+  },
+  "source_builds": {},
+  "additional_packages": [],
+  "rgb_imports": {
+    "torch": {
+      "version": "2.1.2+cu121",
+      "module": "miniconda3/envs/GLIP/lib/python3.9/site-packages/torch/__init__.py",
+      "distribution_version": "2.1.2+cu121"
+    },
+    "torchvision": {
+      "version": "0.16.2+cu121",
+      "module": "miniconda3/envs/GLIP/lib/python3.9/site-packages/torchvision/__init__.py",
+      "distribution_version": "0.16.2+cu121"
+    },
+    "transformers": {
+      "version": "4.39.3",
+      "module": "miniconda3/envs/GLIP/lib/python3.9/site-packages/transformers/__init__.py",
+      "distribution_version": "4.39.3"
+    },
+    "tokenizers": {
+      "version": "0.15.2",
+      "module": "miniconda3/envs/GLIP/lib/python3.9/site-packages/tokenizers/__init__.py",
+      "distribution_version": "0.15.2"
+    },
+    "huggingface-hub": {
+      "version": "0.36.2",
+      "module": "miniconda3/envs/GLIP/lib/python3.9/site-packages/huggingface_hub/__init__.py",
+      "distribution_version": "0.36.2"
+    },
+    "numpy": {
+      "version": "1.26.4",
+      "module": "miniconda3/envs/GLIP/lib/python3.9/site-packages/numpy/__init__.py",
+      "distribution_version": "1.26.4"
+    },
+    "pillow": {
+      "version": "11.3.0",
+      "module": "miniconda3/envs/GLIP/lib/python3.9/site-packages/PIL/__init__.py",
+      "distribution_version": "11.3.0"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": []
+    },
+    "t": {
+      "package_views": []
+    },
+    "rgbt": {
+      "package_views": []
+    },
+    "efficiency": {
+      "package_views": []
+    }
+  }
+}

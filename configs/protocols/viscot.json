@@ -1,0 +1,39 @@
+{
+  "rgb": {
+    "method": "viscot",
+    "output_correction": "Released Visual-CoT REC calculation.py whole-string comma-space conversion; score on unclipped padded-square canvas; benchmark IoU >=0.5/>=0.7, also retain author strict >0.5 count; malformed/nonfinite/nonpositive boxes miss."
+  },
+  "t": {
+    "method": "viscot",
+    "output_correction": "Released Visual-CoT REC calculation.py whole-string comma-space conversion; score on unclipped padded-square canvas; benchmark IoU >=0.5/>=0.7, also retain author strict >0.5 count; malformed/nonfinite/nonpositive boxes miss."
+  },
+  "rgbt": {
+    "model": "deepcs233/VisCoT-13b-336",
+    "input_modality": "RGB+T",
+    "prompt": "Locate the region this sentence describes: {str(expression).strip().lower()}. Please provide the bounding box coordinates.",
+    "fusion": "raw elementwise projected F_RGB + F_T before native LLaVA image-token insertion; no average or new parameters",
+    "generation": {
+      "precision": "BF16",
+      "do_sample": false,
+      "temperature": 0,
+      "num_beams": 1,
+      "max_new_tokens": 128,
+      "use_cache": true
+    }
+  },
+  "efficiency": {
+    "method": "VisCoT-13B official RGB efficiency",
+    "repo": "deepcs233/VisCoT-13b-336",
+    "revision": "39c0f3679494b99e606acec26eec82b089a504b0",
+    "prompt": "Locate the region this sentence describes: {expression}. Please provide the bounding box coordinates.",
+    "preprocessing": "official LLaVA 336 square-pad RGB; expression strip/lowercase",
+    "generation": {
+      "do_sample": false,
+      "temperature": 0,
+      "num_beams": 1,
+      "max_new_tokens": 128,
+      "use_cache": true
+    },
+    "parsing": "first normalized [x1,y1,x2,y2] tuple; undo square padding"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "rgb": {
+    "model": "ATH-MaaS/Ovis2.5-9B",
+    "revision": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+    "input_modality": "RGB",
+    "preprocessing": "official model.preprocess_inputs defaults: min_pixels=448*448, max_pixels=1792*1792; native dynamic RGB",
+    "prompt": "Find the <ref>{expression}</ref> in the image. Please provide the bounding box coordinates.",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 1024,
+      "enable_thinking": false,
+      "enable_thinking_budget": false
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.51.3",
+      "tokenizers": "0.21.4",
+      "accelerate": "1.11.0"
+    },
+    "seed": 0,
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "ATH-MaaS/Ovis2.5-9B",
+    "revision": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+    "input_modality": "T",
+    "preprocessing": "official model.preprocess_inputs defaults: min_pixels=448*448, max_pixels=1792*1792; native dynamic; original thermal uint8 first channel repeated3 in lossless original-size PNG",
+    "prompt": "Find the <ref>{expression}</ref> in the image. Please provide the bounding box coordinates.",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 1024,
+      "enable_thinking": false,
+      "enable_thinking_budget": false
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.51.3",
+      "tokenizers": "0.21.4",
+      "accelerate": "1.11.0"
+    },
+    "seed": 0,
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "ATH-MaaS/Ovis2.5-9B",
+    "revision": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen complete native NaViT27layer hiddenstride2 packing/head-LayerNorm/softmax/visualembedding raw A+B before native LLM scatter; native last pre-postnorm hidden selection retained; visual integer indicator embeddings/text/position/mask/cache once",
+    "input_policy": "original RGB / stored uint8 T channel0 repeat3; identical native dynamic448^2..1792^2 patch16 stride2 processor, no extra resize override",
+    "expression_policy": "current original whitespace collapse; case retained and complete author Find <ref> grounding task",
+    "prompt": "Find the <ref>{expression}</ref> in the image. Please provide the bounding box coordinates.",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 1024,
+      "enable_thinking": false,
+      "enable_thinking_budget": false
+    },
+    "seed": "original torch.manual_seed0 at load; greedy generation",
+    "precision": "native BF16 and original SDPA fallback without flash-attn, no quantization or offload",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.51.3",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6",
+      "accelerate": "1.11.0",
+      "safetensors": "0.8.0"
+    }
+  },
+  "efficiency": {
+    "method": "Ovis2.5-9B official RGB REC",
+    "preprocessing": "official model.preprocess_inputs defaults: min_pixels=448*448, max_pixels=1792*1792; native dynamic RGB",
+    "prompt": "Find the <ref>{expression}</ref> in the image. Please provide the bounding box coordinates.",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 1024,
+      "enable_thinking": false,
+      "enable_thinking_budget": false
+    },
+    "precision": "BF16",
+    "seed": 0,
+    "batch_size": 1
+  }
+}

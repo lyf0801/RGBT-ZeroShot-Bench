@@ -1,0 +1,62 @@
+{
+  "rgb": {
+    "model": "xyzzzh/Jag",
+    "preprocessing": "official GroundingPredictor; original RGB; dynamic native Qwen3.5 processor",
+    "precision": "official quality setting: FP32 weights, CUDA BF16 autocast",
+    "prompt": "Locate the object described by: {expression.strip()}",
+    "decoding": "single forward normalized cxcywh; official clipping and original-image pixel mapping",
+    "versions": {
+      "torch": "2.10.0",
+      "torchvision": "0.25.0",
+      "transformers": "5.9.0",
+      "Pillow": "11.3.0",
+      "huggingface-hub": "1.5.0"
+    }
+  },
+  "t": {
+    "model": "xyzzzh/Jag",
+    "preprocessing": "official GroundingPredictor; original-size repeated thermal channel; dynamic native Qwen3.5 processor",
+    "precision": "official quality setting: FP32 weights, CUDA BF16 autocast",
+    "prompt": "Locate the object described by: {expression.strip()}",
+    "decoding": "single forward normalized cxcywh; official clipping and original-image pixel mapping",
+    "versions": {
+      "torch": "2.10.0",
+      "torchvision": "0.25.0",
+      "transformers": "5.9.0",
+      "Pillow": "11.3.0",
+      "huggingface-hub": "1.5.0"
+    }
+  },
+  "rgbt": {
+    "model": "xyzzzh/Jag",
+    "revision": "8db6a87d99698e69137650b91cac528c7ec4fa12",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen Qwen3.5 visual encoder and merger pooler raw A+B before original language scatter and FP32 trained continuous head",
+    "input_policy": "original RGB; uint8 T first channel repeated3; separate native processor; exact same grid/text; no external resize",
+    "task": "Locate the object described by: {expression}",
+    "precision": "native FP32 weights, BF16 CUDA backbone autocast, FP32 head outside autocast",
+    "inference": "one native forward; last_valid_pool then original continuous cxcywh head; no text generation",
+    "decoding": "official prediction_to_result: normalized cxcywh to xyxy, clamp0..1, FP32 original pixel scale",
+    "runtime_versions": {
+      "torch": "2.10.0",
+      "torchvision": "0.25.0",
+      "transformers": "5.9.0",
+      "Pillow": "11.3.0"
+    }
+  },
+  "efficiency": {
+    "model": "Jag / xyzzzh/Jag",
+    "batch_size": 1,
+    "versions": {
+      "torch": "2.10.0",
+      "torchvision": "0.25.0",
+      "transformers": "5.9.0",
+      "Pillow": "11.3.0",
+      "huggingface-hub": "1.5.0"
+    },
+    "precision": "official quality setting: FP32 weights, CUDA BF16 autocast",
+    "prompt": "Locate the object described by: {expression.strip()}",
+    "preprocessing": "official GroundingPredictor; original RGB; dynamic native Qwen3.5 processor",
+    "decoding": "single forward normalized cxcywh; official clipping and original-image pixel mapping"
+  }
+}

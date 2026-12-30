@@ -1,0 +1,91 @@
+{
+  "rgb": {
+    "model_key": "gemma4_e4b",
+    "repo": "google/gemma-4-E4B-it",
+    "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+    "preprocessing": "official checkpoint AutoProcessor defaults, original PIL RGB; no external resize/padding or pixel budget override",
+    "prompt": "detect {expression}, output only ```json",
+    "checkpoint_generation_config": {
+      "bos_token_id": 2,
+      "do_sample": true,
+      "eos_token_id": [
+        1,
+        106,
+        50
+      ],
+      "pad_token_id": 0,
+      "temperature": 1.0,
+      "top_k": 64,
+      "top_p": 0.95,
+      "transformers_version": "5.5.0.dev0"
+    },
+    "coordinate_policy": "official box_2d normalized ymin,xmin,ymax,xmax in 0-1000; map exactly once to original xyxy float pixels",
+    "seed": "SHA256 of 2026, model key, dataset, split, original index, filename and original expression; independent of rank/resume",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "5.10.1",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "1.5.0",
+      "tokenizers": "0.22.2"
+    }
+  },
+  "t": {
+    "model_key": "gemma4_e4b",
+    "repo": "google/gemma-4-E4B-it",
+    "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "preprocessing": "official checkpoint AutoProcessor defaults, repeated thermal original pixels in lossless PNG; no external resize/padding or pixel budget override",
+    "prompt": "detect {expression}, output only ```json",
+    "checkpoint_generation_config": {
+      "bos_token_id": 2,
+      "do_sample": true,
+      "eos_token_id": [
+        1,
+        106,
+        50
+      ],
+      "pad_token_id": 0,
+      "temperature": 1.0,
+      "top_k": 64,
+      "top_p": 0.95,
+      "transformers_version": "5.5.0.dev0"
+    },
+    "coordinate_policy": "official box_2d normalized ymin,xmin,ymax,xmax in 0-1000; map exactly once to original xyxy float pixels",
+    "seed": "SHA256 of 2026, model key, dataset, split, original index, filename and original expression; independent of rank/resume",
+    "versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "5.10.1",
+      "accelerate": "1.10.1",
+      "safetensors": "0.8.0",
+      "Pillow": "12.3.0",
+      "huggingface-hub": "1.5.0",
+      "tokenizers": "0.22.2"
+    }
+  },
+  "rgbt": {
+    "model": "google/gemma-4-E4B-it",
+    "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+    "input_modality": "RGB+T",
+    "fusion": "complete shared native vision_tower and embed_vision packed outputs raw sum before native language image-slot scatter; native text/PLI pipeline once",
+    "precision": "native dtype auto BF16; default native attention; no quantization",
+    "preprocessing": "unchanged native AutoProcessor on each original image; patch positions and token counts must agree",
+    "prompt": "detect {expression}, output only ```json",
+    "seed": "unchanged sample_seed SHA2562026/key/dataset/split/index/filename/verbatim caption; independent of transport",
+    "parsing": "native response parser then unchanged first box_2d; invalid first remains invalid, no union or GT selection",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "5.10.1",
+      "numpy": "2.2.6",
+      "Pillow": "12.3.0",
+      "safetensors": "0.8.0"
+    }
+  },
+  "efficiency": {
+    "method": "Gemma4-E4B-it",
+    "batch_size": 1
+  }
+}

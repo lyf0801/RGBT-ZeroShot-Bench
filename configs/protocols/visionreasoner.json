@@ -1,0 +1,52 @@
+{
+  "rgb": {
+    "model": "Ricky06662/VisionReasoner-7B",
+    "preprocessing": "original image -> official VisionReasoner resize to 840x840 bilinear",
+    "prompt": "official DETECTION_TEMPLATE; expression lower().strip('.\\\"?!')",
+    "decoding": {
+      "dtype": "bfloat16",
+      "attention": "flash_attention_2",
+      "do_sample": false,
+      "max_new_tokens": 2048
+    },
+    "seed": 2026
+  },
+  "t": {
+    "model": "Ricky06662/VisionReasoner-7B",
+    "preprocessing": "original-size thermal repeat3 -> official VisionReasoner resize to 840x840 bilinear",
+    "prompt": "official DETECTION_TEMPLATE; expression lower().strip('.\\\"?!')",
+    "decoding": {
+      "dtype": "bfloat16",
+      "attention": "flash_attention_2",
+      "do_sample": false,
+      "max_new_tokens": 2048
+    },
+    "seed": 2026
+  },
+  "rgbt": {
+    "model": "Ricky06662/VisionReasoner-7B",
+    "revision": "d27f35b206b877ffacb6d0ae63c920bbd0d4a7c3",
+    "fusion": "same frozen VisionReasoner Qwen2.5-VL vision tower and merger independently encode RGB/T; corresponding native projected image tokens raw-added before single image-placeholder scatter",
+    "preprocessing": "each original-size modality independently passes the exact author pipeline: bilinear resize to 840x840 then checkpoint processor; native grids and token IDs must match",
+    "prompt": "official DETECTION_TEMPLATE; expression lower().strip('.\\\"?!')",
+    "generation": {
+      "dtype": "bfloat16",
+      "attention": "flash_attention_2",
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 2048
+    }
+  },
+  "efficiency": {
+    "method": "VisionReasoner-7B official RGB efficiency",
+    "preprocessing": "accepted VisionReasoner official resize 840x840 bilinear; use_fast=False",
+    "prompt": "official DETECTION_TEMPLATE; expression lower().strip('.\"?!')",
+    "generation": {
+      "dtype": "bfloat16",
+      "attention": "flash_attention_2",
+      "do_sample": false,
+      "max_new_tokens": 2048
+    },
+    "parsing": "official extract_bbox_points_think; first emitted native bbox only"
+  }
+}

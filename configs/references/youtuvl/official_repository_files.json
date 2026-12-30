@@ -1,0 +1,121 @@
+{
+  "repo": "tencent/Youtu-VL-4B-Instruct",
+  "revision": "8d30a0e49662a1d628a472b12df264dbcd768753",
+  "files": [
+    {
+      "rfilename": "LICENSE.txt",
+      "blobId": "85641907620872161734de3c73657431f1bd5d24",
+      "size": 1572
+    },
+    {
+      "rfilename": "__init__.py",
+      "blobId": "a0c965f41126f7c3f2a849ad67368f8325ab3992",
+      "size": 1214
+    },
+    {
+      "rfilename": "chat_template.json",
+      "blobId": "0e51fa68ac3f516ae41ee5c87bfce87f9d5ce7ae",
+      "size": 1201
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "79db61f6fa66b5f8e5285b0d5bc98d442421fd91",
+      "size": 2361
+    },
+    {
+      "rfilename": "configuration_siglip2.py",
+      "blobId": "e0e9fde183b8c8462c4c7bf406f28b78c126f93d",
+      "size": 7759
+    },
+    {
+      "rfilename": "configuration_youtu_vl.py",
+      "blobId": "572781392576ca02fb26fb15501708e5d2f55f43",
+      "size": 10697
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "644e9f752ae3351705ecbdadd7c39a3e4e6cd2fe",
+      "size": 147
+    },
+    {
+      "rfilename": "image_processing_siglip2_fast.py",
+      "blobId": "60658e308b621de02784032ca9ba7684eaa4256c",
+      "size": 15718
+    },
+    {
+      "rfilename": "model-00001-of-00003.safetensors",
+      "blobId": "81a9f8d7820e49ae40b64bb19ca89c71c3ddb374",
+      "size": 4968257712,
+      "lfs": {
+        "sha256": "107939f0c4aaf5fdc7c5d9f4ad741546e4ebaef32fcd93d36a462f1e5ea04d0b",
+        "size": 4968257712,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00002-of-00003.safetensors",
+      "blobId": "7646302777c70aca08ac3ee300a69491a5592d4c",
+      "size": 4999465960,
+      "lfs": {
+        "sha256": "f7898bdeb9c5cbc996c0a2789c7b3495c3faa179c9690cb2c01bad65b615250e",
+        "size": 4999465960,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00003-of-00003.safetensors",
+      "blobId": "c69c99fc8176c7ad66a15de7c76875fff4312795",
+      "size": 713493632,
+      "lfs": {
+        "sha256": "548ebf9f8deea536596d6dffc3fed769a60f15e414e6fb9f735a7bb7fa627340",
+        "size": 713493632,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "model.safetensors.index.json",
+      "blobId": "e9de616d907a6addcf13b1f5bc3b7c17b049a0ac",
+      "size": 85596
+    },
+    {
+      "rfilename": "modeling_siglip2.py",
+      "blobId": "415b4aa96c3155699d615f757a87dfa276880b9a",
+      "size": 68495
+    },
+    {
+      "rfilename": "modeling_youtu_vl.py",
+      "blobId": "fcdde1e4dde8455d038809cbe1b21e37c3b455a1",
+      "size": 57714
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "1fb410136048adc90851fbf9bf63b8c699e8f18b",
+      "size": 559
+    },
+    {
+      "rfilename": "processing_youtu_vl.py",
+      "blobId": "d896c20cefe30a1f9642d12530b998d3ede7d2f5",
+      "size": 8550
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "e5b39b6305d89284b04934011c68dbb26bf588ca",
+      "size": 449
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "2cd709acb89a3e469a0996ef275db0497c322552",
+      "size": 39743446,
+      "lfs": {
+        "sha256": "41998384e9cea31ab97207e2ed59fed66b5481bf0c85fd04f8c7bbd3f7648a6d",
+        "size": 39743446,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "9300afce1ae508d013b952b513d23dfeab818177",
+      "size": 400
+    }
+  ]
+}

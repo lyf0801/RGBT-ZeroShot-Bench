@@ -1,0 +1,170 @@
+{
+  "rgb": {
+    "model": {
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "8c0b3d30f3ae96f5c7f774de704bf0ada83e422a",
+      "pinned_integrity": {
+        "repo": "Qwen/Qwen3.8-27B",
+        "revision": "8c0b3d30f3ae96f5c7f774de704bf0ada83e422a"
+      },
+      "weight_names": [
+        "model-00001-of-00018.safetensors",
+        "model-00002-of-00018.safetensors",
+        "model-00003-of-00018.safetensors",
+        "model-00004-of-00018.safetensors",
+        "model-00005-of-00018.safetensors",
+        "model-00006-of-00018.safetensors",
+        "model-00007-of-00018.safetensors",
+        "model-00008-of-00018.safetensors",
+        "model-00009-of-00018.safetensors",
+        "model-00010-of-00018.safetensors",
+        "model-00011-of-00018.safetensors",
+        "model-00012-of-00018.safetensors",
+        "model-00013-of-00018.safetensors",
+        "model-00014-of-00018.safetensors",
+        "model-00015-of-00018.safetensors",
+        "model-00016-of-00018.safetensors",
+        "model-00017-of-00018.safetensors",
+        "model-00018-of-00018.safetensors"
+      ],
+      "weight_hash_check": "pinned official digests recorded; fresh weight read not requested"
+    },
+    "preprocessing": "AutoProcessor.apply_chat_template(messages, tokenize=True, return_dict=True, return_tensors=pt); native defaults; no qwen_vl_utils preliminary resize",
+    "prompt": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "prompt_source": {
+      "description": "single-target adaptation of the public Qwen REC task; units are defined in protocol/decoder",
+      "date": "2026-11-14",
+      "type": "project single-target REC adaptation"
+    },
+    "author_prompt_source": {
+      "url": "No published checkpoint-specific REC prompt or coordinate contract established",
+      "role": "background interface evidence; not the prompt used in this run"
+    },
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "output_format_policy": "JSON requested in selected task; no additional JSON-schema sentence; benchmark decoder accepts bbox_2d or bbox for all families, with flat or singleton coordinate list",
+    "coordinate_instruction_in_prompt": false,
+    "prompt_policy": "shared single-target task across Qwen families; coordinate unit is metadata/parser only, never appended to user prompt; ref_sentence expression preserved verbatim",
+    "single_box_policy": "Benchmark adapter, not an author-published multi-box reducer: exactly one box in final JSON, accepting bbox_2d or bbox as equivalent field names because the task does not mandate a key. A field may contain four numbers or a one-element list of four numbers. Multiple boxes, including identical or same-label boxes or both aliases, are invalid. No first-box, union, label selection or GT-IoU oracle. Coordinate units use the explicit family branch (2.5-VL model-input pixels;2/3-VL and3.5 normalized1000;3.8 normalized1000 benchmark convention with unverified official units), never magnitude guessing. Closed think blocks are removed; if answer tags exist require one complete answer; otherwise JSON is read from final response.",
+    "native_coordinate_system": "normalized_0_1000_original_image",
+    "precision": "native checkpoint dtype auto (BF16); no model-wide dtype cast",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 256,
+      "use_cache": true
+    },
+    "seed": 1234,
+    "attention_implementation": "sdpa",
+    "iou": "continuous xyxy float32, >=0.5 and >=0.7; invalid/multibox is miss",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "5.9.0",
+      "accelerate": "1.10.1",
+      "Pillow": "12.3.0"
+    }
+  },
+  "t": {
+    "model": {
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "8c0b3d30f3ae96f5c7f774de704bf0ada83e422a",
+      "pinned_integrity": {
+        "repo": "Qwen/Qwen3.8-27B",
+        "revision": "8c0b3d30f3ae96f5c7f774de704bf0ada83e422a"
+      },
+      "weight_names": [
+        "model-00001-of-00018.safetensors",
+        "model-00002-of-00018.safetensors",
+        "model-00003-of-00018.safetensors",
+        "model-00004-of-00018.safetensors",
+        "model-00005-of-00018.safetensors",
+        "model-00006-of-00018.safetensors",
+        "model-00007-of-00018.safetensors",
+        "model-00008-of-00018.safetensors",
+        "model-00009-of-00018.safetensors",
+        "model-00010-of-00018.safetensors",
+        "model-00011-of-00018.safetensors",
+        "model-00012-of-00018.safetensors",
+        "model-00013-of-00018.safetensors",
+        "model-00014-of-00018.safetensors",
+        "model-00015-of-00018.safetensors",
+        "model-00016-of-00018.safetensors",
+        "model-00017-of-00018.safetensors",
+        "model-00018-of-00018.safetensors"
+      ],
+      "weight_hash_check": "pinned official digests recorded; fresh weight read not requested"
+    },
+    "preprocessing": "AutoProcessor.apply_chat_template(messages, tokenize=True, return_dict=True, return_tensors=pt); native defaults; no qwen_vl_utils preliminary resize",
+    "prompt": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "prompt_source": {
+      "description": "single-target adaptation of the public Qwen REC task; units are defined in protocol/decoder",
+      "date": "2026-11-14",
+      "type": "project single-target REC adaptation"
+    },
+    "author_prompt_source": {
+      "url": "No published checkpoint-specific REC prompt or coordinate contract established",
+      "role": "background interface evidence; not the prompt used in this run"
+    },
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "output_format_policy": "JSON requested in selected task; no additional JSON-schema sentence; benchmark decoder accepts bbox_2d or bbox for all families, with flat or singleton coordinate list",
+    "coordinate_instruction_in_prompt": false,
+    "prompt_policy": "shared single-target task across Qwen families; coordinate unit is metadata/parser only, never appended to user prompt; ref_sentence expression preserved verbatim",
+    "single_box_policy": "Benchmark adapter, not an author-published multi-box reducer: exactly one box in final JSON, accepting bbox_2d or bbox as equivalent field names because the task does not mandate a key. A field may contain four numbers or a one-element list of four numbers. Multiple boxes, including identical or same-label boxes or both aliases, are invalid. No first-box, union, label selection or GT-IoU oracle. Coordinate units use the explicit family branch (2.5-VL model-input pixels;2/3-VL and3.5 normalized1000;3.8 normalized1000 benchmark convention with unverified official units), never magnitude guessing. Closed think blocks are removed; if answer tags exist require one complete answer; otherwise JSON is read from final response.",
+    "native_coordinate_system": "normalized_0_1000_original_image",
+    "precision": "native checkpoint dtype auto (BF16); no model-wide dtype cast",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 256,
+      "use_cache": true
+    },
+    "seed": 1234,
+    "attention_implementation": "sdpa",
+    "iou": "continuous xyxy float32, >=0.5 and >=0.7; invalid/multibox is miss",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "5.9.0",
+      "accelerate": "1.10.1",
+      "Pillow": "12.3.0"
+    }
+  },
+  "rgbt": {
+    "model": "Qwen/Qwen3.8-27B",
+    "revision": "8c0b3d30f3ae96f5c7f774de704bf0ada83e422a",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen complete native27block vision+merger raw A+B before language image scatter",
+    "input_policy": "original RGB / stored uint8 T channel0 repeat3; direct native default FAST AutoProcessor.apply_chat_template tokenizeTrue; no qwen_vl_utils preliminary resize",
+    "expression_policy": "verbatim expression",
+    "prompt": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "prompt_provenance": "single-target REC prompt adapted for this benchmark",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 256,
+      "use_cache": true
+    },
+    "seed": 1234,
+    "precision": "native dtype auto mixed BF16/internal FP32, unquantized original SDPA and native hybrid attention; no model-wide dtype cast",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "5.9.0",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6",
+      "accelerate": "1.10.1"
+    }
+  },
+  "efficiency": {
+    "method": "Qwen3.8-27B aligned single-target RGB REC",
+    "prompt": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "preprocessing": "AutoProcessor.apply_chat_template(messages, tokenize=True, return_dict=True, return_tensors=pt); native defaults; no qwen_vl_utils preliminary resize",
+    "precision": "native checkpoint dtype auto (BF16); no model-wide dtype cast",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 256,
+      "use_cache": true
+    },
+    "parsing": "same qwen_rec_io.decode_single_box; normalized_0_1000_original_image; multiple boxes invalid; no GT selection",
+    "batch_size": 1
+  }
+}

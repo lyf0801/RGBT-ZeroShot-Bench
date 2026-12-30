@@ -1,0 +1,61 @@
+{
+  "rgb": {
+    "model": "omlab/VLX-Seek-1.5-10B",
+    "revision": "6d1925f932ee6f0a8790b15420f403ee8f8e8f6a",
+    "input_modality": "RGB",
+    "preprocessing": "original RGB -> official processor; no external resize/padding",
+    "prompt": "official inference_hbb.py grounding prompt; see pinned source",
+    "precision": "official BF16 Flash Attention 2",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 2048,
+      "use_cache": true
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "omlab/VLX-Seek-1.5-10B",
+    "revision": "6d1925f932ee6f0a8790b15420f403ee8f8e8f6a",
+    "input_modality": "thermal",
+    "preprocessing": "original-size thermal repeat3 -> unchanged official WeDetect and VLX processors; no external resize/padding",
+    "prompt": "official inference_hbb.py grounding prompt; see pinned source",
+    "precision": "official BF16 Flash Attention 2",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 2048,
+      "use_cache": true
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "omlab/VLX-Seek-1.5-10B",
+    "revision": "6d1925f932ee6f0a8790b15420f403ee8f8e8f6a",
+    "input_modality": "RGB-T",
+    "fusion": "same frozen weights separately encode RGB and original uint8 T channel0 repeated to 3 channels; raw elementwise A+B at all native visual branches",
+    "prompt": "official VLX-Seek grounding_single template; proposal generation is image-only",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 2048,
+      "use_cache": true
+    },
+    "preprocessing": "original RGB and repeated-channel T each enter unchanged WeDetect/VLX processors",
+    "iou": "float32 continuous xyxy; Acc@0.5 and Acc@0.7"
+  },
+  "efficiency": {
+    "method": "VLX-Seek-1.5-10B + WeDetect-Uni accepted RGB efficiency",
+    "preprocessing": "accepted RGB path: original RGB, native VLX processor; WeDetect-Uni proposal preprocessing unchanged",
+    "prompt": "pinned official VLX-Seek inference_hbb.py grounding prompt",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 2048,
+      "use_cache": true,
+      "dtype": "bfloat16",
+      "attention": "flash_attention_2"
+    },
+    "parsing": "native final result_bbox_list; first valid native box; no GT selection"
+  }
+}

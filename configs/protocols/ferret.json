@@ -1,0 +1,108 @@
+{
+  "rgb": {
+    "model": "Ferret-13B official delta + Vicuna-v1.3",
+    "input_modality": "RGB",
+    "input_size": [
+      336,
+      336
+    ],
+    "precision": "FP16; no quantization",
+    "preprocessing": "official CLIPImageProcessor_GIT resize [336,336]; no center crop",
+    "prompt": "What is the location of {phrase_without_commas} in the image?",
+    "generation": {
+      "do_sample": true,
+      "temperature": 0.001,
+      "top_p": null,
+      "num_beams": 1,
+      "max_new_tokens": 1024
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "Ferret-13B official delta + Vicuna-v1.3",
+    "input_modality": "T",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "input_size": [
+      336,
+      336
+    ],
+    "precision": "FP16; no quantization",
+    "preprocessing": "official CLIPImageProcessor_GIT resize [336,336]; no center crop",
+    "prompt": "What is the location of {phrase_without_commas} in the image?",
+    "generation": {
+      "do_sample": true,
+      "temperature": 0.001,
+      "top_p": null,
+      "num_beams": 1,
+      "max_new_tokens": 1024
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "method": "Ferret-13B RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "sum second encode_images tuple member after same CLIP336 and mm_projector; before language image-token insertion; no region masks",
+    "precision": "FP16 original native loader, no quantization",
+    "preprocessing": "original registered pair; native CLIPImageProcessor_GIT independently resizes to336 square without crop/padding",
+    "generation": {
+      "do_sample": true,
+      "temperature": 0.001,
+      "top_p": null,
+      "num_beams": 1,
+      "max_new_tokens": 1024,
+      "use_cache": true,
+      "seed": "original sample index"
+    },
+    "seed": 20261115,
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.28.0.dev0",
+      "accelerate": "0.21.0"
+    }
+  },
+  "efficiency": {
+    "method": "Ferret-13B",
+    "accepted_inference_protocol": {
+      "model": "Ferret-13B official delta + Vicuna-v1.3",
+      "source_commit": "25985c2c4f24b12bc917bd94ec8c879a89176644",
+      "merge_provenance": {
+        "source_commit": "25985c2c4f24b12bc917bd94ec8c879a89176644",
+        "base": {
+          "repo": "lmsys/vicuna-13b-v1.3",
+          "revision": "6566e9cb1787585d1147dcf4f9bc48f29e1328d2"
+        },
+        "delta": {
+          "url": "https://docs-assets.developer.apple.com/ml-research/models/ferret/ferret-13b/ferret-13b-delta.zip",
+          "size": 21327830699,
+          "etag": "\"e219b997f01aa34cc8b44e94a711ca78-2034\"",
+          "verification": "HTTPS official Apple URL; ZIP CRC32 all members; local SHA256 (not publisher SHA256)"
+        },
+        "merge": "unmodified official ferret.model.apply_delta.apply_delta; FP16 addition",
+        "original_vision_tower": "openai/clip-vit-large-patch14-336",
+        "local_vision_tower": "checkpoints/clip-vit-large-patch14-336"
+      },
+      "input_modality": "RGB",
+      "input_size": [
+        336,
+        336
+      ],
+      "precision": "FP16; no quantization",
+      "preprocessing": "official CLIPImageProcessor_GIT resize [336,336]; no center crop",
+      "prompt": "What is the location of {phrase_without_commas} in the image?",
+      "conversation": "ferret_v1",
+      "generation": {
+        "do_sample": true,
+        "temperature": 0.001,
+        "top_p": null,
+        "num_beams": 1,
+        "max_new_tokens": 1024
+      },
+      "seed_policy": "torch.manual_seed(sample_index) before each generation",
+      "box_policy": "first parsed box; official int(0-1000 coordinate * original size / 1000); no GT selection",
+      "invalid_policy": "count as miss; no resampling",
+      "limit": null,
+      "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+    },
+    "batch_size": 1
+  }
+}

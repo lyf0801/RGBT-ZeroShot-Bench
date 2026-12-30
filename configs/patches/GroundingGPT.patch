@@ -1,0 +1,28 @@
+diff --git a/lego/LEGO.py b/lego/LEGO.py
+index 7dfed0a..ce69b0f 100644
+--- a/lego/LEGO.py
++++ b/lego/LEGO.py
+@@ -1,4 +1,5 @@
+ from typing import List, Optional, Tuple, Union
++import os
+ import torch
+ import torch.nn as nn
+ from torch.nn import CrossEntropyLoss
+@@ -48,7 +49,9 @@ class LEGOLlamaModel(LlamaModel):
+                 layer.intermediate = None    
+ 
+             self.audio_encoder,self.audio_hidden_size = imagebind_model.imagebind_huge()
+-            self.audio_encoder.load_state_dict(torch.load("{}/imagebind_huge.pth".format('/ckpt/imagebind')))
++            self.audio_encoder.load_state_dict(torch.load(
++                os.environ.get('GROUNDINGGPT_IMAGEBIND_CHECKPOINT', '/ckpt/imagebind/imagebind_huge.pth'),
++                map_location='cpu'))
+ 
+             self.audio_Qformer,self.audio_query_tokens = self.init_video_Qformer(num_query_token = config.sound_token_len, vision_width=1024, num_hidden_layers =2)
+             self.audio_Qformer.cls = None
+@@ -749,4 +752,4 @@ class LEGOLlamaForCausalLM(LlamaForCausalLM):
+         self.model.config.sound_end_token = sound_end_token
+ 
+ AutoConfig.register("LEGO", LEGOConfig)
+-AutoModelForCausalLM.register(LEGOConfig, LEGOLlamaForCausalLM)
+\ No newline at end of file
++AutoModelForCausalLM.register(LEGOConfig, LEGOLlamaForCausalLM)

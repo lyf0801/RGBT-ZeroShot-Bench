@@ -1,0 +1,140 @@
+{
+  "rgb": {
+    "expression_policy": "verbatim",
+    "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+    "model_key": "deepeyes",
+    "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+    "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+    "spec": {
+      "coordinates": "xyxy processed-image pixels; benchmark adaptation of the Qwen2.5-VL framework; not DeepEyes-published REC contract",
+      "generation": {
+        "do_sample": false,
+        "max_new_tokens": 1024,
+        "num_beams": 1,
+        "use_cache": true
+      },
+      "repo": "ChenShawn/DeepEyes-7B",
+      "revision": "3b31e4b342592d14cb12bb8434a6ea55e9cd78c8"
+    },
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "versions": {
+      "Pillow": "12.3.0",
+      "torch": "2.8.0",
+      "transformers": "4.51.3"
+    }
+  },
+  "t": {
+    "expression_policy": "verbatim",
+    "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+    "model_key": "deepeyes",
+    "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+    "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+    "spec": {
+      "coordinates": "xyxy processed-image pixels; benchmark adaptation of the Qwen2.5-VL framework; not DeepEyes-published REC contract",
+      "generation": {
+        "do_sample": false,
+        "max_new_tokens": 1024,
+        "num_beams": 1,
+        "use_cache": true
+      },
+      "repo": "ChenShawn/DeepEyes-7B",
+      "revision": "3b31e4b342592d14cb12bb8434a6ea55e9cd78c8"
+    },
+    "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+    "versions": {
+      "Pillow": "12.3.0",
+      "torch": "2.8.0",
+      "transformers": "4.51.3"
+    }
+  },
+  "rgbt": {
+    "method": "DeepEyes-7B latest project unified REC RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen native Qwen2.5-VL visual tower and patch merger encode RGB/T separately; raw corresponding merged visual-token sum before native language image-slot insertion",
+    "revision": "3b31e4b342592d14cb12bb8434a6ea55e9cd78c8",
+    "precision": "native BF16 auto model with FlashAttention2; no quantization or offload",
+    "preprocessing": "original paired geometry; independent unchanged native AutoProcessor(use_fast=False); no external resize or patch utility",
+    "generation": {
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "seed": 2026,
+    "runtime_versions": {
+      "torch": {
+        "version": "2.8.0+cu128",
+        "file": ".venvs/egm/lib/python3.12/site-packages/torch/__init__.py"
+      },
+      "torchvision": {
+        "version": "0.23.0+cu128",
+        "file": ".venvs/egm/lib/python3.12/site-packages/torchvision/__init__.py"
+      },
+      "transformers": {
+        "version": "4.51.3",
+        "file": ".venvs/deepeyes_zenith/runtime/transformers/__init__.py"
+      },
+      "numpy": {
+        "version": "2.2.6",
+        "file": ".venvs/egm/lib/python3.12/site-packages/numpy/__init__.py"
+      },
+      "PIL": {
+        "version": "12.3.0",
+        "file": ".venvs/egm/lib/python3.12/site-packages/PIL/__init__.py"
+      },
+      "flash_attn": {
+        "version": "2.8.3.post2",
+        "file": ".venvs/regionreasoner_zenith/runtime/flash_attn/__init__.py"
+      },
+      "transformers.models.qwen2_5_vl.modeling_qwen2_5_vl": {
+        "version": null,
+        "file": ".venvs/deepeyes_zenith/runtime/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py"
+      },
+      "transformers.models.qwen2_5_vl.processing_qwen2_5_vl": {
+        "version": null,
+        "file": ".venvs/deepeyes_zenith/runtime/transformers/models/qwen2_5_vl/processing_qwen2_5_vl.py"
+      },
+      "transformers.models.qwen2_vl.image_processing_qwen2_vl": {
+        "version": null,
+        "file": ".venvs/deepeyes_zenith/runtime/transformers/models/qwen2_vl/image_processing_qwen2_vl.py"
+      }
+    }
+  },
+  "efficiency": {
+    "method": "DeepEyes-7B",
+    "accepted_inference_protocol": {
+      "checkpoint_integrity_note": "Pinned existing integrity manifest; this evaluator checks presence, not a fresh weight checksum scan",
+      "datasets": [
+        "rgbtvg_flir",
+        "rgbtvg_m3fd",
+        "rgbtvg_mfad"
+      ],
+      "expression_policy": "verbatim",
+      "input_policy": "original RGB or stored uint8 thermal first channel repeated3; original spatial size; official native preprocessor only",
+      "limit": null,
+      "modality": "RGB",
+      "model_key": "deepeyes",
+      "seed": "sha256([2026,model,dataset,split,index,verbatim_caption])[:4] big endian",
+      "single_box_policy": "exactly one valid FINAL box; otherwise miss; no union/no GT selection",
+      "spec": {
+        "coordinates": "xyxy processed-image pixels; benchmark adaptation of the Qwen2.5-VL framework; not DeepEyes-published REC contract",
+        "generation": {
+          "do_sample": false,
+          "max_new_tokens": 1024,
+          "num_beams": 1,
+          "use_cache": true
+        },
+        "repo": "ChenShawn/DeepEyes-7B",
+        "revision": "3b31e4b342592d14cb12bb8434a6ea55e9cd78c8"
+      },
+      "task_template": "Locate the object that matches the description \"{ref_sentence}\" in the image. Report bbox coordinates in JSON format.",
+      "version": "single-image-rec-v1",
+      "versions": {
+        "Pillow": "12.3.0",
+        "torch": "2.8.0",
+        "transformers": "4.51.3"
+      }
+    },
+    "batch_size": 1
+  }
+}

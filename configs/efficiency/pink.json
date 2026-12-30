@@ -1,0 +1,172 @@
+{
+  "model": "SY-Xuan/Pink_RefCOCO",
+  "checkpoint_integrity": {
+    "repo": "SY-Xuan/Pink_RefCOCO",
+    "revision": "e4b2335acebcf609dfc5f5c0466dc5850486b9d5",
+    "sha256": {
+      "saved_parameters.pth": "beeda789b9bba59b8b7d521b1852870a45cea24cffef19d5e6c4ebd3ca6cbe16",
+      "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    "selected_files": null
+  },
+  "base_integrity": {
+    "repo": "NousResearch/Llama-2-7b-chat-hf",
+    "revision": "351844e75ed0bcbbe3f10671b3c808d2b83894ee",
+    "sha256": {
+      "model-00001-of-00002.safetensors": "66dec18c9f1705b9387d62f8485f4e7d871ca388718786737ed3c72dbfaac9fb",
+      "model-00002-of-00002.safetensors": "0fd6895090da1b2ccffdb93964847709a3b31e6b69fe7dc5a480dce37c811b1d"
+    },
+    "selected_files": [
+      "config.json",
+      "model.safetensors.index.json",
+      "model-00001-of-00002.safetensors",
+      "model-00002-of-00002.safetensors"
+    ]
+  },
+  "official_base_sha256": {
+    "model-00001-of-00002.safetensors": "66dec18c9f1705b9387d62f8485f4e7d871ca388718786737ed3c72dbfaac9fb",
+    "model-00002-of-00002.safetensors": "0fd6895090da1b2ccffdb93964847709a3b31e6b69fe7dc5a480dce37c811b1d"
+  },
+  "official_code_revision": "93a8048990348cb22a57ce48cf47a7c343b61d96",
+  "source_sha256": {
+    "pink/__init__.py": "41492a08150f5eeb953577f43d255f79e03a0e44ead7331aba36f1b71f00ce1f",
+    "pink/constants.py": "6eae82e2820036ac13b6de46eec8c951d4652f24dafbfbab38730937b541994e",
+    "pink/conversation.py": "836def294fda83a535527047e4af04edd8bc19723e02c9313bc10969b9c7504e",
+    "pink/datasets/AOKVQA.py": "522e34959edd66e35968a6d85bc281a184aaa9218a4c2759e88cf429f3a0e921",
+    "pink/datasets/BaseDataset.py": "62e6192c412f3fd6bdfdeb8fa8c0f5658ed69c328d06f0ad01b99addb328dc79",
+    "pink/datasets/COCOCaption.py": "8fba3d5a0ccaf00045d2ae7f13d26078a00e3abb768269a16c036f4e71d1331c",
+    "pink/datasets/FlickrCaption.py": "12ba0363a8264e61c190dc82ff960c05540c3e41ecfdb88a7432dac2da48b2a8",
+    "pink/datasets/FlickrEntity.py": "5e42419683278d63217c043d6cbdc57a629e31b5916d8a85b10ee4f834bce387",
+    "pink/datasets/GQA.py": "58218703a7465f241cfd8b30d868dbc8ee5d1bad6a69881cf58e5d36ae9317ba",
+    "pink/datasets/LLaVA.py": "c8760a0a8aaf6713ece9872c197ef0219998799a6853f2fcce7698d1a05153a4",
+    "pink/datasets/LLaVACaption.py": "4bcd832ad829794a7b19190bee2d519aecdb505b0a07a6d650f8564f7aea5ae1",
+    "pink/datasets/OKVQA.py": "cafc44e719629226b7c51067def20d24c3bba5ca07e5e380fffffba3bcf81818",
+    "pink/datasets/Object365.py": "850ffba3eac4a4dd2647f7ae2123126a2fff7b2cc628e3ed399ab9994c531148",
+    "pink/datasets/PointingVQALocal.py": "2c754ff0152af11b6e67e0aafa9a218da694f30f65cdc5c6d08d9905b3d9554b",
+    "pink/datasets/PointingVQALookTwice.py": "2223074d96185241cb856620aee2762c17173a9a46e60a363654338110f64280",
+    "pink/datasets/PretrainCaption.py": "956daa26259ebf9c5864187c657468570100d60ab5eb8efecda13cd8a1c19d8b",
+    "pink/datasets/ProbMergeDataset.py": "5d89428e9f3a141c825266ec0fb486528c890085476179c35a8df4fe8316df6b",
+    "pink/datasets/Templates.py": "31b3bd124c4cfc5178a7b98ff17f66de1cc529b0380a07281111344868bced5e",
+    "pink/datasets/V7WGrounding.py": "ffaf78c9a81a494678e0608ad64206bb61e1ffd821540f0c5653456070d0a455",
+    "pink/datasets/VQAv2.py": "65f59c4e03231b1d24d0d963a1d74415d0cb30ec4c577e886deaf6b61a37e71d",
+    "pink/datasets/VSR.py": "e5458b012ecc03b9be366ce1754d5a64f9761c93ec1e87cb6329be594426c37d",
+    "pink/datasets/VisualGenome.py": "701002ed25e06a6599b35bcf7f33a1eb522149bfbef4824c6c5a04394b6ad723",
+    "pink/datasets/VisualGrounding.py": "235204e4bff4d86c9c371800374e9f5af384a3303bea46cbdfafafbe709c2347",
+    "pink/datasets/__init__.py": "9af12bb40f99c9b00c564a2bdaf3d07ec0ba2f7fa1a8930ffd4da17facbfeb3d",
+    "pink/eval/eval_gqa.py": "b23b7aee6cbff313c17bd666b090844f360fc8ed345c2a3cfeae560bc6ce6e84",
+    "pink/eval/eval_pointingvqa_local.py": "850c804fd4bd7d758224483b39bc810dacc7e95af803b316d931809fe3fa1ba2",
+    "pink/eval/eval_pointingvqa_looktwice.py": "90eab1423927b0bf7504abe691d90b4dab43390e2a2b7cf289f4eef506e93b67",
+    "pink/eval/eval_v7wgrounding.py": "1076c8b5e8bb9b5ac8f91c844362b52254ae82e16872749b2993c1ad15d756ac",
+    "pink/eval/eval_vg.py": "17ffa3293b87185cddbcebaf05f68f8fc7bdf6567a8ef23beb884b98acc77436",
+    "pink/eval/eval_vqav2.py": "e73fc4763a289c6116fcca1eff6c049f13e15b754309a9673f75ba77605363a4",
+    "pink/eval/model_gqa.py": "817b22e960743aac123f6655d0df6016d3808aaa5c0abbff42196152b1303038",
+    "pink/eval/model_iconqa.py": "1d9617856196f2ae6fcb4a89be7e3d1f686e31025e43ab85799bbe7668364feb",
+    "pink/eval/model_object365.py": "00606c14b766d6bf2d230a8a488d31adef5a4612579c4b7e4f79d9777767ea2a",
+    "pink/eval/model_okvqa.py": "e7a05b22c7de8addef29494c3db934a0d9698095191ab04dcbe586f6bff03d37",
+    "pink/eval/model_pointingvqa_local.py": "9d2d0ee157f1c10f11926f24631dc115b469439058e8e1c0eb98fe23ab30e3c5",
+    "pink/eval/model_pointingvqa_looktwice.py": "31c17283747caddaefb7118413adab41281822335333191fda2d2b994678df28",
+    "pink/eval/model_seed.py": "716ac548f5ed748ca003f022452254a5877e681f70738c1fd6f75ced07bdbfd2",
+    "pink/eval/model_v7wgrounding.py": "22acabb6fa6870385287d8f36c0805805ac95f5417bb643806d336679758e5af",
+    "pink/eval/model_vg_base_batch.py": "2b0ac7a1f7b2433cf454c67d9d8af8ec635f4f34c8059030776a5f9576c3a1f7",
+    "pink/eval/model_vqav2.py": "1fb28901960808929e25b7f24a26b2c0084aa1a0050c478da8e03e9520263f2d",
+    "pink/eval/model_vsr.py": "c0a3973c7f4b43c83cc1244a5e643da3f2dbf962e97078ccd7de602b689c29e8",
+    "pink/eval/object365_filter.py": "8041fef3a833489df7e79872d08d3f8dbd4a6f3d200e23fda3b760d7d162a7a0",
+    "pink/eval/vqa_tools/vqa.py": "c73303e8f414918489d2e84f242d7755a3e6d067d1001aeaf004d60005426dd8",
+    "pink/eval/vqa_tools/vqa_eval.py": "adc1ce7aad5643bf2caf6d94e92fa030f8efe138800a4a96d9b501654ba677e6",
+    "pink/eval/vqa_tools/vqa_result.py": "21797cbb3b44c4ca947da79e20b439c2d6f3f3706e712dc0254ac6d371fa61ec",
+    "pink/model/__init__.py": "ff2d9948c7a9c84d1b6063a9d67ac5510020526c4a359ef64a2b4dae67b67568",
+    "pink/model/adapter.py": "49e5a46a3cfd5ea136a997408f523dc234900702bf5b4bf4ee72a488f1df6a63",
+    "pink/model/eva_vit.py": "6471efac3c9230cf8f760c6d2ad2a48d544d762da5c52bafde933cea0254a314",
+    "pink/model/pink.py": "3dada0c279e6c1bf83889a5f5f5d7a04eff3ce68a476f8dff56bea28a2344916",
+    "pink/model/utils.py": "36dd98f8d99f8f7435bf00414c671cc7381496e7f4450b8e6354bdb4773606a9",
+    "pink/train/pink_trainer.py": "92abd3a30192b6297b808df20f9cf9c54c5743c2fea1af29ac372e7e46bf3d67",
+    "pink/train/train.py": "00b874d90a9967ae62a88fb99eea931cf65cde0e60fa5c1c1de65211204cecf6"
+  },
+  "parser_sha256": "f493bed559201f160b466685c9d4d409e5c41e68ce247886b9a025101997bda3",
+  "runtime_loader_sha256": "10ca28fdb6b804467a460321548ca5daed628cd562a3d17a8ac881aab99daa48",
+  "checkpoint_configuration_sha256": {
+    "config.json": "08619d8cab0a725b7901181e77746b78ce3bc3fe8067b40de4af0a951da58b5d",
+    "generation_config.json": "79a1d283116e810657cd49a584c8e19010b954d1f42a504c26ced393e512b74c",
+    "tokenizer_config.json": "973a2a03ea21066122e967d11b9c27e7801c6082ff6a65a23b52ac8274096e81"
+  },
+  "runtime_versions": {
+    "torch": "2.3.1+cu121",
+    "torchvision": "0.18.1",
+    "transformers": "4.38.2",
+    "accelerate": "0.27.2",
+    "sentencepiece": "0.2.0"
+  },
+  "vision_integrity": {
+    "repo": "openai/clip-vit-large-patch14",
+    "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "sha256": {
+      "pytorch_model.bin": "f1a17cdbe0f36fec524f5cafb1c261ea3bbbc13e346e0f74fc9eb0460dedd0d3"
+    },
+    "selected_files": [
+      "config.json",
+      "preprocessor_config.json",
+      "pytorch_model.bin"
+    ]
+  },
+  "rgb_only": true,
+  "target_dataset_training": false,
+  "record_limit": null,
+  "preprocessing": "official BaseDataset._construct_transforms: square224 BICUBIC; CLIP normalization; no padding",
+  "precision": "official REC: FP16 LLM/lm_head; CLIP/projector/adapters retain official load dtype; no quantization",
+  "prompt": "official random.choice(VisualGrounding) and llamav2; seeded per split; unused grounding-caption random draw retained",
+  "seed": 0,
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "temperature": 0.7,
+    "max_new_tokens": 1024
+  },
+  "parsing": "official eval_vg regex: exactly four matches of digit dot three decimals; scale x/y by original width/height",
+  "metric": "benchmark float32 IoU >=0.5/0.7, invalid counts as miss; differs from official Pink inclusive-pixel IoU and strict >0.5",
+  "datasets": [
+    "rgbtvg_flir",
+    "rgbtvg_m3fd",
+    "rgbtvg_mfad"
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test",
+    "testA",
+    "testB",
+    "testC"
+  ],
+  "annotations": {
+    "rgbtvg_flir": {
+      "train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+      "val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+      "test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+      "testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+      "testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+      "testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e"
+    },
+    "rgbtvg_m3fd": {
+      "train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+      "val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+      "test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+      "testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+      "testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+      "testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19"
+    },
+    "rgbtvg_mfad": {
+      "train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+      "val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+      "test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+      "testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+      "testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+      "testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+    }
+  },
+  "versions": {
+    "torch": "2.3.1+cu121",
+    "torchvision": "0.18.1",
+    "transformers": "4.38.2",
+    "Pillow": "12.0.0",
+    "huggingface-hub": "0.23.5"
+  }
+}

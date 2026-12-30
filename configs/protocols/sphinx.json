@@ -1,0 +1,54 @@
+{
+  "rgb": {
+    "model": "SPHINX-v2-1k",
+    "input_modality": "RGB only",
+    "input_size": "official padded_resize 448x448; five views inside llama_ens5",
+    "precision": "official BF16; no quantization",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {}.",
+    "generation": {
+      "max_gen_len": 30,
+      "temperature": 0.1,
+      "top_p": 0.75,
+      "seed": 1
+    },
+    "iou": "float32 xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "SPHINX-v2-1k",
+    "input_modality": "T only; original uint8 first thermal channel repeated3; lossless original-size PNG",
+    "input_size": "official padded_resize 448x448; five views inside llama_ens5",
+    "precision": "official BF16; no quantization",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {}.",
+    "generation": {
+      "max_gen_len": 30,
+      "temperature": 0.1,
+      "top_p": 0.75,
+      "seed": 1
+    },
+    "iou": "float32 xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "SPHINX-v2-1k",
+    "fusion": "same frozen checkpoint; independently run full five-view QFormer/CLIP/ConvNeXt-XXL/DINOv2; native qformer_proj/visual_proj and native feature concat; add corresponding projected view token features before native image boundary tokens and Llama",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {}.",
+    "generation": {
+      "max_gen_len": 30,
+      "temperature": 0.1,
+      "top_p": 0.75,
+      "seed": 1
+    },
+    "precision": "official BF16; no quantization"
+  },
+  "efficiency": {
+    "method": "SPHINX-v2-1k official RGB REC efficiency",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {}.",
+    "preprocessing": "official padded_resize 448x448; five views inside llama_ens5",
+    "precision": "official BF16; no quantization",
+    "generation": {
+      "max_gen_len": 30,
+      "temperature": 0.1,
+      "top_p": 0.75,
+      "seed": 1
+    }
+  }
+}

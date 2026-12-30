@@ -1,0 +1,155 @@
+{
+  "model": "mtgv/Lenna-7B",
+  "revision": "94be18f4f00d07877e615bcd9a932ca8189f4f76",
+  "checkpoint_integrity": {
+    "repo": "mtgv/Lenna-7B",
+    "revision": "94be18f4f00d07877e615bcd9a932ca8189f4f76",
+    "sha256": {
+      "attn_weight.pt": "a597cf58f63cac0aceff8d2231f04fb98d5ae1b43b55777716d3b25f35ffef7f",
+      "pytorch_model-00001-of-00003.bin": "bd0fe0ced57da3a6422d7f4591b2af957e9409128d8335bf5f6ac7ffa2834dc1",
+      "pytorch_model-00002-of-00003.bin": "c1da83206d5a19f2469959ee78067f9c2d13b228e483644a401d1788a1ae625c",
+      "pytorch_model-00003-of-00003.bin": "106c1966ea1daf0769844f6e7a7678df3f6b147344568add369519bbafcf432f",
+      "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    "metadata_git_blob_sha1": {
+      "added_tokens.json": "8bcc1930d6b3f2a7d9a0d905efd983a85374c759",
+      "config.json": "d66a2e508a0ec1beb533df47da19da1adf4910e0",
+      "generation_config.json": "9a5df3993e5de29f4ffb0416f3f869be43b7771e",
+      "pytorch_model.bin.index.json": "5cb58d0dc4c27d2897ddada0c6c921dc236b405d",
+      "special_tokens_map.json": "f928b2409a393d47ce0d9fe519f17e048a471eca",
+      "tokenizer_config.json": "5410e42d470550c1292a32f630a49b0285ff6432"
+    }
+  },
+  "input_modality": "RGB",
+  "source_commit": "e4542da468d02dc5944aa9d87e260d7c55b2e57c",
+  "preprocessing": "unchanged official chat.py CLIP224 + MMDet Resize(scale=(800,1333),keep_ratio=True); original RGB input; no external224",
+  "prompt": "official llava_v1 conversation: Please detect the {original expression} in this image.",
+  "output": "native detection xyxy original pixels, select highest native score, retain all candidates; no GT selection",
+  "visualization_threshold": "official .3 is visualization only; no score threshold for top1 grounding evaluation",
+  "precision": "FP32 per official chat.py; no quantization/autocast",
+  "generation": {
+    "max_new_tokens": 512,
+    "num_beams": 1,
+    "do_sample": false,
+    "use_cache": false
+  },
+  "invalid_policy": "missing or multiple DET tokens, missing/nonfinite/degenerate/out-of-range native box count as miss",
+  "runtime_versions": {
+    "torch": "1.13.1+cu117",
+    "transformers": "4.31.0",
+    "mmcv": "2.1.0",
+    "mmdet": "3.2.0",
+    "mmengine": "0.10.5"
+  },
+  "auxiliary_checkpoints": {
+    "clip": {
+      "repo": "openai/clip-vit-large-patch14",
+      "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+      "sha256": {
+        "pytorch_model.bin": "f1a17cdbe0f36fec524f5cafb1c261ea3bbbc13e346e0f74fc9eb0460dedd0d3"
+      },
+      "selected_files": [
+        "config.json",
+        "preprocessor_config.json",
+        "pytorch_model.bin"
+      ]
+    },
+    "bert": {
+      "repo": "google-bert/bert-base-uncased",
+      "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+      "weight_source": "../GLIP_baseline/checkpoints/bert-base-uncased/pytorch_model.bin",
+      "config_tokenizer_source": "downloaded from official Hugging Face repository",
+      "files": {
+        "config.json": {
+          "bytes": 570,
+          "sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20"
+        },
+        "tokenizer_config.json": {
+          "bytes": 48,
+          "sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10"
+        },
+        "tokenizer.json": {
+          "bytes": 466062,
+          "sha256": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98"
+        },
+        "vocab.txt": {
+          "bytes": 231508,
+          "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+        },
+        "pytorch_model.bin": {
+          "bytes": 440473133,
+          "sha256": "097417381d6c7230bd9e3557456d726de6e83245ec8b24f529f60198a67b203a"
+        }
+      },
+      "official_weight_sha256_verified": true
+    }
+  },
+  "official_source_sha256": {
+    "chat.py": "05d083b4ac44faea4104c4c3ad00f1c5d8bb47a119049175a6f02f8e660b056a",
+    "model/Lenna.py": "2a2cfefb38ad4e142ad25b8b4fc7f654f3f37b38e3a273424d8f338c9690f34d",
+    "model/grounding_dino/build_gdino_mmdet.py": "e306a36bd423e52f8eaff316c4e4e36948fbca12a305891e89b6e6aac7f8cc71",
+    "model/grounding_dino/grounding_dino.py": "328aff779e4304025972d8910dc21ae40b4c987b7e173b48d0bad00025a92218",
+    "model/grounding_dino/grounding_dino_head.py": "62129ed7141a736ffeaba4cac3b0188825c4f6d9155c42f985d9b48f35bbf4a2",
+    "model/llava/__init__.py": "52508db720555fae39081e92e8b7f26244df4153b5f3f6bc7bd4a647b7071310",
+    "model/llava/constants.py": "2c5a8a659b3c5c1c70360808ae901511db67da8fbe331e1329cd754f6f3a0879",
+    "model/llava/conversation.py": "82d38a918abb26d4ef43d83bddf19be7ccc5de50f8234488acd8404ef82d24fe",
+    "model/llava/mm_utils.py": "16b60e77f513b87145b82b9c07dc1b4e2c61b4f57ebfa34443d6f03251244b93",
+    "model/llava/model/__init__.py": "2efaf816f12025ff64a40cfe75b5d6634f6910baf2241fc1661c58c09c314b07",
+    "model/llava/model/apply_delta.py": "d201cda01bd8d873c65b87091709f024bb2c04b083383e83ad79b99d4bb15b15",
+    "model/llava/model/builder.py": "3febb4f3f25b783a663120eec6261d309d3d87c3f72fcf1b24bb2dc1fe4f5dc1",
+    "model/llava/model/consolidate.py": "cc3fcd5ec4d183611231976fa16426291ec651973fa6743f99eac2c9a52dd4a3",
+    "model/llava/model/language_model/llava_llama.py": "621416f28a44c2fb4b096e5596d35370af8b138d644295ab58748123f34e1f2c",
+    "model/llava/model/language_model/llava_mpt.py": "b43a44bad3876f6513b14be637d287dcf4023f9ae53f9bb6b2c92c01d8e78efb",
+    "model/llava/model/language_model/mpt/adapt_tokenizer.py": "54dde02b76dee66eca6461768eaaf1a665794528cce8c215567a36bfabb6296f",
+    "model/llava/model/language_model/mpt/attention.py": "3726f5c8689e711b7b0775d47f283acbfb4bbd63273ed85189b2faf9cc07ace0",
+    "model/llava/model/language_model/mpt/blocks.py": "069c4fb8755333ccc0f4fa5005bd3406d25d10f9440e543fa8e21d3e87f0941d",
+    "model/llava/model/language_model/mpt/configuration_mpt.py": "079b130bc2fdb78fec0615076366da5408c00f81aab60167245afe2b2f102456",
+    "model/llava/model/language_model/mpt/custom_embedding.py": "6bf41b019618a80354d3f2126a7d9eae45a326219c8ca25a487808c6d8c68fa2",
+    "model/llava/model/language_model/mpt/flash_attn_triton.py": "ccf6df1769c9ca5cd23bfbb4b255f11589aff579c09c35a1ebe43ad7340c609c",
+    "model/llava/model/language_model/mpt/hf_prefixlm_converter.py": "26aca4d2b638f47a20326855ebc6eee15a85d9945e48c24bc43a3647eaa91890",
+    "model/llava/model/language_model/mpt/meta_init_context.py": "6a3a95b61114b9336ab47774794b58b4c6f786f08678e58f81b20100f488f1ca",
+    "model/llava/model/language_model/mpt/modeling_mpt.py": "9a9ec7a2a302f27172305a764c5dec6256671f493aed7c68336b47706bcc6130",
+    "model/llava/model/language_model/mpt/norm.py": "fafd512850ab45e78879e99fa81ba621bf188d5a35735fc3e2ab47b629f38f2b",
+    "model/llava/model/language_model/mpt/param_init_fns.py": "e6d9620a3240cbe5ecabcd2f127ed458a2a244e405cc9c6490d6e71757468aa9",
+    "model/llava/model/llava_arch.py": "a5f230cfafad086b152edd9d85135022f0f4031c115853866560babb0be16805",
+    "model/llava/model/make_delta.py": "cfbbb768d80529bce56d1e90bb1478badf2cff8da6011e525b350c0297f39c7f",
+    "model/llava/model/multimodal_encoder/builder.py": "bbe462c71d11762ec0345b34c3366eb8a0f7cd2767c54e1807b925674335c3e9",
+    "model/llava/model/multimodal_encoder/clip_encoder.py": "88c25d9a4fff65885e664e71f5e1a25b0441b044221379ea704d28e8889e2cd0",
+    "model/llava/model/utils.py": "15382d31ca8a03437f9f8de573e9b733fdccfa08184d1c0d9ad5a89286a88e3a",
+    "model/llava/train/llama_flash_attn_monkey_patch.py": "68093056bd06546a89b1881eb2c4c512c6db8005589d12c200a646f82afc4e02",
+    "model/llava/train/llava_trainer.py": "a0a19582c3210d621357842a4534fc974d7724484cc7cafa1aaae724f59da014",
+    "model/llava/train/train.py": "6fa98b6cb404e633e9fbc1436ba9f897a5ccd7af415076941243d16048231898",
+    "model/llava/train/train_mem.py": "5868b3b6f6207bbf1a342b270fea5bd9249fe9662c6fb336e8cb3d33f8f3b770",
+    "model/llava/utils.py": "97e0455f4f2c78f3ad54714f9d0340d4ed63227b8fa90c9a001bb52f61019bab",
+    "utils/conversation.py": "d06243aa4a1765400ec6d13c4e975b897f164ceeec7a9daded555dca158ef693",
+    "utils/create_test_annfile_mmdet.py": "cda2a8de7a15855e09bc5d20c94712a03a81b0c6ae03eb66e490fbd5483542bc",
+    "utils/utils.py": "ab14b4b6a0fabb6dffe9c1c201f321d19edf081957c5a217884edcfe0be78f1b"
+  },
+  "evaluator_sha256": "5d79216f76e30dea7bc51e2cb9a1748341d9ef58688e0d5b561f4fc9370f7f45",
+  "runtime_sha256": "14ba78e5c2217ae2a68bc07434ccffa9c04a99dc8f4202f855e95eb4eaef190f",
+  "annotations": {
+    "rgbtvg_flir/train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+    "rgbtvg_flir/val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+    "rgbtvg_flir/test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+    "rgbtvg_flir/testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+    "rgbtvg_flir/testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+    "rgbtvg_flir/testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e",
+    "rgbtvg_m3fd/train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+    "rgbtvg_m3fd/val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+    "rgbtvg_m3fd/test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+    "rgbtvg_m3fd/testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+    "rgbtvg_m3fd/testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+    "rgbtvg_m3fd/testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19",
+    "rgbtvg_mfad/train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+    "rgbtvg_mfad/val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+    "rgbtvg_mfad/test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+    "rgbtvg_mfad/testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+    "rgbtvg_mfad/testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+    "rgbtvg_mfad/testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+  },
+  "limit": null,
+  "num_shards": 4,
+  "iou": "float32 continuous xyxy; >=0.5 and >=0.7",
+  "parallel_workers": 4,
+  "merge": "global sample index; independent IoU recomputation"
+}

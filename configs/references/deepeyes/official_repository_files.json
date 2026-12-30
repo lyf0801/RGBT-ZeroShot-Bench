@@ -1,0 +1,106 @@
+{
+  "repo": "ChenShawn/DeepEyes-7B",
+  "revision": "3b31e4b342592d14cb12bb8434a6ea55e9cd78c8",
+  "files": [
+    {
+      "rfilename": "added_tokens.json",
+      "blobId": "482ced4679301bf287ebb310bdd1790eb4514232",
+      "size": 605
+    },
+    {
+      "rfilename": "chat_template.json",
+      "blobId": "13303be6f396b038cf397b34a8096819d403836b",
+      "size": 1049
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "06afde04be5f6f1ea0d031f036934e2f222eb538",
+      "size": 1459
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "9ab7f67b828301ba1784fc18070059e9bfb54750",
+      "size": 121
+    },
+    {
+      "rfilename": "merges.txt",
+      "blobId": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+      "size": 1671853
+    },
+    {
+      "rfilename": "model-00001-of-00004.safetensors",
+      "blobId": "7e63433c7035d9d053bd86aa1c7499a6f97b5b36",
+      "size": 4997621312,
+      "lfs": {
+        "sha256": "8034e6cba77cc04c72e63358d3937d19b9718121e12db79361b7d0919c95735d",
+        "size": 4997621312,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00002-of-00004.safetensors",
+      "blobId": "7660e9b619da02f2f8b769e62c602e7c6235df1c",
+      "size": 4269312608,
+      "lfs": {
+        "sha256": "2ccba9fbc2fae1cdaa2df297c2e2a1dff9e0cdb3e260e08501b2d93f4a2c9e9c",
+        "size": 4269312608,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00003-of-00004.safetensors",
+      "blobId": "36b4364870c9a46f90dc8fd30092b17cad23a4d0",
+      "size": 4883105448,
+      "lfs": {
+        "sha256": "59747158d959097a73ab63d4856199d8c36f6263bc203a36c2e92fe889398860",
+        "size": 4883105448,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00004-of-00004.safetensors",
+      "blobId": "d226fbb410ca363f99df9e32625738cc2314d007",
+      "size": 2434375184,
+      "lfs": {
+        "sha256": "12710351ff89c79cada405469ca839503b625b9ae25c609c7013eb35604a4a5b",
+        "size": 2434375184,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model.safetensors.index.json",
+      "blobId": "96dfc0063ad3fbdf9b8f8af6fe62726abb43f6d4",
+      "size": 57619
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "ee08cdd031dd2f138ce236b0c995b34b4b34a6a4",
+      "size": 575
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "ac23c0aaa2434523c494330aeb79c58395378103",
+      "size": 613
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "51ebb3ba93988c73bbd83a3c163a14343fbc5b06",
+      "size": 11421896,
+      "lfs": {
+        "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+        "size": 11421896,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "c51a8e5862935e7465e28a6fdbe227f77d15ccc3",
+      "size": 7300
+    },
+    {
+      "rfilename": "vocab.json",
+      "blobId": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "size": 2776833
+    }
+  ]
+}

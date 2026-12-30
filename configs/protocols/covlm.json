@@ -1,0 +1,72 @@
+{
+  "rgb": {
+    "model": "senfu/covlm-2.8b",
+    "revision": "ece2d81ba3a7b436559cc571244e2bed081e1b01",
+    "input_modality": "RGB",
+    "preprocessing": "original RGB PIL image; official refcoco.py square resize224 then OpenCLIP DataComp ViT-L14 processor; no GroundBench padding",
+    "prompt": "official refcoco.py token template and expression normalization (capitalize, remove quotes/trailing periods)",
+    "precision": "official FP32 model + FP16 autocast; no weight quantization",
+    "generation": {
+      "native_forward": true,
+      "nms_threshold": 0.45,
+      "detector_score_threshold": 0.01,
+      "language_reranking": true
+    },
+    "runtime_versions": {
+      "torch": "1.13.1+cu117",
+      "open-clip-torch": "2.20.0",
+      "timm": "0.9.12",
+      "tokenizers": "0.13.3"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "senfu/covlm-2.8b",
+    "revision": "ece2d81ba3a7b436559cc571244e2bed081e1b01",
+    "input_modality": "T",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "preprocessing": "original uint8 thermal first channel repeated3; official refcoco.py square resize224 then OpenCLIP DataComp ViT-L14 processor; no GroundBench padding",
+    "prompt": "official refcoco.py token template and expression normalization (capitalize, remove quotes/trailing periods)",
+    "precision": "official FP32 model + FP16 autocast; no weight quantization",
+    "generation": {
+      "native_forward": true,
+      "nms_threshold": 0.45,
+      "detector_score_threshold": 0.01,
+      "language_reranking": true
+    },
+    "runtime_versions": {
+      "torch": "1.13.1+cu117",
+      "open-clip-torch": "2.20.0",
+      "timm": "0.9.12",
+      "tokenizers": "0.13.3"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "method": "CoVLM-2.8B RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen CLIP224 and vis_proj separately encode RGB/T; raw corresponding post-vis_proj [1,1,256,2560] A+B consumed by native language/detector/ROI reranking",
+    "revision": "ece2d81ba3a7b436559cc571244e2bed081e1b01",
+    "precision": "native FP32 model plus official FP16 autocast; no quantization/offload",
+    "preprocessing": "original matched geometry; official refcoco.py PIL square stretch224 then native OpenCLIP DataComp processor",
+    "generation": {
+      "native_forward": true,
+      "nms_threshold": 0.45,
+      "detector_score_threshold": 0.01,
+      "language_reranking": true
+    },
+    "seed": 2026,
+    "runtime_versions": {
+      "torch": "1.13.1+cu117",
+      "torchvision": "0.14.1+cu117",
+      "open-clip-torch": "2.20.0",
+      "timm": "0.9.12",
+      "tokenizers": "0.13.3",
+      "transformers_source": "4.34.0.dev0"
+    }
+  },
+  "efficiency": {
+    "method": "CoVLM-2.8B",
+    "batch_size": 1
+  }
+}

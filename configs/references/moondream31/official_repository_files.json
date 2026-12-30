@@ -1,0 +1,31 @@
+{
+  "repo": "moondream/moondream3.1-9B-A2B",
+  "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "5ee0eaa5550502cf4175a6e604b3879e4b8b3988",
+      "size": 2500
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "ec58cb06c7cbef35e0bb49bf6ed66905023c11c5",
+      "size": 38
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "fa4d81cf7e432dbc315532968707dc6d7b878b67",
+      "size": 10505269576,
+      "lfs": {
+        "sha256": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4",
+        "size": 10505269576,
+        "pointerSize": 136
+      }
+    }
+  ]
+}

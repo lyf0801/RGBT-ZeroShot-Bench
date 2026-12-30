@@ -1,0 +1,56 @@
+{
+  "checkpoints/migician/config.json": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": "7c835165f08e8b4e3da08340a65279cb3d95f1f7b87abead48259d84324f7c3f",
+    "url": "https://hf-mirror.com/Michael4933/Migician/resolve/4da400074f9fa4a08766b773a02583b58934c38c/config.json"
+  },
+  "checkpoints/migician/vocab.json": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "url": "https://hf-mirror.com/Michael4933/Migician/resolve/4da400074f9fa4a08766b773a02583b58934c38c/vocab.json"
+  },
+  "checkpoints/migician/tokenizer_config.json": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": "1c2d11c02a8e44c762fbd1745b08148b60445e7a2de5ab6aa0814e223dc5b364",
+    "url": "https://hf-mirror.com/Michael4933/Migician/resolve/4da400074f9fa4a08766b773a02583b58934c38c/tokenizer_config.json"
+  },
+  "checkpoints/migician/model.safetensors.index.json": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": "cfba9f087a2a64f2b3fa6303766f6bccd9b4c4ee109509d220e99f8146211b3a",
+    "url": "https://hf-mirror.com/Michael4933/Migician/resolve/4da400074f9fa4a08766b773a02583b58934c38c/model.safetensors.index.json"
+  },
+  "checkpoints/migician/special_tokens_map.json": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "url": "https://hf-mirror.com/Michael4933/Migician/resolve/4da400074f9fa4a08766b773a02583b58934c38c/special_tokens_map.json"
+  },
+  "checkpoints/migician/added_tokens.json": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": "7fa54985b58718a8fdb4f4d97484c4bd908db114847675e4bf3afe3e1d5d7bd4",
+    "url": "https://hf-mirror.com/Michael4933/Migician/resolve/4da400074f9fa4a08766b773a02583b58934c38c/added_tokens.json"
+  },
+  "checkpoints/migician/chat_template.json": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+    "url": "https://hf-mirror.com/Michael4933/Migician/resolve/4da400074f9fa4a08766b773a02583b58934c38c/chat_template.json"
+  },
+  "checkpoints/migician/generation_config.json": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": "2f8fa12f569c384fb1907845882cb9fa382fdadcb25a92751ff6b220f764dadf",
+    "url": "https://hf-mirror.com/Michael4933/Migician/resolve/4da400074f9fa4a08766b773a02583b58934c38c/generation_config.json"
+  },
+  "checkpoints/migician/preprocessor_config.json": {
+    "repo": "Michael4933/Migician",
+    "revision": "4da400074f9fa4a08766b773a02583b58934c38c",
+    "sha256": "8885ee26f126992101959631b5bc8cd2767da5cdae05a89f2989426e5dab0069",
+    "url": "https://hf-mirror.com/Michael4933/Migician/resolve/4da400074f9fa4a08766b773a02583b58934c38c/preprocessor_config.json"
+  }
+}

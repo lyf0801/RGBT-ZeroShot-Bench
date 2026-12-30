@@ -1,0 +1,32 @@
+{
+  "rgb": {
+    "method": "LLMDet-L (author REC selection; HF forward)",
+    "precision": "float32"
+  },
+  "t": {
+    "method": "LLMDet-L (author REC selection; HF forward)",
+    "precision": "float32"
+  },
+  "rgbt": {
+    "model": "iSEE-Laboratory/llmdet_large",
+    "revision": "bec37f296f05b22f6c6b39bc05a6c611239f4e31",
+    "input_modality": "RGB+T",
+    "fusion": "ALL five native image backbone/projection levels flattened raw A+B BEFORE first joint encoder; one native text encoding, positions/masks once; subsequent vision AND text jointly updated",
+    "input_policy": "original RGB / original uint8 T first channel repeat3; current author Pillow FixScaleResize800/1333 + checkpoint image-only processor do_resize=False; no external warp",
+    "task": "native original expression; append . + space only when final char is not period; NLTK subject REC",
+    "expression_policy": "native original case/whitespace, append period+space only when not endswith period; author NLTK subject-token map",
+    "precision": "native FP32 no autocast",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6",
+      "nltk": "3.8.1"
+    }
+  },
+  "efficiency": {
+    "method": "LLMDet-L (author REC selection; HF forward)",
+    "batch_size": 1
+  }
+}

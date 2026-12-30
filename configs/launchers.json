@@ -1,0 +1,1066 @@
+{
+  "ape": {
+    "rgb": [
+      "scripts/custom_tasks/ape_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/ape_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/ape_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/ape_rgb_efficiency.sh"
+    ]
+  },
+  "artemis": {
+    "rgb": [
+      "scripts/custom_tasks/artemis_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/artemis_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/artemis_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/artemis_rgb_efficiency.sh"
+    ]
+  },
+  "asmv2": {
+    "rgb": [
+      "scripts/custom_tasks/asmv2.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/asmv2_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/asmv2_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/asmv2_rgb_efficiency.sh"
+    ]
+  },
+  "chatrex": {
+    "rgb": [
+      "scripts/custom_tasks/chatrex.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/chatrex_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/chatrex_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/chatrex_rgb_efficiency.sh"
+    ]
+  },
+  "cogagent": {
+    "rgb": [
+      "scripts/custom_tasks/cogagent_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/cogagent_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/cogagent_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/cogagent_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "cogcom": {
+    "rgb": [
+      "scripts/custom_tasks/cogcom_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/cogcom_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/cogcom_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/cogcom_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "cogvlm": {
+    "rgb": [
+      "scripts/custom_tasks/cogvlm_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/cogvlm_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/cogvlm_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/cogvlm_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "covlm": {
+    "rgb": [
+      "scripts/custom_tasks/covlm_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/covlm_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/covlm_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/covlm_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "deepeyes": {
+    "rgb": [
+      "scripts/custom_tasks/deepeyes_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/deepeyes_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/deepeyes_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/deepeyes_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "deepseekvl2": {
+    "rgb": [
+      "scripts/custom_tasks/deepseekvl2.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/deepseekvl2_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/deepseekvl2_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/deepseekvl2_rgb_efficiency.sh"
+    ]
+  },
+  "egm8b": {
+    "rgb": [
+      "scripts/custom_tasks/egm8b.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/egm8b_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/egm8b_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/egm8b_rgb_efficiency.sh"
+    ]
+  },
+  "ferret": {
+    "rgb": [
+      "scripts/custom_tasks/ferret.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/ferret_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/ferret_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/ferret_rgb_efficiency.sh"
+    ]
+  },
+  "florence2": {
+    "rgb": [
+      "scripts/custom_tasks/florence2.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/florence2_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/florence2_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/florence2_rgb_efficiency.sh"
+    ]
+  },
+  "gemma4_e4b": {
+    "rgb": [
+      "scripts/custom_tasks/gemma4_e4b_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/gemma4_e4b_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/gemma4_e4b_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/gemma4_e4b_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "glip_l": {
+    "rgb": [
+      "scripts/custom_tasks/glip_l.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/glip_l_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/glip_l_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/glip_l_rgb_efficiency.sh"
+    ]
+  },
+  "glm46v_nothinking": {
+    "rgb": [
+      "scripts/custom_tasks/glm46v_nothinking.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/glm46v_nothinking_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/glm46v_nothinking_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/glm46v_nothinking_rgb_efficiency.sh"
+    ]
+  },
+  "griffong": {
+    "rgb": [
+      "scripts/custom_tasks/griffong.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/griffong_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/griffong_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/griffong_rgb_efficiency.sh"
+    ]
+  },
+  "groma": {
+    "rgb": [
+      "scripts/custom_tasks/groma_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/groma_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/groma_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/groma_rgb_efficiency.sh"
+    ]
+  },
+  "groundanything": {
+    "rgb": [
+      "scripts/custom_tasks/groundanything.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/groundanything_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/groundanything_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/groundanything_rgb_efficiency.sh"
+    ]
+  },
+  "groundinggpt": {
+    "rgb": [
+      "scripts/custom_tasks/groundinggpt_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/groundinggpt_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/groundinggpt_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/groundinggpt_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "groundingpi": {
+    "rgb": [
+      "scripts/custom_tasks/groundingpi.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/groundingpi_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/groundingpi_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/groundingpi_rgb_efficiency.sh"
+    ]
+  },
+  "hitoken": {
+    "rgb": [
+      "scripts/custom_tasks/hitoken.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/hitoken_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/hitoken_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/hitoken_rgb_efficiency.sh"
+    ]
+  },
+  "hivg": {
+    "rgb": [
+      "scripts/custom_tasks/hivg.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/hivg_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/hivg_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/hivg_rgb_efficiency.sh"
+    ]
+  },
+  "internvl2": {
+    "rgb": [
+      "scripts/custom_tasks/internvl2.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/internvl2_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/internvl2_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/internvl2_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "internvl25": {
+    "rgb": [
+      "scripts/custom_tasks/internvl25.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/internvl25_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/internvl25_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/internvl25_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "internvl3": {
+    "rgb": [
+      "scripts/custom_tasks/internvl3_rgb_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/internvl3_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/internvl3_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/internvl3_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "internvl35": {
+    "rgb": [
+      "scripts/custom_tasks/internvl35_rgb_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/internvl35_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/internvl35_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/internvl35_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "ioupd": {
+    "rgb": [
+      "scripts/custom_tasks/ioupd_rgb_single_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/ioupd_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/ioupd_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/ioupd_rgb_efficiency.sh"
+    ]
+  },
+  "jag": {
+    "rgb": [
+      "scripts/custom_tasks/jag_rgb_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/jag_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/jag_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/jag_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "keye15": {
+    "rgb": [
+      "scripts/custom_tasks/keye15_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/keye15_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/keye15_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/keye15_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "kosmos2": {
+    "rgb": [
+      "scripts/custom_tasks/kosmos2.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/kosmos2_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/kosmos2_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/kosmos2_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "lenna": {
+    "rgb": [
+      "scripts/custom_tasks/lenna_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/lenna_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/lenna_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/lenna_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "lion": {
+    "rgb": [
+      "scripts/custom_tasks/lion.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/lion_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/lion_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/lion_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "llava_grounding": {
+    "rgb": [
+      "scripts/custom_tasks/llava_grounding.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/llava_grounding_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/llava_grounding_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/llava_grounding_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "llmdet": {
+    "rgb": [
+      "scripts/custom_tasks/llmdet_rec_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/llmdet_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/llmdet_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/llmdet_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "locateanything": {
+    "rgb": [
+      "scripts/custom_tasks/locateanything_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/locateanything_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/locateanything_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/locateanything_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "locus": {
+    "rgb": [
+      "scripts/custom_tasks/locus_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/locus_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/locus_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/locus_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "migician": {
+    "rgb": [
+      "scripts/custom_tasks/migician.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/migician_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/migician_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/migician_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "minicpm45": {
+    "rgb": [
+      "scripts/custom_tasks/minicpm45.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/minicpm45_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/minicpm45_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/minicpm45_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "minigptv2": {
+    "rgb": [
+      "scripts/custom_tasks/minigptv2.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/minigptv2_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/minigptv2_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/minigptv2_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "moondream31": {
+    "rgb": [
+      "scripts/custom_tasks/moondream31_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/moondream31_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/moondream31_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/moondream31_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "nextchat": {
+    "rgb": [
+      "scripts/custom_tasks/nextchat.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/nextchat_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/nextchat_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/nextchat_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "objembed": {
+    "rgb": [
+      "scripts/custom_tasks/objembed.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/objembed_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/objembed_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/objembed_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "oneref": {
+    "rgb": [
+      "scripts/custom_tasks/oneref.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/oneref_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/oneref_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/oneref_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "onevision2": {
+    "rgb": [
+      "scripts/custom_tasks/onevision2_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/onevision2_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/onevision2_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/onevision2_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "ophrg": {
+    "rgb": [
+      "scripts/custom_tasks/ophrg_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/ophrg_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/ophrg_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/ophrg_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "ovis25": {
+    "rgb": [
+      "scripts/custom_tasks/ovis25.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/ovis25_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/ovis25_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/ovis25_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "pink": {
+    "rgb": [
+      "scripts/custom_tasks/pink.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/pink_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/pink_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/pink_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "pr1": {
+    "rgb": [
+      "scripts/custom_tasks/pr1.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/pr1_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/pr1_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/pr1_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "qwen2vl": {
+    "rgb": [
+      "scripts/custom_tasks/qwen2vl_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/qwen2vl_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/qwen2vl_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/qwen2vl_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "qwen25vl": {
+    "rgb": [
+      "scripts/custom_tasks/qwen25vl_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/qwen25vl_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/qwen25vl_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/qwen25vl_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "qwen3vl_2b": {
+    "rgb": [
+      "scripts/custom_tasks/qwen3vl_2b_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/qwen3vl_2b_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/qwen3vl_2b_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/qwen3vl_2b_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "qwen3vl_4b": {
+    "rgb": [
+      "scripts/custom_tasks/qwen3vl_4b_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/qwen3vl_4b_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/qwen3vl_4b_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/qwen3vl_4b_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "qwen3vl": {
+    "rgb": [
+      "scripts/custom_tasks/qwen3vl_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/qwen3vl_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/qwen3vl_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/qwen3vl_8b_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "qwen35_08b": {
+    "rgb": [
+      "scripts/custom_tasks/qwen35_08b_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/qwen35_08b_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/qwen35_08b_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/qwen35_08b_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "qwen35": {
+    "rgb": [
+      "scripts/custom_tasks/qwen35_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/qwen35_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/qwen35_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/qwen35_9b_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "qwen38": {
+    "rgb": [
+      "scripts/custom_tasks/qwen38_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/qwen38_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/qwen38_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/qwen38_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "realvlgr1": {
+    "rgb": [
+      "scripts/custom_tasks/realvlgr1.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/realvlgr1_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/realvlgr1_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/realvlgr1_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "rexomni": {
+    "rgb": [
+      "scripts/custom_tasks/rexomni_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/rexomni_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/rexomni_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/rexomni_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "mmgdino_swin_l": {
+    "rgb": [
+      "scripts/custom_tasks/mmgdino_swin_l.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/mmgdino_swin_l_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/mmgdino_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/mmgdino_swin_l_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "rexseek": {
+    "rgb": [
+      "scripts/custom_tasks/rexseek_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/rexseek_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/rexseek_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/rexseek_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "shikra": {
+    "rgb": [
+      "scripts/custom_tasks/shikra.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/shikra_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/shikra_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/shikra_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "sphinx": {
+    "rgb": [
+      "scripts/custom_tasks/sphinx.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/sphinx_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/sphinx_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/sphinx_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "treevgr": {
+    "rgb": [
+      "scripts/custom_tasks/treevgr_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/treevgr_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/treevgr_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/treevgr_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "ufo": {
+    "rgb": [
+      "scripts/custom_tasks/ufo_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/ufo_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/ufo_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/ufo_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "univgr1": {
+    "rgb": [
+      "scripts/custom_tasks/univgr1.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/univgr1_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/univgr1_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/univgr1_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "viscot": {
+    "rgb": [
+      "scripts/custom_tasks/viscot.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/viscot_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/viscot_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/viscot_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "visionllmv2": {
+    "rgb": [
+      "scripts/custom_tasks/visionllmv2.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/visionllmv2_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/visionllmv2_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/visionllmv2_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "visionr1": {
+    "rgb": [
+      "scripts/custom_tasks/visionr1.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/visionr1_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/visionr1_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/visionr1_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "visionreasoner": {
+    "rgb": [
+      "scripts/custom_tasks/visionreasoner_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/visionreasoner_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/visionreasoner_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/visionreasoner_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "vlmr1": {
+    "rgb": [
+      "scripts/custom_tasks/vlmr1.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/vlmr1_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/vlmr1_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/vlmr1_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "vlxseek": {
+    "rgb": [
+      "scripts/custom_tasks/vlxseek_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/vlxseek_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/vlxseek_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/vlxseek_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "vpp_llava": {
+    "rgb": [
+      "scripts/custom_tasks/vpp_llava.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/vpp_llava_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/vpp_llava_rgbt.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/vpp_llava_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "wedetect": {
+    "rgb": [
+      "scripts/custom_tasks/wedetect.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/wedetect_t.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/wedetect_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/wedetect_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "wevisone": {
+    "rgb": [
+      "scripts/custom_tasks/wevisone_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/wevisone_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/wevisone_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/wevisone_rgb_efficiency_zenith.sh"
+    ]
+  },
+  "youtuvl": {
+    "rgb": [
+      "scripts/custom_tasks/youtuvl_zenith.sh"
+    ],
+    "t": [
+      "scripts/custom_tasks/youtuvl_t_zenith.sh"
+    ],
+    "rgbt": [
+      "scripts/custom_tasks/youtuvl_rgbt_zenith.sh"
+    ],
+    "efficiency": [
+      "scripts/custom_tasks/youtuvl_rgb_efficiency_zenith.sh"
+    ]
+  }
+}

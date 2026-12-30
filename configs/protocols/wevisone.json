@@ -1,0 +1,98 @@
+{
+  "rgb": {
+    "model": "tencent/WeVisOne-VL-4B",
+    "preprocessing": "official Transformers engine AutoProcessor; native min_pixels=16*32*32, max_pixels=2025*32*32; no external resize/padding",
+    "prompt": "Locate a single instance that best matches the following description: {phrase}",
+    "decoding": {
+      "backend": "official Transformers",
+      "dtype": "BF16",
+      "attention": "sdpa",
+      "do_sample": false,
+      "max_new_tokens": 4096,
+      "repetition_penalty": 1.05,
+      "use_cache": true,
+      "decode_matting": false
+    },
+    "versions": {
+      "torch": "2.9.1",
+      "torchvision": "0.24.1",
+      "transformers": "5.12.1",
+      "accelerate": "1.14.0",
+      "safetensors": "0.8.0",
+      "Pillow": "13.0.0"
+    },
+    "seed": 2026
+  },
+  "t": {
+    "model": "tencent/WeVisOne-VL-4B",
+    "preprocessing": "official Transformers engine AutoProcessor; native min_pixels=16*32*32, max_pixels=2025*32*32; no external resize/padding",
+    "prompt": "Locate a single instance that best matches the following description: {phrase}",
+    "decoding": {
+      "backend": "official Transformers",
+      "dtype": "BF16",
+      "attention": "sdpa",
+      "do_sample": false,
+      "max_new_tokens": 4096,
+      "repetition_penalty": 1.05,
+      "use_cache": true,
+      "decode_matting": false
+    },
+    "versions": {
+      "torch": "2.9.1",
+      "torchvision": "0.24.1",
+      "transformers": "5.12.1",
+      "accelerate": "1.14.0",
+      "safetensors": "0.8.0",
+      "Pillow": "13.0.0"
+    },
+    "seed": 2026
+  },
+  "rgbt": {
+    "model": "tencent/WeVisOne-VL-4B",
+    "fusion": "same frozen native Qwen3-VL visual encoder and projector; elementwise RGB+T sum of final image embeddings and every deepstack feature before original language decoder; no added parameters",
+    "preprocessing": "official Transformers AutoProcessor independently applied to RGB and repeated-three-channel thermal; native min_pixels=16*32*32, max_pixels=2025*32*32; no external resize/padding; RGB/T token ids and image grids must match",
+    "prompt": "Locate a single instance that best matches the following description: {phrase}",
+    "decoding": {
+      "backend": "official Transformers",
+      "dtype": "BF16",
+      "attention": "sdpa",
+      "do_sample": false,
+      "max_new_tokens": 4096,
+      "repetition_penalty": 1.05,
+      "use_cache": true,
+      "decode_matting": false
+    },
+    "versions": {
+      "torch": "2.9.1",
+      "torchvision": "0.24.1",
+      "transformers": "5.12.1",
+      "accelerate": "1.14.0",
+      "safetensors": "0.8.0",
+      "Pillow": "13.0.0"
+    },
+    "seed": 2026
+  },
+  "efficiency": {
+    "method": "WeVisOne-VL-4B accepted RGB efficiency",
+    "preprocessing": "official Transformers engine AutoProcessor; native min_pixels=16*32*32, max_pixels=2025*32*32; no external resize/padding",
+    "prompt": "Locate a single instance that best matches the following description: {phrase}",
+    "decoding": {
+      "backend": "official Transformers",
+      "dtype": "BF16",
+      "attention": "sdpa",
+      "do_sample": false,
+      "max_new_tokens": 4096,
+      "repetition_penalty": 1.05,
+      "use_cache": true,
+      "decode_matting": false
+    },
+    "versions": {
+      "torch": "2.9.1",
+      "torchvision": "0.24.1",
+      "transformers": "5.12.1",
+      "accelerate": "1.14.0",
+      "safetensors": "0.8.0",
+      "Pillow": "13.0.0"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "rgb": {
+    "model": "wayneicloud/Artemis-3B",
+    "revision": "9e498d4a34f9c477df15f1714f4ec6f6c6e3d8fd",
+    "input_modality": "RGB",
+    "preprocessing": "original RGB -> official processor; no external resize/padding",
+    "prompt": "official inference_hbb.py grounding prompt; see pinned source",
+    "precision": "official BF16 Flash Attention 2",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 1024,
+      "use_cache": true
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "wayneicloud/Artemis-3B",
+    "revision": "9e498d4a34f9c477df15f1714f4ec6f6c6e3d8fd",
+    "input_modality": "T",
+    "thermal_representation": "first stored uint8 thermal channel repeated as [T,T,T]; original resolution; no pseudocolor/equalization/windowing or thermal training",
+    "preprocessing": "lossless PNG of [T,T,T] at original resolution -> unchanged RGB Runtime and official processor; no external resize/padding",
+    "prompt": "official inference_hbb.py grounding prompt; see pinned source",
+    "precision": "official BF16 Flash Attention 2",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 1024,
+      "use_cache": true
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "flash-attn": "2.8.3"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "method": "Artemis-3B RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "raw elementwise RGB_get_image_features[i] + T_get_image_features[i] after native vision merger; before language mixing",
+    "revision": "9e498d4a34f9c477df15f1714f4ec6f6c6e3d8fd",
+    "precision": "official BF16 FlashAttention2, unchanged existing Artemis runtime",
+    "preprocessing": "original equal-size registered pair; each native processor; equal grid/tokens/image-placeholder metadata required; no external resize",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 1024,
+      "use_cache": true
+    },
+    "seed": 20261115,
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "flash-attn": "2.8.3"
+    }
+  },
+  "efficiency": {
+    "method": "Artemis-3B",
+    "input_modality": "RGB",
+    "preprocessing": "accepted single-image Qwen2.5-VL processor; native min/max pixels; no external resize",
+    "prompt": "author grounding prompt from pinned infer_artemis.py; copied verbatim by accepted runtime",
+    "generation": {
+      "dtype": "BF16",
+      "attention": "flash_attention_2",
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 1024,
+      "use_cache": true
+    },
+    "batch_size": 1
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "model": "ksmehrab/op-hrg-qwen3vl4b-instruct",
+  "revision": "5ced651d95a6190b885a4b1da562dbc014fd1a5a",
+  "checkpoint_integrity": {
+    "repo": "ksmehrab/op-hrg-qwen3vl4b-instruct",
+    "revision": "5ced651d95a6190b885a4b1da562dbc014fd1a5a",
+    "sha256": {
+      "model-00001-of-00002.safetensors": "c50d8b7ee93ab5f511455d18f2e68d7063596cf9bcc2ef5860d8c5df106a28a8",
+      "model-00002-of-00002.safetensors": "38218aedb52f067b74dad74d56a962dcad0abc6d5d46e6d60198f38ff2af194c",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "selected_files": null
+  },
+  "checkpoint_config_hashes": {
+    "config.json": "d13aea464820c1fe74de8607d9011859f3a8f002ec45e4cbc0c56b569200eb9e",
+    "generation_config.json": "e577a4a2ea83445cbb1b79f73a6ce55fde9b8c60aff7cd0bb8752a3449919fd3",
+    "preprocessor_config.json": "93585062a80db5e8ca038efc7726a3e6411d9db948472d81d63c6303993be8c5",
+    "tokenizer_config.json": "59b3e9b9a46fd9e8447842ca20aba3fc4eb9c22cd10969ae28812f1bc7c3fa22",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "model.safetensors.index.json": "df35831d29239d7e6a02d64ea0c8393bb44f8c2c9e4e19815e6c788bd99442b8",
+    "chat_template.jinja": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "official_file_hashes": {
+    "evaluation/eval_base.py": "b23e27ef199a282e4cde5b52dcd3c0af4a73c637b9a3fc00792ee7055ad07e66",
+    "training/prompts/ophrg_prompt.txt": "dfd15643b341d04e654beba2751f84cd87c238bd2e2e26820f8d14bed0d70521"
+  },
+  "model_category": "specialist grounding MLLM; part-level and whole-object grounding",
+  "grounding_interface": "official OP-HRG final answer boxes; SAM2 mask stage omitted for box-only evaluation",
+  "input_modality": "RGB",
+  "preprocessing": "original RGB loaded, official BILINEAR resize to 1024x1024, then official processor",
+  "prompt": "Please find \"{Question}\" with bounding boxes and points from the given image.\nYour goal is to output tight bounding boxes and a representative point.\n\nGENERAL RULES:\n- Output tight, compact boxes with minimal extra background.\n- The representative point must lie inside \"{Question}\".\n- If nothing matches the query, output [] for the relevant JSON lists.\n- The query may refer to a whole object or a part of an object. If the query is about a part, first find the whole object that contains the part, then find the part within that object.\n\nYou MUST follow these steps and output structure.\n\nSTEP 1 — Locate\nIn <locate> </locate> tags, think about:\n- What the query is asking for.\n- Whether it is a whole object or a part.\n- Where it is in the image.\n\nSTEP 2 — Decide if you are finding an object or a part\nIn <target> </target> tags, output either \"object\" or \"part\":\n- \"object\": the query is about a whole object.\n- \"part\": the query is about a part of an object.\n\nSTEP 3 — If <target> is a \"part\", locate the object to which the part belongs\n- If <target> is \"part\", first find the whole object(s) that contain the part. In <object_hint> </object_hint> tags, output a JSON list of these object boxes:\n[{{\"bbox_2d\": [x1, y1, x2, y2], \"point_2d\": [cx, cy]}}, ...]\n- If <target> is \"object\", inside <object_hint> tags output a single empty list: [].\n\nSTEP 4 — First Answer\nIn <first_answer> </first_answer> tags, output a JSON list of the boxes for what the query directly refers to, that is \"{Question}\":\n[{{\"bbox_2d\": [px1, py1, px2, py2], \"point_2d\": [pcx, pcy]}}, ...]\n- If <target> is \"object\", these boxes should cover the whole object.\n- If <target> is \"part\", these boxes should cover only the part (not the entire object). The part should be within the object boxes in <object_hint>.\n\nSTEP 5 — Criticism (Self-Check)\nIn <criticism> </criticism> tags, re-examine your <first_answer>. Do the boxes tightly enclose \"{Question}\"? If adjustments are needed, describe the issue and suggested adjustments. Examples of necessary adjustments could be to make the bboxes smaller or bigger, or move the bboxes in any direction.\nThe last part inside <criticism> MUST be exactly one of:\n- \"ADJUSTMENT: YES\"\n- or \"ADJUSTMENT: NO\"\nOutput \"ADJUSTMENT: NO\" if the boxes and points in <first_answer> are correct and no adjustments are necessary. Output \"ADJUSTMENT: YES\" if the <first_answer> needs adjustments to enclose \"{Question}\".\nFormat (describe what YOU actually observe; do not copy this wording):\n- \"<criticism>[your assessment of whether the boxes tightly enclose the target, and the specific adjustment you will make, if any]. ADJUSTMENT: YES|NO</criticism>\"\n\nSTEP 6 — FINAL ANSWER\nIn <answer> </answer> tags, output the final answer.\n- If <criticism> ends with \"ADJUSTMENT: NO\":\n  - The JSON list in <answer> MUST be IDENTICAL to the JSON list in <first_answer>.\n- If <criticism> ends with \"ADJUSTMENT: YES\":\n  - At least one bbox_2d or point_2d in <answer> MUST be different from those in <first_answer>, and the changes should address the issues described in <criticism>.\nThe <answer> should contain a JSON list of entries with bbox_2d and point_2d:\n[{{\"bbox_2d\": [qx1, qy1, qx2, qy2], \"point_2d\": [qcx, qcy]}}, ...]\n\nOUTPUT FORMAT EXAMPLE (STRUCTURE ONLY):\n<locate>thinking here</locate>\n<target>object|part</target>\n<object_hint>[{{\"bbox_2d\": [x1,y1,x2,y2], \"point_2d\": [cx,cy]}}, ...] | []</object_hint>\n<first_answer>[{{\"bbox_2d\": [px1,py1,px2,py2], \"point_2d\": [pcx,pcy]}}, ...]</first_answer>\n<criticism>criticism here. ADJUSTMENT: YES|NO</criticism>\n<answer>[{{\"bbox_2d\": [qx1,qy1,qx2,qy2], \"point_2d\": [qcx,qcy]}}, ...]</answer>\n",
+  "output": "official final answer; normalized 0..1000 mapped using official integer rounding",
+  "precision": "BF16 as in official inference code",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 2048
+  },
+  "official_source_commit": "eab9e30bb222a42e9a806177c1beb403a2e8b60c",
+  "decoding_note": "Official greedy generation with use_cache=True and flash_attention_2",
+  "invalid_policy": "malformed, out-of-range, empty or multiple final boxes count as misses; no clipping or GT selection",
+  "runtime_versions": {
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "flash-attn": "2.8.3",
+    "qwen-vl-utils": "0.0.14",
+    "accelerate": "1.10.1"
+  },
+  "evaluator_sha256": "f5e7323e1a578c597eb9d32fb492ed179256d8dc73f4e05c03563818b67b616c",
+  "annotations": {
+    "rgbtvg_flir/train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+    "rgbtvg_flir/val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+    "rgbtvg_flir/test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+    "rgbtvg_flir/testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+    "rgbtvg_flir/testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+    "rgbtvg_flir/testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e",
+    "rgbtvg_m3fd/train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+    "rgbtvg_m3fd/val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+    "rgbtvg_m3fd/test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+    "rgbtvg_m3fd/testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+    "rgbtvg_m3fd/testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+    "rgbtvg_m3fd/testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19",
+    "rgbtvg_mfad/train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+    "rgbtvg_mfad/val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+    "rgbtvg_mfad/test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+    "rgbtvg_mfad/testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+    "rgbtvg_mfad/testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+    "rgbtvg_mfad/testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+  },
+  "limit": null,
+  "datasets": [
+    "rgbtvg_flir",
+    "rgbtvg_m3fd",
+    "rgbtvg_mfad"
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test",
+    "testA",
+    "testB",
+    "testC"
+  ],
+  "num_shards": 8,
+  "iou": "float32 continuous xyxy; Acc@0.5 and Acc@0.7",
+  "parallel_workers": 8,
+  "sharding": "within each split, global sample index modulo workers",
+  "merge": "exact coverage, identity, annotation hash, and IoU recomputation"
+}

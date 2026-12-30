@@ -1,0 +1,80 @@
+{
+  "rgb": {
+    "model": "omlab/Qwen2.5VL-3B-VLM-R1-REC-500steps",
+    "revision": "b9a4c5aa915faddc7e129c3f61d630ceef73a911",
+    "input_modality": "RGB",
+    "preprocessing": "official Qwen2VLImageProcessor use_fast=False defaults; original RGB and dynamic-resolution image processing",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}. First output the thinking process in <think> </think> tags and then output the final answer in <answer> </answer> tags. Output the final answer in JSON format.",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 256
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "accelerate": "1.11.0"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "omlab/Qwen2.5VL-3B-VLM-R1-REC-500steps",
+    "revision": "b9a4c5aa915faddc7e129c3f61d630ceef73a911",
+    "input_modality": "thermal",
+    "preprocessing": "official Qwen2VLImageProcessor use_fast=False defaults; original-size thermal repeat3 and dynamic-resolution image processing",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}. First output the thinking process in <think> </think> tags and then output the final answer in <answer> </answer> tags. Output the final answer in JSON format.",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 256
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "accelerate": "1.11.0"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "omlab/Qwen2.5VL-3B-VLM-R1-REC-500steps",
+    "revision": "b9a4c5aa915faddc7e129c3f61d630ceef73a911",
+    "fusion": "same frozen native Qwen2.5-VL vision tower and patch merger independently encode RGB/T; corresponding projected visual tokens raw-added before one native image-placeholder scatter",
+    "preprocessing": "each original-size image independently uses the pinned Qwen2VLImageProcessor use_fast=False dynamic-resolution path; paired grids must match",
+    "prompt_source": "exact existing RGB/T PROMPT from evaluate_vlmr1.py; expression verbatim followed by an unconditional literal period",
+    "prompt_policy": "Please provide the bounding box coordinate of the region this sentence describes: {expression}. First output the thinking process in <think> </think> tags and then output the final answer in <answer> </answer> tags. Output the final answer in JSON format.",
+    "generation": {
+      "precision": "bfloat16",
+      "attention": "sdpa",
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 256
+    },
+    "parsing": "author answer-tag and integer-list regex; first match only; one returned box per expression",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "accelerate": "1.11.0",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6"
+    }
+  },
+  "efficiency": {
+    "method": "VLM-R1-REC-3B official RGB efficiency",
+    "revision": "b9a4c5aa915faddc7e129c3f61d630ceef73a911",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}. First output the thinking process in <think> </think> tags and then output the final answer in <answer> </answer> tags. Output the final answer in JSON format.",
+    "preprocessing": "official Qwen2VLImageProcessor use_fast=False; dynamic resolution",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 256,
+      "dtype": "bfloat16",
+      "attention": "sdpa"
+    },
+    "parsing": "official answer-tag integer JSON box; inverse image_grid_thw patch mapping; no clipping"
+  }
+}

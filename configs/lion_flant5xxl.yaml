@@ -1,0 +1,13 @@
+model:
+  bert_model: ./checkpoints/bert-base-uncased
+  vit_model: ./checkpoints/groundinggpt-aux/eva_vit_g.pth
+  llm_model: ./checkpoints/flan-t5-xxl
+  ram_model: ./checkpoints/ram_swin_large_14m.pth
+  visual_input: ALL
+  enable_semantic_tags: true
+  load_pretrained: true
+  pretrained: ./checkpoints/lion-flant5-xxl/LION-FlanT5-XXL.pth
+  image_size: 224
+  vit_precision: fp16
+  freeze_vit: true
+  num_query_token: 32

@@ -1,0 +1,60 @@
+{
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "checkpoint_integrity": {
+    "repo": "OpenGVLab/InternVL3-8B",
+    "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+    "sha256": {
+      "model-00001-of-00004.safetensors": "7ea1f92eaae35cb927e7c7b0f87568ccc046a2446aa68066dfdccb7ebbe0c7f0",
+      "model-00002-of-00004.safetensors": "05f9f1bf63d946d2963bd68c9d1ee7f93bdc5fc05a9b39a3fb91734d5ef4362d",
+      "model-00003-of-00004.safetensors": "904aa0f2fbdbf504cd7bce1a8ec5633ee4e3e1769b48c5b3e08369a23875aaa1",
+      "model-00004-of-00004.safetensors": "50e048a88254db95e0aa397a4e4012a353eaf650a18d7b291e1522d16e83d389"
+    },
+    "selected_files": null
+  },
+  "input_modality": "RGB",
+  "preprocessing": "official RGB ImageNet normalization; 448px dynamic tiles max_num=12 plus thumbnail",
+  "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+  "output": "official REC first native bracketed xyxy, /1000 if sum>=4; no GT selection",
+  "precision": "BF16",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 100,
+    "min_new_tokens": 1,
+    "num_beams": 1
+  },
+  "invalid_policy": "missing, malformed, nonfinite or out-of-range boxes count as misses",
+  "runtime_versions": {
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "timm": "1.0.16",
+    "accelerate": "1.11.0"
+  },
+  "evaluator_sha256": "a418630d7ae803fd68f0574a3dd4d9dbfaca8d9b28519755c8c0fba534f60d1c",
+  "preprocessing_sha256": "0a7b27e8ede67dc86db21169631b43a7ab1e9c63c181277235db4b00fbea2758",
+  "attention": "official eager fallback; flash_attn unavailable",
+  "annotations": {
+    "rgbtvg_flir/train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+    "rgbtvg_flir/val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+    "rgbtvg_flir/test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+    "rgbtvg_flir/testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+    "rgbtvg_flir/testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+    "rgbtvg_flir/testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e",
+    "rgbtvg_m3fd/train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+    "rgbtvg_m3fd/val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+    "rgbtvg_m3fd/test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+    "rgbtvg_m3fd/testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+    "rgbtvg_m3fd/testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+    "rgbtvg_m3fd/testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19",
+    "rgbtvg_mfad/train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+    "rgbtvg_mfad/val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+    "rgbtvg_mfad/test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+    "rgbtvg_mfad/testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+    "rgbtvg_mfad/testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+    "rgbtvg_mfad/testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+  },
+  "limit": null,
+  "num_shards": 1,
+  "shard_id": 0,
+  "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+}

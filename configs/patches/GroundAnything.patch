@@ -1,0 +1,13 @@
+diff --git a/infer/serve_sglang.py b/infer/serve_sglang.py
+index 175cf1f..7b830d5 100644
+--- a/infer/serve_sglang.py
++++ b/infer/serve_sglang.py
+@@ -7,6 +7,8 @@ from pathlib import Path
+ import sys
+ 
+ ROOT = Path(__file__).resolve().parents[1]
++if str(ROOT) not in sys.path:
++    sys.path.insert(0, str(ROOT))
+ 
+ 
+ def build_launch(model, output, decoder, mask, vocab, eos, paths, inherited,

@@ -1,0 +1,66 @@
+{
+  "model": "openbmb/MiniCPM-V-4_5",
+  "revision": "daef484c35ec93210ec93c5e901f8f3e9b78ee34",
+  "checkpoint_integrity": {
+    "repo": "openbmb/MiniCPM-V-4_5",
+    "revision": "daef484c35ec93210ec93c5e901f8f3e9b78ee34",
+    "sha256": {
+      "model-00001-of-00004.safetensors": "22643c1760b755c3c83b8631cd767fd667cb8aaababee5e4b3113210cd6177f0",
+      "model-00002-of-00004.safetensors": "8be1ef2c54e913ef8824520cfa9b4e604c2afcf089907992b340048bf502896a",
+      "model-00003-of-00004.safetensors": "9a2bd9a7b254f0671bccb84953876111fa64b889507dc12e22e98a1143b64fd7",
+      "model-00004-of-00004.safetensors": "f425aa9a351f9e9f600d1235e9a583ff6931a5225e7b2b02a159248b32bd522e",
+      "tokenizer.json": "c5a94a2c3913b8aa2175fffb5fd6cf4301958f323d06475bfd91037c13bdd74b"
+    },
+    "selected_files": null
+  },
+  "input_modality": "RGB",
+  "preprocessing": "official model.chat + MiniCPMVProcessor; scale_resolution=448, max_slice_nums=9, use_image_id=True; no resize override",
+  "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+  "output": "official <box>x1 y1 x2 y2</box> integer 0..1000 xyxy; one native box; no GT selection",
+  "precision": "BF16",
+  "generation": {
+    "sampling": true,
+    "max_new_tokens": 1024,
+    "max_inp_length": 8192,
+    "use_image_id": true,
+    "enable_thinking": false,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 100,
+    "repetition_penalty": 1.03
+  },
+  "invalid_policy": "missing, malformed, nonfinite or out-of-range boxes count as misses",
+  "runtime_versions": {
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.1",
+    "accelerate": "1.11.0"
+  },
+  "evaluator_sha256": "187c1548a29ea14195339884446c36ec79a95b19b0e7d6fff28c78785876a85c",
+  "attention": "official SDPA LLM and native eager vision fallback",
+  "seed": "sha256(dataset/split/global_index) first 32 bits per sample",
+  "annotations": {
+    "rgbtvg_flir/train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+    "rgbtvg_flir/val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+    "rgbtvg_flir/test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+    "rgbtvg_flir/testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+    "rgbtvg_flir/testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+    "rgbtvg_flir/testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e",
+    "rgbtvg_m3fd/train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+    "rgbtvg_m3fd/val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+    "rgbtvg_m3fd/test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+    "rgbtvg_m3fd/testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+    "rgbtvg_m3fd/testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+    "rgbtvg_m3fd/testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19",
+    "rgbtvg_mfad/train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+    "rgbtvg_mfad/val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+    "rgbtvg_mfad/test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+    "rgbtvg_mfad/testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+    "rgbtvg_mfad/testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+    "rgbtvg_mfad/testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+  },
+  "limit": null,
+  "num_shards": 1,
+  "shard_id": 0,
+  "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+}

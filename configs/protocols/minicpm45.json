@@ -1,0 +1,103 @@
+{
+  "rgb": {
+    "model": "openbmb/MiniCPM-V-4_5",
+    "revision": "daef484c35ec93210ec93c5e901f8f3e9b78ee34",
+    "input_modality": "RGB",
+    "preprocessing": "official model.chat + MiniCPMVProcessor; scale_resolution=448, max_slice_nums=9, use_image_id=True; no resize override",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+    "precision": "BF16",
+    "generation": {
+      "sampling": true,
+      "max_new_tokens": 1024,
+      "max_inp_length": 8192,
+      "use_image_id": true,
+      "enable_thinking": false,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 100,
+      "repetition_penalty": 1.03
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.1",
+      "accelerate": "1.11.0"
+    },
+    "seed": "sha256(dataset/split/global_index) first 32 bits per sample",
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "openbmb/MiniCPM-V-4_5",
+    "revision": "daef484c35ec93210ec93c5e901f8f3e9b78ee34",
+    "input_modality": "T only; uint8 first channel repeated3 lossless original-size PNG",
+    "preprocessing": "official model.chat + MiniCPMVProcessor; scale_resolution=448, max_slice_nums=9, use_image_id=True; no resize override",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+    "precision": "BF16",
+    "generation": {
+      "sampling": true,
+      "max_new_tokens": 1024,
+      "max_inp_length": 8192,
+      "use_image_id": true,
+      "enable_thinking": false,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 100,
+      "repetition_penalty": 1.03
+    },
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.1",
+      "accelerate": "1.10.1"
+    },
+    "seed": "sha256(dataset/split/global_index) first 32 bits per sample",
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "openbmb/MiniCPM-V-4_5",
+    "revision": "daef484c35ec93210ec93c5e901f8f3e9b78ee34",
+    "input_modality": "RGB+T",
+    "fusion": "all native sliced SigLIP+Resampler image tokens rawA+B before original language scatter; full joint language decode retained",
+    "input_policy": "original RGB / stored uint8 T firstchannel repeat3; native global/local slicing, patch14 query64 max9 image448",
+    "expression_policy": "latest targeted-repaired original verbatim expression; author ref task",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+    "generation": {
+      "sampling": true,
+      "max_new_tokens": 1024,
+      "max_inp_length": 8192,
+      "use_image_id": true,
+      "enable_thinking": false,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 100,
+      "repetition_penalty": 1.03,
+      "seed": "int(sha256(dataset/split/original_index)[:8],16)"
+    },
+    "precision": "native BF16 SDPA language / native eager vision",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6"
+    }
+  },
+  "efficiency": {
+    "method": "MiniCPM-V-4.5 (official RGB model.chat path)",
+    "preprocessing": "official model.chat + MiniCPMVProcessor; scale_resolution=448, max_slice_nums=9, use_image_id=True; no resize override",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: <ref>{expression}</ref>",
+    "precision": "BF16",
+    "generation": {
+      "sampling": true,
+      "max_new_tokens": 1024,
+      "max_inp_length": 8192,
+      "use_image_id": true,
+      "enable_thinking": false,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 100,
+      "repetition_penalty": 1.03
+    },
+    "seed": "sha256(dataset/split/global_index) first 32 bits per sample",
+    "batch_size": 1
+  }
+}

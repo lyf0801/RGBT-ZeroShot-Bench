@@ -1,0 +1,78 @@
+{
+  "rgb": {
+    "model": "mtgv/Lenna-7B",
+    "revision": "94be18f4f00d07877e615bcd9a932ca8189f4f76",
+    "input_modality": "RGB",
+    "preprocessing": "unchanged official chat.py CLIP224 + MMDet Resize(scale=(800,1333),keep_ratio=True); original RGB input; no external224",
+    "prompt": "official llava_v1 conversation: Please detect the {original expression} in this image.",
+    "precision": "FP32 per official chat.py; no quantization/autocast",
+    "generation": {
+      "max_new_tokens": 512,
+      "num_beams": 1,
+      "do_sample": false,
+      "use_cache": false
+    },
+    "runtime_versions": {
+      "torch": "1.13.1+cu117",
+      "transformers": "4.31.0",
+      "mmcv": "2.1.0",
+      "mmdet": "3.2.0",
+      "mmengine": "0.10.5"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "mtgv/Lenna-7B",
+    "revision": "94be18f4f00d07877e615bcd9a932ca8189f4f76",
+    "input_modality": "T",
+    "preprocessing": "unchanged official chat.py CLIP224 + MMDet Resize(scale=(800,1333),keep_ratio=True); original uint8 thermal channel repeated3 input; no external224",
+    "prompt": "official llava_v1 conversation: Please detect the {original expression} in this image.",
+    "precision": "FP32 per official chat.py; no quantization/autocast",
+    "generation": {
+      "max_new_tokens": 512,
+      "num_beams": 1,
+      "do_sample": false,
+      "use_cache": false
+    },
+    "runtime_versions": {
+      "torch": "1.13.1+cu117",
+      "transformers": "4.31.0",
+      "mmcv": "2.1.0",
+      "mmdet": "3.2.0",
+      "mmengine": "0.10.5"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "mtgv/Lenna-7B",
+    "revision": "94be18f4f00d07877e615bcd9a932ca8189f4f76",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen complete CLIP+projector and detector backbone+neck both twice raw A+B before respective first text interactions",
+    "input_policy": "original RGB and uint8 T first channel repeat3; BOTH native CLIP224 and MMDet800/1333 preprocessing, matching paired sizes required",
+    "task": "official llava_v1: Please detect the {expression} in this image.",
+    "expression_policy": "unchanged original verbatim phrase in llava_v1 and detector caption",
+    "precision": "FP32 no autocast",
+    "generation": {
+      "max_new_tokens": 512,
+      "num_beams": 1,
+      "do_sample": false,
+      "use_cache": false,
+      "output_hidden_states": true,
+      "return_dict_in_generate": true
+    },
+    "decoding": "unchanged native [DET] validation and detection prediction; highest native candidate score; no visual threshold/GT choice/union",
+    "runtime_versions": {
+      "torch": "1.13.1+cu117",
+      "torchvision": "0.14.1+cu117",
+      "transformers": "4.31.0",
+      "Pillow": "9.4.0",
+      "mmcv": "2.1.0",
+      "mmdet": "3.2.0",
+      "mmengine": "0.10.5"
+    }
+  },
+  "efficiency": {
+    "method": "Lenna-7B",
+    "batch_size": 1
+  }
+}

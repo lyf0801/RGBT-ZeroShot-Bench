@@ -1,0 +1,28 @@
+{
+  "rgb": {
+    "method": "MM-Grounding-DINO swin-l",
+    "precision": "official MMDetection config, FP32 model weights; autocast only if enabled by config"
+  },
+  "t": {
+    "method": "MM-Grounding-DINO swin-l",
+    "precision": "official MMDetection config, FP32 model weights; autocast only if enabled by config"
+  },
+  "rgbt": {
+    "model": "OpenMMLab MM-Grounding-DINO Swin-L",
+    "fusion": "same frozen Swin-L+FPN separately encodes RGB and T; raw elementwise sum at each of five FPN levels before official text-conditioned grounding transformer; no learned module/normalization/dimension change",
+    "precision": "official predict path, checkpoint FP32; no autocast wrapper is applied during inference",
+    "versions": {
+      "torch": "2.1.2+cu121",
+      "mmcv": "2.1.0",
+      "mmengine": "0.10.7",
+      "mmdet": "3.3.0"
+    }
+  },
+  "efficiency": {
+    "method": "MM-GroundingDINO Swin-L official RGB REC efficiency",
+    "model": "OpenMMLab MM-Grounding-DINO Swin-L",
+    "task": "official MM-GDINO REC pipeline: tokens_positive=-1, custom_entities=False",
+    "preprocessing": "official MMDetection resize short edge 800, long edge <=1333, keep ratio",
+    "precision": "official FP32 MMDetection config"
+  }
+}

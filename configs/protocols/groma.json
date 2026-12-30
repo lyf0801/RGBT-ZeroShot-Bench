@@ -1,0 +1,57 @@
+{
+  "rgb": {
+    "model": "groma",
+    "batch_size": 1,
+    "seed": 2026,
+    "task_prompt": [
+      "Locate {} in the image.",
+      "Can you spot {} in the photograph?",
+      "Identify where {} is located in the picture.",
+      "Please detect {} in the picture.",
+      "Which region matches the description {}?",
+      "Please identify the object that corresponds to {}."
+    ],
+    "single_box_policy": "first returned language-selected candidate; no GT selection"
+  },
+  "t": {
+    "model": "groma",
+    "batch_size": 1,
+    "seed": 2026,
+    "task_prompt": [
+      "Locate {} in the image.",
+      "Can you spot {} in the photograph?",
+      "Identify where {} is located in the picture.",
+      "Please detect {} in the picture.",
+      "Which region matches the description {}?",
+      "Please identify the object that corresponds to {}."
+    ],
+    "single_box_policy": "first returned language-selected candidate; no GT selection"
+  },
+  "rgbt": {
+    "model": "FoundationVision/groma-7b-finetune",
+    "revision": "6614b2f0fd0fe509121b3420040d119a5d67e556",
+    "input_modality": "RGB+T",
+    "fusion": "raw DINO all hidden states A+B before global/DDETR/ROI; same frozen weights",
+    "seed": 2026,
+    "preprocessing": "native OpenCV/MMDetection448 square Resize Normalize Pad; no external resize",
+    "precision": "native FP32",
+    "generation": {
+      "use_cache": true,
+      "do_sample": false,
+      "max_new_tokens": 3,
+      "return_dict_in_generate": true,
+      "output_hidden_states": true
+    },
+    "decoding": "first emitted valid region index; original normalized cxcywh to original pixels, clamp; degenerate first invalid; no GT selection or union",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.33.2",
+      "torchvision": "0.18.1",
+      "mmcv-full": "1.4.7"
+    }
+  },
+  "efficiency": {
+    "method": "Groma-7B",
+    "batch_size": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "rgb": {
+    "repo": "moondream/moondream3.1-9B-A2B",
+    "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+    "seed": "SHA256 of sample identity; native detect remains greedy",
+    "versions": {
+      "torch": "2.8.0",
+      "moondream": "2.6.1",
+      "kestrel": "0.9.1",
+      "kestrel-native": "0.1.8",
+      "kestrel-kernels": "0.7.4",
+      "tokenizers": "0.22.1",
+      "Pillow": "12.3.0"
+    }
+  },
+  "t": {
+    "repo": "moondream/moondream3.1-9B-A2B",
+    "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+    "seed": "SHA256 of sample identity; native detect remains greedy",
+    "versions": {
+      "torch": "2.8.0",
+      "moondream": "2.6.1",
+      "kestrel": "0.9.1",
+      "kestrel-native": "0.1.8",
+      "kestrel-kernels": "0.7.4",
+      "tokenizers": "0.22.1",
+      "Pillow": "12.3.0"
+    }
+  },
+  "rgbt": {
+    "model": "moondream3.1-9B-A2B",
+    "input_modality": "RGB+T",
+    "fusion": "complete native global/local reconstructed vision_projection tokens rawA+B before BOS/image/text interleave; full native language and region decode retained",
+    "input_policy": "original RGB / stored uint8 T firstchannel repeat3; unchanged SDK JPEG95 and native378 overlap crops max12",
+    "expression_policy": "original verbatim expression passed as native detect object, no added chat prompt",
+    "generation": {
+      "settings": null,
+      "official_detect_defaults": {
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "max_objects": 50,
+        "derived_max_tokens": 151
+      },
+      "seed": "original sample_seed SHA256 of base2026/repo/dataset/split/index/filename/caption"
+    },
+    "precision": "unchanged official BF16/FP8/F32 mixed checkpoint and native CUDA graphs, no extra quantization",
+    "runtime_versions": {
+      "torch": "2.8.0",
+      "moondream": "2.6.1",
+      "kestrel": "0.9.1",
+      "kestrel-native": "0.1.8",
+      "kestrel-kernels": "0.7.4",
+      "Pillow": "12.3.0",
+      "numpy": "2.2.6"
+    }
+  },
+  "efficiency": {
+    "method": "Moondream3.1-9B-A2B (official Photon detect)",
+    "preprocessing": "Unchanged official Photon PIL adapter (JPEG quality95) and native dynamic 378 crops, max_crops12; no external resize or padding",
+    "seed": "SHA256 of sample identity; native detect remains greedy",
+    "batch_size": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "rgb": {
+    "model": "AoZhang/nextchat-7b-336",
+    "input_modality": "RGB only",
+    "input_size": "official 336x336; Expand2square + official CLIP processor",
+    "precision": "official BF16",
+    "prompt": "official REC template: Where is {expression} in the image?",
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "AoZhang/nextchat-7b-336",
+    "input_modality": "T only; original uint8 thermal first channel repeated3 lossless PNG",
+    "input_size": "official 336x336; Expand2square + official CLIP processor",
+    "precision": "official BF16",
+    "prompt": "official REC template: Where is {expression} in the image?",
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "NExT-Chat-7B-336",
+    "input_modality": "RGB+T",
+    "fusion": "complete native CLIP -2 patch features plus complete mm_projector raw A+B before first original Llama layer; native generate_rec and loc_decoder unchanged",
+    "input_policy": "original RGB / stored uint8 T firstchannel repeat3; paired native white Expand2square and CLIP336",
+    "expression_policy": "original verbatim referring expression, author v1 REC task and vicuna_v1.1 conversation",
+    "prompt": "Where is {expression} in the image?",
+    "generation": {
+      "entry": "generate_rec",
+      "use_cache": true,
+      "location_suffix": [
+        673,
+        29901,
+        32003,
+        32004,
+        29889,
+        2
+      ],
+      "text_sampling": false,
+      "initial_seed": 0
+    },
+    "precision": "unchanged current singlemodal BF16 model/CLIP/projector/loc_decoder",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.31.0",
+      "Pillow": "12.0.0",
+      "numpy": "1.26.0",
+      "mmengine": "0.10.7",
+      "sentencepiece": "0.2.0"
+    }
+  },
+  "efficiency": {
+    "method": "NExT-Chat-7B-336 official RGB REC",
+    "prompt": "official REC template: Where is {expression} in the image?",
+    "input_size": "official 336x336; Expand2square + official CLIP processor",
+    "precision": "official BF16",
+    "batch_size": 1
+  }
+}

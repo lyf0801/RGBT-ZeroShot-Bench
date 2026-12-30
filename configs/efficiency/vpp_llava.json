@@ -1,0 +1,68 @@
+{
+  "model": "wayneicloud/VPP-LLaVA-13b",
+  "revision": "2567a1dcd34350706cfe7102b56b6925f13ef8f4",
+  "checkpoint_integrity": {
+    "repo": "wayneicloud/VPP-LLaVA-13b",
+    "revision": "2567a1dcd34350706cfe7102b56b6925f13ef8f4",
+    "sha256": {
+      "model-00001-of-00006.safetensors": "16159aeafcef8d0afd09e74793c79a312f0bd722a9015a0628080dbb19974ec2",
+      "model-00002-of-00006.safetensors": "986563ebd199ca2a54c4e01a5d629bbcccaa1ec8e9c13e443e86e376bc822a5f",
+      "model-00003-of-00006.safetensors": "0a1cb1bb3c6d32cfa332c31d2eed0912912cee1d8fdae9205c56637b5fdb3897",
+      "model-00004-of-00006.safetensors": "f9eabc0ec02818cd2a17f0cb4f5f0f7e1d8e5b0a1e668f49379b555104f94937",
+      "model-00005-of-00006.safetensors": "f552097a8ec283612413ad494e1babaf1545e40aae2165415990cb1f11a9ad69",
+      "model-00006-of-00006.safetensors": "de88a0a49b67d61b9745b7f052a0a436375a4eb0b0cc36b8e40591bbb98e9ed4",
+      "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    }
+  },
+  "input_modality": "RGB",
+  "preprocessing": "official CLIP mean square padding + CLIP336; official DETR long-side640 centered normalization/padding; original RGB input",
+  "source_commit": "facddebf24064de927eaef7409c28a5ba1f3cb21",
+  "dependency_sha256": {
+    "axis_initializer": "94b13bf2d609d10237fe39f820d117e558b890c2b175f496eb0f472634abd9d5",
+    "detr_initializer": "a2e86defc9f49cfca7df75523d8745c6aa15482a5184e8dc62a0a19119c0286e",
+    "clip_initializer": "c6032c2e0caae3dc2d4fba35535fa6307dbb49df59c7e182b1bc4b3329b81801"
+  },
+  "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}. Each image is accompanied by axes. If the question pertains to the bounding box coordinates, refer to the axes for the response.",
+  "output": "official normalized xyxy list split parser; square-padding inverse and official lower-bound relu; no GT selection",
+  "precision": "BF16",
+  "generation": {
+    "do_sample": false,
+    "use_cache": true,
+    "max_new_tokens": 128,
+    "temperature": 0,
+    "top_p": null,
+    "num_beams": 1
+  },
+  "attention": "official builder default Transformers attention",
+  "invalid_policy": "missing/malformed/nonfinite/degenerate box counts as miss; no GT correction",
+  "runtime_versions": {
+    "torch": "2.3.1+cu121",
+    "torchvision": "0.18.1",
+    "transformers": "4.37.2",
+    "tokenizers": "0.15.1",
+    "accelerate": "0.21.0"
+  },
+  "evaluator_sha256": "1d54332d28519703e19fa5a34e59495677ea9291e05dea87e5102faebd565d02",
+  "annotations": {
+    "rgbtvg_flir/train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+    "rgbtvg_flir/val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+    "rgbtvg_flir/test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+    "rgbtvg_flir/testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+    "rgbtvg_flir/testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+    "rgbtvg_flir/testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e",
+    "rgbtvg_m3fd/train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+    "rgbtvg_m3fd/val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+    "rgbtvg_m3fd/test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+    "rgbtvg_m3fd/testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+    "rgbtvg_m3fd/testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+    "rgbtvg_m3fd/testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19",
+    "rgbtvg_mfad/train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+    "rgbtvg_mfad/val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+    "rgbtvg_mfad/test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+    "rgbtvg_mfad/testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+    "rgbtvg_mfad/testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+    "rgbtvg_mfad/testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+  },
+  "limit": null,
+  "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+}

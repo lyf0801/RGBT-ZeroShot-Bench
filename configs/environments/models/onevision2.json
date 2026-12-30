@@ -1,0 +1,84 @@
+{
+  "id": "onevision2",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.12",
+  "python_patch": "3.12.15",
+  "requirements": "configs/environments/requirements/e68f8834ce0e.txt",
+  "extensions": {
+    "flash-attn": "2.8.3.post2"
+  },
+  "source_builds": {},
+  "additional_packages": [],
+  "rgb_imports": {
+    "torch": {
+      "version": "2.8.0+cu128",
+      "module": ".venvs/egm/lib/python3.12/site-packages/torch/__init__.py",
+      "distribution_version": "2.8.0"
+    },
+    "torchvision": {
+      "version": "0.23.0+cu128",
+      "module": ".venvs/egm/lib/python3.12/site-packages/torchvision/__init__.py",
+      "distribution_version": "0.23.0"
+    },
+    "transformers": {
+      "version": "5.9.0",
+      "module": ".venvs/glm46v_zenith/runtime/transformers/__init__.py",
+      "distribution_version": "5.9.0"
+    },
+    "tokenizers": {
+      "version": "0.22.2",
+      "module": ".venvs/glm46v_zenith/runtime/tokenizers/__init__.py",
+      "distribution_version": "0.22.2"
+    },
+    "huggingface-hub": {
+      "version": "1.5.0",
+      "module": ".venvs/glm46v_zenith/runtime/huggingface_hub/__init__.py",
+      "distribution_version": "1.5.0"
+    },
+    "numpy": {
+      "version": "2.2.6",
+      "module": ".venvs/egm/lib/python3.12/site-packages/numpy/__init__.py",
+      "distribution_version": "2.2.6"
+    },
+    "pillow": {
+      "version": "12.3.0",
+      "module": ".venvs/egm/lib/python3.12/site-packages/PIL/__init__.py",
+      "distribution_version": "12.3.0"
+    },
+    "accelerate": {
+      "version": "1.10.1",
+      "module": ".venvs/egm/lib/python3.12/site-packages/accelerate/__init__.py",
+      "distribution_version": "1.10.1"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": [
+        "egm",
+        "glm46v_zenith",
+        "regionreasoner_zenith"
+      ]
+    },
+    "t": {
+      "package_views": [
+        "egm",
+        "glm46v_zenith",
+        "regionreasoner_zenith"
+      ]
+    },
+    "rgbt": {
+      "package_views": [
+        "egm",
+        "glm46v_zenith",
+        "regionreasoner_zenith"
+      ]
+    },
+    "efficiency": {
+      "package_views": [
+        "egm",
+        "glm46v_zenith",
+        "regionreasoner_zenith"
+      ]
+    }
+  }
+}

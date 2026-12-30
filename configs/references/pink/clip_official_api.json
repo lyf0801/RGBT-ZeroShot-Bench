@@ -1,0 +1,26 @@
+{
+  "id": "openai/clip-vit-large-patch14",
+  "sha": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+  "siblings": [
+    {
+      "rfilename": "config.json",
+      "blobId": "2c19f6666e0e163c7954df66cb901353fcad088e",
+      "size": 4519
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "5a12a1eb250987a4eee0e3e7d7338c4b22724be1",
+      "size": 316
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "fe4ea7803958accb6faec3d14160ff3dc2fdbb63",
+      "size": 1710671599,
+      "lfs": {
+        "sha256": "f1a17cdbe0f36fec524f5cafb1c261ea3bbbc13e346e0f74fc9eb0460dedd0d3",
+        "size": 1710671599,
+        "pointerSize": 135
+      }
+    }
+  ]
+}

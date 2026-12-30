@@ -1,0 +1,91 @@
+{
+  "rgb": {
+    "model": "deepseek-ai/deepseek-vl2",
+    "input_modality": "RGB only",
+    "input_size": "Official dynamic any-resolution; global 384x384 plus official-resolution 384x384 tiles",
+    "precision": "official serving BF16 weight loading; FP32 RoPE inv_freq; no module-wide dtype cast; no quantization",
+    "prompt": "official <image>\\n<|ref|>{expression}<|/ref|>. prompt; no grounding token",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 512,
+      "use_cache": true
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "deepseek-ai/deepseek-vl2",
+    "input_modality": "T only",
+    "thermal_representation": "first_channel_repeat3_uint8",
+    "input_size": "Original thermal repeated3 then official dynamic any-resolution; global384 plus384 tiles",
+    "precision": "official serving BF16 weight loading; FP32 RoPE inv_freq; no module-wide dtype cast; no quantization",
+    "prompt": "official <image>\\n<|ref|>{expression}<|/ref|>. prompt; no grounding token",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 512,
+      "use_cache": true
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "method": "DeepSeek-VL2 current native REC RGB-T frozen feature sum",
+    "input_modality": "RGB+T",
+    "fusion": "same frozen native visual tower and projector separately encode original RGB and repeated-channel T; raw corresponding projected visual-token sum before native image assembly",
+    "revision": "f363772d1c47f4239dd844015b4bd53beb87951b",
+    "precision": "official serving BF16 parameter loading and device-only movement; FP32 RoPE inv_freq preserved; existing xFormers-to-SDPA adapter retained",
+    "preprocessing": "original paired geometry, unchanged native DeepSeek-VL2 global384+dynamic384tiles processor; paired metadata must agree",
+    "generation": {
+      "max_new_tokens": 512,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "seed": 2026,
+    "runtime_versions": {
+      "torch": {
+        "version": "2.3.1+cu121",
+        "file": "<workspace>/miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/torch/__init__.py"
+      },
+      "torchvision": {
+        "version": "0.18.1",
+        "file": "<workspace>/miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/torchvision/__init__.py"
+      },
+      "transformers": {
+        "version": "4.38.2",
+        "file": ".venvs/deepseekvl2/lib/python3.10/site-packages/transformers/__init__.py"
+      },
+      "numpy": {
+        "version": "1.26.0",
+        "file": "<workspace>/miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/numpy/__init__.py"
+      },
+      "PIL": {
+        "version": "12.0.0",
+        "file": "<workspace>/miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/PIL/__init__.py"
+      }
+    }
+  },
+  "efficiency": {
+    "method": "DeepSeek-VL2",
+    "accepted_inference_protocol": {
+      "model": "deepseek-ai/deepseek-vl2",
+      "weight_revision": "f363772d1c47f4239dd844015b4bd53beb87951b",
+      "weight_integrity": {
+        "repo": "deepseek-ai/deepseek-vl2",
+        "revision": "f363772d1c47f4239dd844015b4bd53beb87951b"
+      },
+      "official_source_commit": "ef9f91e2b6426536b83294c11742c27be66361b1",
+      "input_modality": "RGB only",
+      "input_size": "Official dynamic any-resolution; global 384x384 plus official-resolution 384x384 tiles",
+      "precision": "official serving BF16 weight loading; FP32 RoPE inv_freq; no module-wide dtype cast; no quantization",
+      "prompt": "official <image>\\n<|ref|>{expression}<|/ref|>. prompt; no grounding token",
+      "generation": {
+        "do_sample": false,
+        "max_new_tokens": 512,
+        "use_cache": true
+      },
+      "output_policy": "First valid generated ref/det pair, no verbatim expression match; official integer 0..999 to original-image coordinates; no GT selection",
+      "invalid_policy": "count as miss; no retry",
+      "limit": null,
+      "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+    },
+    "batch_size": 1
+  }
+}

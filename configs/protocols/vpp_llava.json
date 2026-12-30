@@ -1,0 +1,92 @@
+{
+  "rgb": {
+    "model": "wayneicloud/VPP-LLaVA-13b",
+    "revision": "2567a1dcd34350706cfe7102b56b6925f13ef8f4",
+    "input_modality": "RGB",
+    "preprocessing": "official CLIP mean square padding + CLIP336; official DETR long-side640 centered normalization/padding; original RGB input",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}. Each image is accompanied by axes. If the question pertains to the bounding box coordinates, refer to the axes for the response.",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 128,
+      "temperature": 0,
+      "top_p": null,
+      "num_beams": 1
+    },
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.37.2",
+      "tokenizers": "0.15.1",
+      "accelerate": "0.21.0"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "wayneicloud/VPP-LLaVA-13b",
+    "revision": "2567a1dcd34350706cfe7102b56b6925f13ef8f4",
+    "input_modality": "thermal",
+    "preprocessing": "official CLIP mean square padding + CLIP336; official DETR long-side640 centered normalization/padding; original-size thermal repeat3 input",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}. Each image is accompanied by axes. If the question pertains to the bounding box coordinates, refer to the axes for the response.",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 128,
+      "temperature": 0,
+      "top_p": null,
+      "num_beams": 1
+    },
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.37.2",
+      "tokenizers": "0.15.1",
+      "accelerate": "0.21.0"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "wayneicloud/VPP-LLaVA-13b",
+    "revision": "2567a1dcd34350706cfe7102b56b6925f13ef8f4",
+    "input_modality": "RGB-T",
+    "fusion": "same frozen VPP weights encode RGB and original uint8 thermal channel0 repeated to 3 channels; raw elementwise feature sum before each native projector",
+    "preprocessing": "official CLIP square padding at 336 plus official DETR centered normalization/padding at 640, independently for RGB and repeated-channel T",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}. Each image is accompanied by axes. If the question pertains to the bounding box coordinates, refer to the axes for the response.",
+    "precision": "BF16",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 128,
+      "temperature": 0,
+      "top_p": null,
+      "num_beams": 1
+    },
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.37.2",
+      "tokenizers": "0.15.1",
+      "accelerate": "0.21.0"
+    },
+    "iou": "float32 continuous xyxy; Acc@0.5 and Acc@0.7"
+  },
+  "efficiency": {
+    "method": "VPP-LLaVA-13B accepted RGB efficiency",
+    "revision": "2567a1dcd34350706cfe7102b56b6925f13ef8f4",
+    "prompt": "Please provide the bounding box coordinate of the region this sentence describes: {expression}. Each image is accompanied by axes. If the question pertains to the bounding box coordinates, refer to the axes for the response.",
+    "preprocessing": "official CLIP mean square padding + CLIP336; official DETR long-side640 centered normalization/padding",
+    "generation": {
+      "do_sample": false,
+      "use_cache": true,
+      "max_new_tokens": 128,
+      "temperature": 0,
+      "top_p": null,
+      "num_beams": 1,
+      "dtype": "bfloat16",
+      "attention": "Transformers default"
+    },
+    "parsing": "official normalized xyxy split parser; square padding inverse and lower-bound relu; no GT selection"
+  }
+}

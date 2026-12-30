@@ -1,0 +1,74 @@
+{
+  "id": "viscot",
+  "scope": "Shared installation for all four modes. Package versions follow the local RGB runtime. Mode-specific dependencies are added where needed. Clean installation has not been verified for every method.",
+  "python": "3.10",
+  "python_patch": "3.10.19",
+  "requirements": "configs/environments/requirements/8dfa59004e55.txt",
+  "extensions": {},
+  "source_builds": {},
+  "additional_packages": [],
+  "rgb_imports": {
+    "torch": {
+      "version": "2.3.1+cu121",
+      "module": "miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/torch/__init__.py",
+      "distribution_version": "2.3.1+cu121"
+    },
+    "torchvision": {
+      "version": "0.18.1",
+      "module": "miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/torchvision/__init__.py",
+      "distribution_version": "0.18.1"
+    },
+    "transformers": {
+      "version": "4.34.0",
+      "module": ".venvs/visionllmv2/lib/python3.10/site-packages/transformers/__init__.py",
+      "distribution_version": "4.34.0"
+    },
+    "tokenizers": {
+      "version": "0.14.1",
+      "module": ".venvs/visionllmv2/lib/python3.10/site-packages/tokenizers/__init__.py",
+      "distribution_version": "0.14.1"
+    },
+    "huggingface-hub": {
+      "version": "0.17.3",
+      "module": ".venvs/visionllmv2/lib/python3.10/site-packages/huggingface_hub/__init__.py",
+      "distribution_version": "0.17.3"
+    },
+    "numpy": {
+      "version": "2.2.6",
+      "module": ".venvs/visionllmv2/lib/python3.10/site-packages/numpy/__init__.py",
+      "distribution_version": "2.2.6"
+    },
+    "pillow": {
+      "version": "12.0.0",
+      "module": "miniconda3/envs/pytorch2.3.1/lib/python3.10/site-packages/PIL/__init__.py",
+      "distribution_version": "12.0.0"
+    },
+    "accelerate": {
+      "version": "0.23.0",
+      "module": ".venvs/visionllmv2/lib/python3.10/site-packages/accelerate/__init__.py",
+      "distribution_version": "0.23.0"
+    }
+  },
+  "modes": {
+    "rgb": {
+      "package_views": [
+        "visionllmv2"
+      ]
+    },
+    "t": {
+      "package_views": [
+        "visionllmv2"
+      ]
+    },
+    "rgbt": {
+      "package_views": [
+        "visionllmv2"
+      ]
+    },
+    "efficiency": {
+      "package_views": [
+        "visionllmv2"
+      ]
+    }
+  }
+}

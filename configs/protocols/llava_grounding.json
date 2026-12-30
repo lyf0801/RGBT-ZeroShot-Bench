@@ -1,0 +1,67 @@
+{
+  "rgb": {
+    "model": "LLaVA-Grounding v0 7B + official 0.3B grounding module",
+    "input_modality": "RGB",
+    "preprocessing": "official Flickr mapper: CLIP-L/14 processor and 1024-square ResizeScale+FixedSizeCrop",
+    "prompt": "official REC format: {expression} (with grounding)",
+    "precision": "FP16 (official loader)",
+    "iou": "project float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "LLaVA-Grounding v0 7B + official 0.3B grounding module",
+    "input_modality": "T only; uint8 first channel repeated3 lossless original-size PNG",
+    "preprocessing": "official Flickr mapper: CLIP-L/14 processor and 1024-square ResizeScale+FixedSizeCrop",
+    "prompt": "official REC format: {expression} (with grounding)",
+    "precision": "FP16 (official loader)",
+    "iou": "project float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "Haozhangcx/llava_grounding_gd_vp",
+    "revision": "46a8a3859b436b98a0d39330b083fcfa36de279a",
+    "input_modality": "RGB+T",
+    "fusion": "CLIP postprojector raw A+B before native LLM; ALL OpenSeeD res2-res5 backbone raw A+B before original pixel decoder and text-conditioned grounding head; points=None interactive branch unused",
+    "input_policy": "original RGB / original uint8 T first channel repeat3; same native mapper CLIP224 and OpenSeeD1024 ResizeScale+FixedSizeCrop with paired RNG geometry; no external warp",
+    "task": "{expression} (with grounding)",
+    "expression_policy": "native strip only, case/internal whitespace preserved",
+    "precision": "native LLaMA/CLIP FP16 and OpenSeeD FP32; strict learned checkpoint reload, only32 deterministic rotary buffers omitted",
+    "generation": {
+      "temporature": 0,
+      "max_autoregressive_iterations": 1000,
+      "method": "native auto_regressive_generate",
+      "stop": "native EOS decode"
+    },
+    "decoding": "native direct grounding boxes[0][0], native inverse-square short-axis ratio; no clamp/GT choice/union",
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "torchvision": "0.18.1",
+      "transformers": "4.34.0",
+      "Pillow": "12.0.0",
+      "numpy": "2.2.6"
+    }
+  },
+  "efficiency": {
+    "method": "LLaVA-Grounding v0 7B + official 0.3B grounding module",
+    "model_protocol": {
+      "model": "LLaVA-Grounding v0 7B + official 0.3B grounding module",
+      "source_commit": "668b7cc3d536ee721d09d04eeff56f8221d72e62",
+      "weight_repo": "Haozhangcx/llava_grounding_gd_vp",
+      "weight_revision": "46a8a3859b436b98a0d39330b083fcfa36de279a",
+      "model_shards": {
+        "pytorch_model-00001-of-00002.bin": "685c1a455304146bbe97e879a0cf6d2cf6a6b6e2f729233f7e2fe862f2f15b78",
+        "pytorch_model-00002-of-00002.bin": "966920c249f35aedeccb70f129c47930ee2b1adb681348e6087bb18b3516d3ed"
+      },
+      "official_config": "configs/openseed/openseed_swint_lang_joint_2st_visual_prompt.yaml",
+      "input_modality": "RGB",
+      "preprocessing": "official Flickr mapper: CLIP-L/14 processor and 1024-square ResizeScale+FixedSizeCrop",
+      "prompt": "official REC format: {expression} (with grounding)",
+      "box_policy": "official predicted_boxes[0], direct box head; no mask-to-box",
+      "precision": "FP16 (official loader)",
+      "transformers_version": "4.34.0",
+      "load_compatibility": "drop only deterministic rotary_emb.inv_freq buffers absent in Transformers 4.34, then strict-load every other key",
+      "invalid_policy": "count as miss; no resampling",
+      "iou": "project float32 continuous xyxy; >=0.5 and >=0.7",
+      "limit": null
+    },
+    "batch_size": 1
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "repo": "moondream/moondream3.1-9B-A2B",
+  "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+  "integrity": {
+    "repo": "moondream/moondream3.1-9B-A2B",
+    "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+    "sha256": {
+      "config.json": "97489404e11c1d56ded7d4e982ffea311c2a7bed41687cdadb41d938d85763aa",
+      "model.safetensors": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4"
+    },
+    "manifest_sha256": "cc1313d9cc231b8e76f0cf601c1ebf8b9858fa2df471ec8280d663c3f192eab2",
+    "tokenizer_sha256": "0512fdcac4a5f9e7746cbefce4a468dc93bf0f93f11e701b84f8b31bff199e9c",
+    "tokenizer_revision": "35192e10a54e36eabe0a7cc57a2c1aab371cafc5"
+  },
+  "modality": "original-resolution RGB plus complete original expression",
+  "configuration": {
+    "repo": "moondream/moondream3.1-9B-A2B",
+    "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+    "model_identifier": "moondream3.1-9B-A2B",
+    "tokenizer_repo": "moondream/starmie-v1",
+    "tokenizer_revision": "35192e10a54e36eabe0a7cc57a2c1aab371cafc5",
+    "interface": "moondream.vl(local=True, model=...).detect(original_rgb_pil, original_expression)",
+    "settings": null,
+    "official_detect_defaults": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_objects": 50,
+      "derived_max_tokens": 151
+    },
+    "runtime_overrides": {},
+    "preprocessing": "Unchanged official Photon PIL adapter (JPEG quality95) and native dynamic 378 crops, max_crops12; no external resize or padding",
+    "precision": "Official checkpoint mixed BF16/FP8/F32 and Photon defaults; no additional quantization or dtype conversion",
+    "selection": "First emitted native object; no GT ranking; preserve all objects",
+    "coordinate_policy": "Official normalized xyxy in [0,1], mapped once to original pixels; no additional clipping"
+  },
+  "configuration_sha256": "14e414b0c2efb1f0f7e520186fd23fb749bc3c7a2bea7b7a3e712504f0bd5cf5",
+  "task_interface": "Official Photon detect(image, original expression), unchanged default settings",
+  "selection": "first emitted object; no GT selection; invalid predictions are misses",
+  "metric": "continuous xyxy IoU float32; thresholds >=0.5 and >=0.7",
+  "seed": "SHA256 of sample identity; native detect remains greedy",
+  "versions": {
+    "torch": "2.8.0",
+    "moondream": "2.6.1",
+    "kestrel": "0.9.1",
+    "kestrel-native": "0.1.8",
+    "kestrel-kernels": "0.7.4",
+    "tokenizers": "0.22.1",
+    "Pillow": "12.3.0"
+  },
+  "source_sha256": {
+    "evaluate_moondream31_zenith.py": "9dabcc5e211f66653178f915baeac0b711d4a0142e1459f5b0802a3cd3c8e5e1",
+    "moondream31_runtime_zenith.py": "d83978252da94e495e2f1786ce7bfd0ff1135e1a1d563e140569c9ed7f13baf7",
+    "moondream31_bootstrap_zenith.py": "3df5ff96adf90f2d49a6e1dbfa32e1ece19c6f7e9e163365987de90c44f270ce",
+    "evaluate_youtuvl_zenith.py": "bba174591194dadb076b46db3330156fed9aea6ebe6da7f91b6f10ecb59ca6a6",
+    "rexseek_resume.py": "dfce3ef7a29775a5ed0403c955e3ad4adad7a61c172604aef224c086299aa9dc",
+    "verify_mllm_zero_shot.py": "06c439e230a257b7ea57bf26e10dc4a61ff4caab1acd46c2944b5e51e2e0caf1"
+  },
+  "official_wheels_sha256": {
+    "kestrel-0.9.1-py3-none-any.whl": "80640639279b18b2da61b08c06c550f8eaab6596d6d15978fd56f76707462cb7",
+    "kestrel_kernels-0.7.4-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_31_x86_64.whl": "759c8db277635c7aae25095699020806e565521423759e2b575193a6f84897fc",
+    "kestrel_kernels_bundle_a-0.7.4-py3-none-manylinux_2_24_x86_64.manylinux_2_31_x86_64.whl": "e5497b5afaf73608d565a9d446740d1196c95d1150cb9ca5f80d30d5e7d58ce3",
+    "kestrel_kernels_bundle_b-0.7.4-py3-none-manylinux_2_24_x86_64.manylinux_2_31_x86_64.whl": "d75f1d897b649b966295260dd04649de6c187512e10f2917f1b5972c967506ea",
+    "kestrel_kernels_bundle_c-0.7.4-py3-none-manylinux_2_24_x86_64.manylinux_2_31_x86_64.whl": "e9bdb4cb45c376d26d587d4c9270036065341c10b3e708c1217a144706580e12",
+    "kestrel_kernels_bundle_d-0.7.4-py3-none-manylinux_2_24_x86_64.manylinux_2_31_x86_64.whl": "869b3e4321a0af2a0f4779c32bcc9bc92bc2d5fd62f26baf5e0876b9e369bad7",
+    "kestrel_kernels_bundle_e-0.7.4-py3-none-manylinux_2_24_x86_64.manylinux_2_31_x86_64.whl": "e73adcc6fe420f4506680703a97cc9f1bfc96648477364473d6b767d43fb37e1",
+    "kestrel_kernels_bundle_f-0.7.4-py3-none-manylinux_2_24_x86_64.manylinux_2_31_x86_64.whl": "748921b67b78d37c5577acc15430e7cbd6d39b30e7ab46696a17f83a29c72851",
+    "kestrel_kernels_bundle_g-0.7.4-py3-none-manylinux_2_24_x86_64.manylinux_2_31_x86_64.whl": "3d55eaefbae08c8ccb91298d2a84ed47eeab76f43fb72e8505839585583b3efa",
+    "kestrel_kernels_bundle_h-0.7.4-py3-none-manylinux_2_24_x86_64.manylinux_2_31_x86_64.whl": "997b2301b20d4900766b91b1ea5e5712ca3c1d6b8f4cd7018802ee4557f8d1e6",
+    "kestrel_native-0.1.8-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "aa065e659bce0d3cb5989c987793eebdc494c025c20309398b7fec9f8ad3f4ea",
+    "moondream-2.6.1-py3-none-any.whl": "73adcfa8bd701a78f589b8e4b56696fbd305486c3d9bf8856f9bbb759f7d0ff4",
+    "torch_c_dlpack_ext-0.1.5-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": "e6f9da4bb9af70e27facc777458be62e10dbbbddda7672d16138db0553c5a524"
+  },
+  "datasets": [
+    "rgbtvg_flir",
+    "rgbtvg_m3fd",
+    "rgbtvg_mfad"
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test",
+    "testA",
+    "testB",
+    "testC"
+  ],
+  "annotations": {
+    "rgbtvg_flir/train": "a1be052b46361c2aab255923715e4c211b3452298d71e82f30ea2b0d50ff3882",
+    "rgbtvg_flir/val": "fb7e9ddf8fa919dc471969267f9f9a6a518669cd748786c677083469650e9c24",
+    "rgbtvg_flir/test": "739f1354a44210c39583460f076612e3bbbc6afd3e6a05777c5e80505d15e2d0",
+    "rgbtvg_flir/testA": "6d398972da985e595aecf5cbd87784d4610d09b80da8f2224f988d546709de84",
+    "rgbtvg_flir/testB": "0a826006585cca794f2d817f49d04b28e76cea977675fafc0d74243cb36b599f",
+    "rgbtvg_flir/testC": "0bb81f8462c05914e93239eb2a61e88ea10ba9012798ee2a6c3e0f5ebbe43a0e",
+    "rgbtvg_m3fd/train": "e9873a03f66c2df7da057a6610b185cfc5f98660a9b7111f2c7ab9b4be07fa58",
+    "rgbtvg_m3fd/val": "ee53859ee157dee398804541d2b26f3da409f00b3fa323ff2c8553c8cde7d292",
+    "rgbtvg_m3fd/test": "66fbcb10b2ec15f80def6359b390c7edde3277c491e420ddb09eab371b19ed1d",
+    "rgbtvg_m3fd/testA": "c3f2230a8b60a4b444fdb9bac1db006420380fad0fc4f8fe6b47477b66c45619",
+    "rgbtvg_m3fd/testB": "0081020aa48e6570f0ec825b4c9fc199e13323dbaa35540eee2e695acd79ef6a",
+    "rgbtvg_m3fd/testC": "934e3d4475d446e3697800d02662ae3b83a052aa6840411ab579f13f7f05dd19",
+    "rgbtvg_mfad/train": "ba2651dc35abf76daa8b51ed1df7c4a040370aa0706c8112ef65cf6348c868c2",
+    "rgbtvg_mfad/val": "c12d5c5293f1e5401ac8af2a93bbcdb95de90c72d26cc7e22c022368a57575db",
+    "rgbtvg_mfad/test": "86f44f6a75dc6b7a032847cb8d9ca830d53de3d829ed4569e61ab716622154c4",
+    "rgbtvg_mfad/testA": "b783242bce53d3a4be52907c1ef9c8a2ea283c0f8442a578e201b21d4a9ca38d",
+    "rgbtvg_mfad/testB": "deff483bd5ddd375c637fb4a9964e007fbbd92b6fbc69301d2e32f368594ad64",
+    "rgbtvg_mfad/testC": "3f38371929e6a8ce239b96d05097a4bae55dab68d0b22a9165faa25ec04cbcdd"
+  },
+  "limit": null,
+  "num_shards": 1,
+  "shard_id": 0
+}

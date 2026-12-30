@@ -1,0 +1,60 @@
+{
+  "rgb": {
+    "model": "Shikra-7B",
+    "preprocessing": "official Shikra CLIP processor, RGB, Expand2square white canvas",
+    "precision": "official FP16",
+    "prompt": "Can you point out {expression} in the image <image> and provide the coordinates of its location?",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 1024,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.28.0.dev0"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "t": {
+    "model": "Shikra-7B",
+    "preprocessing": "original uint8 thermal first channel repeated3; lossless original-size PNG; official Shikra CLIP processor, Expand2square white canvas",
+    "precision": "official FP16",
+    "prompt": "Can you point out {expression} in the image <image> and provide the coordinates of its location?",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 1024,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "runtime_versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.28.0.dev0"
+    },
+    "iou": "float32 continuous xyxy; >=0.5 and >=0.7"
+  },
+  "rgbt": {
+    "model": "Shikra-7B",
+    "fusion": "raw elementwise F_RGB + F_T at native CLIP hidden_states[-2], before CLS removal and native mm_projector; frozen weights; no learned layer or scaling",
+    "prompt": "Can you point out {expression} in the image <image> and provide the coordinates of its location?",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 1024,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "precision": "official FP16"
+  },
+  "efficiency": {
+    "method": "Shikra-7B official RGB REC efficiency",
+    "prompt": "Can you point out {expression} in the image <image> and provide the coordinates of its location?",
+    "preprocessing": "official Shikra CLIP processor with white Expand2square",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 1024,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "precision": "FP16"
+  }
+}

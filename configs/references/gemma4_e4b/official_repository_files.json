@@ -1,0 +1,61 @@
+{
+  "repo": "google/gemma-4-E4B-it",
+  "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "size": 1570
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "0a4a3bf163f3a4248d7c46ca32b96dcabd1ab2f4",
+      "size": 27956
+    },
+    {
+      "rfilename": "chat_template.jinja",
+      "blobId": "fbe3b59b625cd1b8850ea592d4203df6ec04684b",
+      "size": 18569
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "d68960fdcce766f2bfe41436325a8a483a74d125",
+      "size": 5145
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6",
+      "size": 208
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "80f2abf077d9a1a8ac61833d372ef77085cc9864",
+      "size": 15992595884,
+      "lfs": {
+        "sha256": "cfbd3d2f1cd71bd471c37fe2bf8546d5028d41e5736f64e1ca6c6b8893125503",
+        "size": 15992595884,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "processor_config.json",
+      "blobId": "5465974d23e1eca2c46c2809b26c997946ce0d90",
+      "size": 1689
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "0e3703ae5fe4459202ad171ccb127b4fcfb7f275",
+      "size": 32156428,
+      "lfs": {
+        "sha256": "91d9cf86906f78e197021fda88214d448e5c120665d0243a8e776e046986c6bc",
+        "size": 32156428,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "6068e357379d36f823c377e30efb101fa2c67fe4",
+      "size": 3082
+    }
+  ]
+}

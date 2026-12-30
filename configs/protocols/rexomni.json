@@ -1,0 +1,86 @@
+{
+  "rgb": {
+    "model": "IDEA-Research/Rex-Omni",
+    "input_modality": "RGB",
+    "task": "Detect {expression}. Output the bounding box coordinates in [x0, y0, x1, y1] format.",
+    "preprocessing": "original-size RGB PIL or stored uint8 thermal first channel repeated3; native author smart_resize/processor defaults; no GroundBench resize/padding",
+    "generation": {
+      "max_tokens": 512,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "repetition_penalty": 1.05
+    },
+    "precision": "BF16; SDPA; unquantized; same historical evaluator generation settings",
+    "batch_size": 1,
+    "seed": 2026,
+    "versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "Pillow": "12.0.0"
+    }
+  },
+  "t": {
+    "model": "IDEA-Research/Rex-Omni",
+    "input_modality": "T",
+    "task": "Detect {expression}. Output the bounding box coordinates in [x0, y0, x1, y1] format.",
+    "preprocessing": "original-size RGB PIL or stored uint8 thermal first channel repeated3; native author smart_resize/processor defaults; no GroundBench resize/padding",
+    "generation": {
+      "max_tokens": 512,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "repetition_penalty": 1.05
+    },
+    "precision": "BF16; SDPA; unquantized; same historical evaluator generation settings",
+    "batch_size": 1,
+    "seed": 2026,
+    "versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "Pillow": "12.0.0"
+    }
+  },
+  "rgbt": {
+    "model": "IDEA-Research/Rex-Omni",
+    "input_modality": "RGB+T",
+    "task": "Detect {expression}. Output the bounding box coordinates in [x0, y0, x1, y1] format.",
+    "preprocessing": "native Rex-Omni smart_resize on original RGB and uint8 first thermal channel repeated3",
+    "fusion": "frozen native Qwen2.5-VL visual output RGB + T before original language scatter",
+    "generation": {
+      "max_tokens": 512,
+      "temperature": 0,
+      "top_p": 1,
+      "top_k": 0,
+      "repetition_penalty": 1.05,
+      "do_sample": false,
+      "use_cache": true
+    },
+    "precision": "BF16; SDPA; unquantized",
+    "versions": {
+      "torch": "2.3.1+cu121",
+      "transformers": "4.57.1",
+      "qwen-vl-utils": "0.0.14",
+      "numpy": "1.26.4",
+      "Pillow": "12.0.0",
+      "accelerate": "1.10.1"
+    },
+    "seed": 2026
+  },
+  "efficiency": {
+    "method": "Rex-Omni native RGB REC efficiency",
+    "model": "IDEA-Research/Rex-Omni",
+    "task": "Detect {expression}. Output the bounding box coordinates in [x0, y0, x1, y1] format.",
+    "generation": {
+      "max_tokens": 512,
+      "temperature": 0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "repetition_penalty": 1.05
+    },
+    "preprocessing": "native RexOmniWrapper smart_resize/processor on original RGB; no GroundBench padding",
+    "precision": "BF16; SDPA; unquantized"
+  }
+}
